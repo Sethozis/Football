@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:49:00.083695Z",
+  "generated_at": "2026-11-28T23:10:12.081216Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -47609,22 +47609,6 @@
       "away_team_code": "FCU"
     },
     {
-      "fixture_id": "401934501",
-      "kickoff_utc": "2026-11-28T14:30:00Z",
-      "tournament": "Coupe de France",
-      "country": "France",
-      "stage": "2026-27 Coupe de France, Eighth Round",
-      "season": 2026,
-      "league_id": "3952",
-      "league_slug": "fra.coupe_de_france",
-      "home_team_id": "134137",
-      "home_team": "AS Etoile Matoury",
-      "home_team_code": "AEM",
-      "away_team_id": "18400",
-      "away_team": "FC Fleury 91",
-      "away_team_code": "F91"
-    },
-    {
       "fixture_id": "401934511",
       "kickoff_utc": "2026-11-28T15:00:00Z",
       "tournament": "Coupe de France",
@@ -47863,22 +47847,6 @@
       "away_team_id": "22139",
       "away_team": "Racing Club de France",
       "away_team_code": "RCF"
-    },
-    {
-      "fixture_id": "401934504",
-      "kickoff_utc": "2026-11-28T16:00:00Z",
-      "tournament": "Coupe de France",
-      "country": "France",
-      "stage": "2026-27 Coupe de France, Eighth Round",
-      "season": 2026,
-      "league_id": "3952",
-      "league_slug": "fra.coupe_de_france",
-      "home_team_id": "18901",
-      "home_team": "Biesheim",
-      "home_team_code": "BIE",
-      "away_team_id": "18064",
-      "away_team": "Racing Besancon",
-      "away_team_code": "BES"
     },
     {
       "fixture_id": "401934505",
@@ -48377,6 +48345,22 @@
       "away_team_code": "VIL"
     },
     {
+      "fixture_id": "401934501",
+      "kickoff_utc": "2026-11-28T18:30:00Z",
+      "tournament": "Coupe de France",
+      "country": "France",
+      "stage": "2026-27 Coupe de France, Eighth Round",
+      "season": 2026,
+      "league_id": "3952",
+      "league_slug": "fra.coupe_de_france",
+      "home_team_id": "134137",
+      "home_team": "AS Etoile Matoury",
+      "home_team_code": "AEM",
+      "away_team_id": "18400",
+      "away_team": "FC Fleury 91",
+      "away_team_code": "F91"
+    },
+    {
       "fixture_id": "401899522",
       "kickoff_utc": "2026-11-28T18:30:00Z",
       "tournament": "Serie B",
@@ -48807,6 +48791,22 @@
       "away_team_id": "9021",
       "away_team": "Frejus",
       "away_team_code": "FRE"
+    },
+    {
+      "fixture_id": "401934504",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "tournament": "Coupe de France",
+      "country": "France",
+      "stage": "2026-27 Coupe de France, Eighth Round",
+      "season": 2026,
+      "league_id": "3952",
+      "league_slug": "fra.coupe_de_france",
+      "home_team_id": "18901",
+      "home_team": "Biesheim",
+      "home_team_code": "BIE",
+      "away_team_id": "18064",
+      "away_team": "Racing Besancon",
+      "away_team_code": "BES"
     },
     {
       "fixture_id": "401934519",
