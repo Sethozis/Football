@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:33:24Z",
+  "generated_at": "2026-11-29T15:35:53Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1352,7 +1352,7 @@
       "title_en": "Wicker",
       "title_original": "Wicker",
       "overview_ru": "Одинокая рыбачка, живущая на окраине небольшой прибрежной деревни, всю жизнь терпит насмешки от своих соседей. Однажды, устав от одиночества, она обращается к местному корзинщику и заказывает себе мужа, сплетённого из лозы. Её неожиданная привязанность к причудливому творению пробуждает ревность и угрожает порядкам деревни.",
-      "overview_en": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "overview_en": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
       "year": 2026,
       "genre_ids": [
         10749,
@@ -1372,7 +1372,7 @@
       "digital_release_date": "2026-11-24",
       "digital_release_country": "US",
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 4315,
       "rating_checked_at": "2026-11-28T15:33:24Z"
@@ -1590,7 +1590,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 3823,
-      "rating_checked_at": "2026-11-22T14:38:09Z"
+      "rating_checked_at": "2026-11-29T15:35:53Z"
     },
     {
       "tmdb_id": 1400940,
@@ -1617,7 +1617,7 @@
         "Science Fiction"
       ],
       "digital_release_date": "2026-12-08",
-      "digital_release_country": "BR",
+      "digital_release_country": "US",
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "imdb_rating": 7.5,
@@ -1744,7 +1744,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 1786,
-      "rating_checked_at": "2026-11-22T14:38:09Z"
+      "rating_checked_at": "2026-11-29T15:35:53Z"
     },
     {
       "tmdb_id": 1061798,
