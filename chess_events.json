@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:35:32.766768Z",
+  "generated_at": "2026-11-29T13:45:43.088171Z",
   "source": "Wikipedia / FIDE",
   "schedule_windows": [
     {
@@ -49,16 +49,6 @@
         }
       ],
       "games": [
-        {
-          "id": "world_championship-2026-game-4",
-          "tournament": "world_championship",
-          "stage": "Game 4",
-          "if_required": false,
-          "date": "2026-11-28",
-          "time": "15:00",
-          "timezone": "Europe/Zurich",
-          "start_utc": "2026-11-28T14:00:00Z"
-        },
         {
           "id": "world_championship-2026-game-5",
           "tournament": "world_championship",
@@ -110,10 +100,10 @@
           "start_utc": "2026-12-04T14:00:00Z"
         },
         {
-          "id": "world_championship-2026-game-10-if-required",
+          "id": "world_championship-2026-game-10",
           "tournament": "world_championship",
-          "stage": "Game 10 (If required)",
-          "if_required": true,
+          "stage": "Game 10",
+          "if_required": false,
           "date": "2026-12-06",
           "time": "15:00",
           "timezone": "Europe/Zurich",
