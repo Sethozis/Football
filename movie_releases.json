@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:35:53Z",
+  "generated_at": "2026-11-30T19:15:44Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -559,7 +559,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/mwS8LsBd7FWp0XomfzVpynrGhHR.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 2372,
-      "rating_checked_at": "2026-11-23T18:10:33Z"
+      "rating_checked_at": "2026-11-30T19:15:44Z"
     },
     {
       "tmdb_id": 1356670,
@@ -1288,7 +1288,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 9967,
-      "rating_checked_at": "2026-11-23T18:10:33Z"
+      "rating_checked_at": "2026-11-30T19:15:44Z"
     },
     {
       "tmdb_id": 936075,
@@ -1617,7 +1617,7 @@
         "Science Fiction"
       ],
       "digital_release_date": "2026-12-08",
-      "digital_release_country": "US",
+      "digital_release_country": "BR",
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "imdb_rating": 7.5,
