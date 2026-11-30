@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:24:51.005705Z",
+  "generated_at": "2026-11-30T17:55:25.131298Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -50473,6 +50473,22 @@
       "away_team_code": "QAD"
     },
     {
+      "fixture_id": "401876676",
+      "kickoff_utc": "2026-12-04T19:00:00Z",
+      "tournament": "Ligue 2",
+      "country": "France",
+      "stage": "2026-27 Ligue 2",
+      "season": 2026,
+      "league_id": "3926",
+      "league_slug": "fra.2",
+      "home_team_id": "274",
+      "home_team": "Montpellier",
+      "home_team_code": "MON",
+      "away_team_id": "165",
+      "away_team": "Nantes",
+      "away_team_code": "NAN"
+    },
+    {
       "fixture_id": "401876677",
       "kickoff_utc": "2026-12-04T19:00:00Z",
       "tournament": "Ligue 2",
@@ -50887,22 +50903,6 @@
       "away_team_id": "17534",
       "away_team": "Leganés",
       "away_team_code": "LEG"
-    },
-    {
-      "fixture_id": "401876676",
-      "kickoff_utc": "2026-12-05T13:00:00Z",
-      "tournament": "Ligue 2",
-      "country": "France",
-      "stage": "2026-27 Ligue 2",
-      "season": 2026,
-      "league_id": "3926",
-      "league_slug": "fra.2",
-      "home_team_id": "274",
-      "home_team": "Montpellier",
-      "home_team_code": "MON",
-      "away_team_id": "165",
-      "away_team": "Nantes",
-      "away_team_code": "NAN"
     },
     {
       "fixture_id": "401876678",
@@ -56425,6 +56425,22 @@
       "away_team_code": "NEW"
     },
     {
+      "fixture_id": "401882758",
+      "kickoff_utc": "2026-12-19T13:00:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "243",
+      "home_team": "Sevilla",
+      "home_team_code": "SEV",
+      "away_team_id": "87",
+      "away_team": "Racing Santander",
+      "away_team_code": "RAC"
+    },
+    {
       "fixture_id": "401874973",
       "kickoff_utc": "2026-12-19T14:00:00Z",
       "tournament": "Serie A",
@@ -56729,6 +56745,22 @@
       "away_team_code": "FUL"
     },
     {
+      "fixture_id": "401882757",
+      "kickoff_utc": "2026-12-19T15:15:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "94",
+      "home_team": "Valencia",
+      "home_team_code": "VAL",
+      "away_team_id": "88",
+      "away_team": "Espanyol",
+      "away_team_code": "ESP"
+    },
+    {
       "fixture_id": "401899485",
       "kickoff_utc": "2026-12-19T16:15:00Z",
       "tournament": "Serie B",
@@ -56775,6 +56807,22 @@
       "away_team_id": "124",
       "away_team": "Borussia Dortmund",
       "away_team_code": "DOR"
+    },
+    {
+      "fixture_id": "401882760",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "97",
+      "home_team": "Osasuna",
+      "home_team_code": "OSA",
+      "away_team_id": "102",
+      "away_team": "Villarreal",
+      "away_team_code": "VIL"
     },
     {
       "fixture_id": "401879200",
@@ -56841,6 +56889,22 @@
       "away_team_code": "JUV"
     },
     {
+      "fixture_id": "401882762",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "83",
+      "home_team": "Barcelona",
+      "home_team_code": "BAR",
+      "away_team_id": "89",
+      "away_team": "Real Sociedad",
+      "away_team_code": "RSO"
+    },
+    {
       "fixture_id": "401874836",
       "kickoff_utc": "2026-12-20T11:30:00Z",
       "tournament": "Serie A",
@@ -56903,6 +56967,22 @@
       "away_team_id": "3067",
       "away_team": "TSV Eintracht Braunschweig",
       "away_team_code": "EBS"
+    },
+    {
+      "fixture_id": "401882759",
+      "kickoff_utc": "2026-12-20T13:00:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "101",
+      "home_team": "Rayo Vallecano",
+      "home_team_code": "RAY",
+      "away_team_id": "99",
+      "away_team": "Málaga",
+      "away_team_code": "MCF"
     },
     {
       "fixture_id": "401878738",
@@ -57017,6 +57097,22 @@
       "away_team_code": "VFB"
     },
     {
+      "fixture_id": "401882764",
+      "kickoff_utc": "2026-12-20T15:15:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "85",
+      "home_team": "Celta Vigo",
+      "home_team_code": "CEL",
+      "away_team_id": "1068",
+      "away_team": "Atlético Madrid",
+      "away_team_code": "ATM"
+    },
+    {
       "fixture_id": "401899480",
       "kickoff_utc": "2026-12-20T16:15:00Z",
       "tournament": "Serie B",
@@ -57081,6 +57177,22 @@
       "away_team_code": "UDI"
     },
     {
+      "fixture_id": "401882766",
+      "kickoff_utc": "2026-12-20T17:30:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "96",
+      "home_team": "Alavés",
+      "home_team_code": "ALA",
+      "away_team_id": "3751",
+      "away_team": "Elche",
+      "away_team_code": "ELC"
+    },
+    {
       "fixture_id": "401884693",
       "kickoff_utc": "2026-12-20T18:30:00Z",
       "tournament": "Bundesliga",
@@ -57113,70 +57225,6 @@
       "away_team_code": "NAP"
     },
     {
-      "fixture_id": "401882757",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "94",
-      "home_team": "Valencia",
-      "home_team_code": "VAL",
-      "away_team_id": "88",
-      "away_team": "Espanyol",
-      "away_team_code": "ESP"
-    },
-    {
-      "fixture_id": "401882758",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "243",
-      "home_team": "Sevilla",
-      "home_team_code": "SEV",
-      "away_team_id": "87",
-      "away_team": "Racing Santander",
-      "away_team_code": "RAC"
-    },
-    {
-      "fixture_id": "401882759",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "101",
-      "home_team": "Rayo Vallecano",
-      "home_team_code": "RAY",
-      "away_team_id": "99",
-      "away_team": "Málaga",
-      "away_team_code": "MCF"
-    },
-    {
-      "fixture_id": "401882760",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "97",
-      "home_team": "Osasuna",
-      "home_team_code": "OSA",
-      "away_team_id": "102",
-      "away_team": "Villarreal",
-      "away_team_code": "VIL"
-    },
-    {
       "fixture_id": "401882761",
       "kickoff_utc": "2026-12-20T20:00:00Z",
       "tournament": "La Liga",
@@ -57193,22 +57241,6 @@
       "away_team_code": "LEV"
     },
     {
-      "fixture_id": "401882762",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "83",
-      "home_team": "Barcelona",
-      "home_team_code": "BAR",
-      "away_team_id": "89",
-      "away_team": "Real Sociedad",
-      "away_team_code": "RSO"
-    },
-    {
       "fixture_id": "401882763",
       "kickoff_utc": "2026-12-20T20:00:00Z",
       "tournament": "La Liga",
@@ -57223,54 +57255,6 @@
       "away_team_id": "86",
       "away_team": "Real Madrid",
       "away_team_code": "RMA"
-    },
-    {
-      "fixture_id": "401882764",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "85",
-      "home_team": "Celta Vigo",
-      "home_team_code": "CEL",
-      "away_team_id": "1068",
-      "away_team": "Atlético Madrid",
-      "away_team_code": "ATM"
-    },
-    {
-      "fixture_id": "401882765",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "93",
-      "home_team": "Athletic Club",
-      "home_team_code": "ATH",
-      "away_team_id": "244",
-      "away_team": "Real Betis",
-      "away_team_code": "BET"
-    },
-    {
-      "fixture_id": "401882766",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "La Liga",
-      "country": "Spain",
-      "stage": "2026-27 LALIGA",
-      "season": 2026,
-      "league_id": "740",
-      "league_slug": "esp.1",
-      "home_team_id": "96",
-      "home_team": "Alavés",
-      "home_team_code": "ALA",
-      "away_team_id": "3751",
-      "away_team": "Elche",
-      "away_team_code": "ELC"
     },
     {
       "fixture_id": "401882285",
@@ -57479,6 +57463,22 @@
       "away_team_id": "793",
       "away_team": "Al Shabab",
       "away_team_code": "SHA"
+    },
+    {
+      "fixture_id": "401882765",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "tournament": "La Liga",
+      "country": "Spain",
+      "stage": "2026-27 LALIGA",
+      "season": 2026,
+      "league_id": "740",
+      "league_slug": "esp.1",
+      "home_team_id": "93",
+      "home_team": "Athletic Club",
+      "home_team_code": "ATH",
+      "away_team_id": "244",
+      "away_team": "Real Betis",
+      "away_team_code": "BET"
     },
     {
       "fixture_id": "401879202",
