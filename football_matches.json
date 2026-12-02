@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:15:40.064524Z",
+  "generated_at": "2026-12-02T09:51:57.063645Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -56969,6 +56969,22 @@
       "away_team_code": "AUX"
     },
     {
+      "fixture_id": "401937565",
+      "kickoff_utc": "2026-12-19T20:00:00Z",
+      "tournament": "Coupe de France",
+      "country": "France",
+      "stage": "2026-27 Coupe de France, Round of 64",
+      "season": 2026,
+      "league_id": "3952",
+      "league_slug": "fra.coupe_de_france",
+      "home_team_id": "2502",
+      "home_team": "Nice",
+      "home_team_code": "NIC",
+      "away_team_id": "179",
+      "away_team": "Toulouse",
+      "away_team_code": "TOU"
+    },
+    {
       "fixture_id": "401937566",
       "kickoff_utc": "2026-12-19T20:00:00Z",
       "tournament": "Coupe de France",
@@ -57719,22 +57735,6 @@
       "away_team_id": "114",
       "away_team": "Napoli",
       "away_team_code": "NAP"
-    },
-    {
-      "fixture_id": "401937565",
-      "kickoff_utc": "2026-12-20T20:00:00Z",
-      "tournament": "Coupe de France",
-      "country": "France",
-      "stage": "2026-27 Coupe de France, Round of 64",
-      "season": 2026,
-      "league_id": "3952",
-      "league_slug": "fra.coupe_de_france",
-      "home_team_id": "2502",
-      "home_team": "Nice",
-      "home_team_code": "NIC",
-      "away_team_id": "179",
-      "away_team": "Toulouse",
-      "away_team_code": "TOU"
     },
     {
       "fixture_id": "401882761",
@@ -68961,9 +68961,9 @@
       "season": 2026,
       "league_id": "3956",
       "league_slug": "ita.coppa_italia",
-      "home_team_id": "131556",
-      "home_team": "TBD Home",
-      "home_team_code": "TBD",
+      "home_team_id": "110",
+      "home_team": "Internazionale",
+      "home_team_code": "INT",
       "away_team_id": "131554",
       "away_team": "TBD Away",
       "away_team_code": "TBD"
