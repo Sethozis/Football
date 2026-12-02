@@ -1,75 +1,14 @@
 {
-  "generated_at": "2026-11-30T19:15:44Z",
+  "generated_at": "2026-12-02T02:30:34Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
   "window": {
-    "from": "2026-10-01",
-    "to": "2027-11-30"
+    "from": "2026-11-01",
+    "to": "2027-12-31"
   },
-  "count": 59,
+  "count": 40,
   "movies": [
-    {
-      "tmdb_id": 1465563,
-      "imdb_id": "tt36544524",
-      "title_ru": "Поэт",
-      "title_en": "A Poet",
-      "title_original": "Un poeta",
-      "overview_ru": "Медельин. Оскар Рестрепо, немолодой и непризнанный поэт, переживает глубокий творческий и жизненный кризис. Жизнь поэта обретает новый смысл, когда он знакомится с Юрлади, молодой начинающей писательницей из бедной семьи, и становится её наставником.",
-      "overview_en": "An aging poet finds purpose mentoring Yurlady, a talented teen, though exposing her to the poetry scene might be unwise. His own poetic pursuits led nowhere, leaving him a stereotypical obscure writer.",
-      "year": 2025,
-      "genre_ids": [
-        35,
-        18
-      ],
-      "genres_ru": [
-        "комедия",
-        "драма"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-01",
-      "digital_release_country": "RO",
-      "production_country_code": "CO",
-      "poster_url": "https://image.tmdb.org/t/p/w500/o0MRVa3XMUUIxiSCZYaJ1jGXdk.jpg",
-      "imdb_rating": 7.8,
-      "imdb_votes": 6254,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1161617,
-      "imdb_id": "tt26394837",
-      "title_ru": "Код 3",
-      "title_en": "Code 3",
-      "title_original": "Code 3",
-      "overview_ru": "Рассказ о парамедике, который настолько измотан работой, что вынужден уволиться. Однако перед этим он должен отработать последнюю 24-часовую смену, чтобы обучить своего преемника.",
-      "overview_en": "A burned-out paramedic tries to survive his last 24 hours on the job while training a new recruit.",
-      "year": 2025,
-      "genre_ids": [
-        35,
-        28,
-        18
-      ],
-      "genres_ru": [
-        "комедия",
-        "боевик",
-        "драма"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Action",
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-01",
-      "digital_release_country": "IL",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
-      "imdb_rating": 7.2,
-      "imdb_votes": 22648,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
     {
       "tmdb_id": 1165366,
       "imdb_id": "tt28553375",
@@ -94,8 +33,8 @@
         "Drama",
         "War"
       ],
-      "digital_release_date": "2026-10-01",
-      "digital_release_country": "FR",
+      "digital_release_date": "2026-11-01",
+      "digital_release_country": "AU",
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
       "imdb_rating": 7.8,
@@ -103,13 +42,13 @@
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
-      "tmdb_id": 1193128,
-      "imdb_id": "tt21272942",
-      "title_ru": "Я был незнакомцем",
-      "title_en": "I Was a Stranger",
-      "title_original": "قضية الغرباء",
-      "overview_ru": "В разгар Гражданской войны в Сирии женщина-врач вместе с дочерью бежит из страны и встречает разных людей, каждый из которых сыграет решающую роль в её судьбе.",
-      "overview_en": "A Syrian doctor and her daughter flee Aleppo, setting off a chain of events that binds five strangers together. A smuggler, a soldier, a poet, and a coast guard captain collide in a crisis that tests their courage, their choices, and their humanity.",
+      "tmdb_id": 1317288,
+      "imdb_id": "tt32916440",
+      "title_ru": "Марти Великолепный",
+      "title_en": "Marty Supreme",
+      "title_original": "Marty Supreme",
+      "overview_ru": "Молодой амбициозный парень Марти Маузер готов пойти на всё ради осуществления своей мечты, чтобы доказать всему миру, что для него нет ничего невозможного.",
+      "overview_en": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
       "year": 2025,
       "genre_ids": [
         18,
@@ -123,55 +62,23 @@
         "Drama",
         "Thriller"
       ],
-      "digital_release_date": "2026-10-01",
-      "digital_release_country": "US",
+      "digital_release_date": "2026-11-01",
+      "digital_release_country": "PH",
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/RBIrEveMOIy5Kxg2WzgMnCIhaN.jpg",
-      "imdb_rating": 8.0,
-      "imdb_votes": 13483,
+      "poster_url": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+      "imdb_rating": 7.5,
+      "imdb_votes": 223911,
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
-      "tmdb_id": 1240889,
-      "imdb_id": "tt35298123",
-      "title_ru": "Подростковый секс и смерть в лагере «Миазма»",
-      "title_en": "Teenage Sex and Death at Camp Miasma",
-      "title_original": "Teenage Sex and Death at Camp Miasma",
-      "overview_ru": "Крис получает шанс снять перезапуск культовой слэшер-франшизы \"Camp Miasma\", которой была одержима с детства. Чтобы вернуть истории её былую силу, она отправляется на поиски Билли Пресли — загадочной актрисы, сыгравшей в первом фильме и много лет назад исчезнувшей из публичной жизни. Но встреча на территории заброшенного лагеря, где когда-то снимали оригинал, превращается для Крис в опасное и всё более странное путешествие, в котором грань между кино, одержимостью и реальностью постепенно начинает исчезать.",
-      "overview_en": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion.",
+      "tmdb_id": 1124142,
+      "imdb_id": "tt27706593",
+      "title_ru": "Гнев улья",
+      "title_en": "The Rivals of Amziah King",
+      "title_original": "The Rivals of Amziah King",
+      "overview_ru": "Небольшой город в штате Оклахома. Харизматичный Амзиа Кинг руководит группой блюграсс-музыкантов и одновременно управляет ведущим в городе предприятием по производству мёда. Однажды в город возвращается Катери, его приёмная дочь, и Амзиа решает восстановить связь и привлечь девушку к семейному бизнесу, предложив вместе с ним ухаживать за пасекой. Катери с радостью соглашается и постепенно втягивается в новое для неё дело. Но однажды все ульи похищают.",
+      "overview_en": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
       "year": 2026,
-      "genre_ids": [
-        35,
-        27,
-        10749
-      ],
-      "genres_ru": [
-        "комедия",
-        "ужасы",
-        "мелодрама"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Horror",
-        "Romance"
-      ],
-      "digital_release_date": "2026-10-01",
-      "digital_release_country": "AS",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
-      "imdb_rating": 7.1,
-      "imdb_votes": 10079,
-      "rating_checked_at": "2026-11-26T16:56:47Z"
-    },
-    {
-      "tmdb_id": 1429348,
-      "imdb_id": "tt36243564",
-      "title_ru": "Посторонний",
-      "title_en": "The Stranger",
-      "title_original": "L'Étranger",
-      "overview_ru": "Алжир, 1938 год. Мерсо, красивый и замкнутый молодой человек, едет на похороны матери, не проронив ни слезы. Вернувшись к своей повседневной жизни, он погружается в скуку, внутреннюю пустоту и роман с Мари. Всё кажется предсказуемым и бессмысленным, но в один невыносимо жаркий день на пляже происходит событие, из-за которого жизнь Мерсо и всех, кто его окружает, полностью меняется.",
-      "overview_en": "Algiers, 1938. Meursault, a quiet and unassuming employee in his early thirties, attends his mother's funeral without shedding a tear. The next day, he begins a casual affair with Marie, a work colleague. He quickly slips back into his usual routine.",
-      "year": 2025,
       "genre_ids": [
         18,
         80
@@ -184,131 +91,12 @@
         "Drama",
         "Crime"
       ],
-      "digital_release_date": "2026-10-01",
-      "digital_release_country": "US",
-      "production_country_code": "FR",
-      "poster_url": "https://image.tmdb.org/t/p/w500/11lx7Isd86SIPeNuWlAPjYTfr57.jpg",
-      "imdb_rating": 7.1,
-      "imdb_votes": 7438,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1397364,
-      "imdb_id": "tt34886821",
-      "title_ru": "Грация",
-      "title_en": "La Grazia",
-      "title_original": "La grazia",
-      "overview_ru": "Бывший судья и ревностный католик Мариано Де Сантис по прозвищу «Железобетон» проводит последние месяцы в президентском кресле. Ему ещё предстоит подписать закон о праве на эвтаназию. Одновременно Мариано получает два прошения о помиловании заключённых, убивших своих супругов. Мариано и сам вдовец, горячо любивший жену. И вот уже сорок лет ему не даёт покоя вопрос: кто был её тайным любовником? Подводя итоги своего правления и всей жизни, Де Сантис принимает решения, которые удивят даже его близких.",
-      "overview_en": "As his tenure as President of Italy nears its end, Mariano De Santis faces wrenching decisions-both political and deeply personal. Amid these moral quandaries, he must confront his own conscience and seek guidance from those closest to him, including his confidante and daughter, Dorotea.",
-      "year": 2025,
-      "genre_ids": [
-        18
-      ],
-      "genres_ru": [
-        "драма"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-02",
-      "digital_release_country": "RO",
-      "production_country_code": "IT",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lnPGzi7BNc17WtxXso16CjNjT5K.jpg",
+      "digital_release_date": "2026-11-01",
+      "digital_release_country": "NZ",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
       "imdb_rating": 7.3,
-      "imdb_votes": 11740,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1464883,
-      "imdb_id": "tt36580119",
-      "title_ru": "Президентский торт",
-      "title_en": "The President's Cake",
-      "title_original": "The President's Cake",
-      "overview_ru": "Ирак, 1990-е годы. Учитель поручает 9-летней Ламии испечь торт ко дню рождения Саддама Хуссейна, угрожая наказанием, если девочка не справится. Ламия отправляется с бабушкой в соседний город за ингредиентами, однако поездка оборачивается приключением.",
-      "overview_en": "While people across 1990’s Iraq struggle to survive, 9-year-old Lamia has been selected to prepare a cake to celebrate the President’s birthday. In a landscape of fear and scarcity, where basic ingredients are nearly impossible to find, Lamia sets out on a determined journey throughout the big city in search of eggs, flour, and sugar. Accompanied by her grandmother, her loyal friend Saeed, and her pet rooster Hindi, she navigates vendors and police officers along the way.",
-      "year": 2026,
-      "genre_ids": [
-        18
-      ],
-      "genres_ru": [
-        "драма"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-02",
-      "digital_release_country": "IQ",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uSrozVUxIUaer6FIUHHFtOdbqj8.jpg",
-      "imdb_rating": 7.5,
-      "imdb_votes": 4747,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1257406,
-      "imdb_id": "tt35521200",
-      "title_ru": "Два прокурора",
-      "title_en": "Two Prosecutors",
-      "title_original": "Deux procureurs",
-      "overview_ru": "Фильм рассказывает о молодом прокуроре, который решает бросить вызов системе во время сталинского Большого террора в 1937 году, обнаружив письмо заключённого, в котором содержится отчаянная мольба о помощи.",
-      "overview_en": "In 1937, amidst Stalin's Great Terror, a newly appointed prosecutor for the USSR is made aware of alleged corruption in the Secret Police, and takes it upon himself to investigate.",
-      "year": 2025,
-      "genre_ids": [
-        18,
-        9648,
-        53,
-        36
-      ],
-      "genres_ru": [
-        "драма",
-        "детектив",
-        "триллер",
-        "история"
-      ],
-      "genres_en": [
-        "Drama",
-        "Mystery",
-        "Thriller",
-        "History"
-      ],
-      "digital_release_date": "2026-10-03",
-      "digital_release_country": "RO",
-      "production_country_code": "FR",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dU46ROG7HoP7biPtntaMTjkGbU6.jpg",
-      "imdb_rating": 7.1,
-      "imdb_votes": 2944,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1233413,
-      "imdb_id": "tt31193180",
-      "title_ru": "Грешники",
-      "title_en": "Sinners",
-      "title_original": "Sinners",
-      "overview_ru": "1932 год. После долгих лет отсутствия близнецы Смок и Стэк возвращаются в родной городок в дельте Миссисипи. Они успели повоевать в траншеях Первой мировой, а потом стали гангстерами в Чикаго. Братья выкупают у белого расиста территорию с хозяйственными постройками, чтобы открыть там музыкальный бар для рабочих с плантации. Гвоздь программы на открытии — сын проповедника, которому близнецы когда-то подарили гитару, и он играет блюз так хорошо, что привлекает внимание оказавшегося поблизости ирландского вампира.",
-      "overview_en": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back.",
-      "year": 2025,
-      "genre_ids": [
-        27,
-        28,
-        53
-      ],
-      "genres_ru": [
-        "ужасы",
-        "боевик",
-        "триллер"
-      ],
-      "genres_en": [
-        "Horror",
-        "Action",
-        "Thriller"
-      ],
-      "digital_release_date": "2026-10-04",
-      "digital_release_country": "PH",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg",
-      "imdb_rating": 7.5,
-      "imdb_votes": 530959,
+      "imdb_votes": 3018,
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
@@ -338,706 +126,12 @@
         "Family",
         "Animation"
       ],
-      "digital_release_date": "2026-10-05",
-      "digital_release_country": "GB",
+      "digital_release_date": "2026-11-02",
+      "digital_release_country": "US",
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 52320,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 950028,
-      "imdb_id": "tt14173636",
-      "title_ru": "Приглашение",
-      "title_en": "The Invite",
-      "title_original": "The Invite",
-      "overview_ru": "Джо и Анджела уже давно в браке, и у них 12-летняя дочь. Страсть и понимание в их отношениях давно уступили место ежедневным взаимным колкостям и ссорам. Единственное, что пока ещё сближает супругов — обсуждение Хока и Пины из квартиры этажом выше, ведь почти каждую ночь оттуда доносятся громкие страстные стоны и крики. Однажды Анджела к явному неудовольствию Джо приглашает тех самых соседей на ужин. Постепенно светская беседа переходит в неожиданное русло, когда выясняются различные пикантные подробности.",
-      "overview_en": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
-      "year": 2026,
-      "genre_ids": [
-        35,
-        18,
-        10749
-      ],
-      "genres_ru": [
-        "комедия",
-        "драма",
-        "мелодрама"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "digital_release_date": "2026-10-05",
-      "digital_release_country": "RO",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-      "imdb_rating": 7.5,
-      "imdb_votes": 68555,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 858024,
-      "imdb_id": "tt14905854",
-      "title_ru": "Хамнет: История, вдохновившая «Гамлета»",
-      "title_en": "Hamnet",
-      "title_original": "Hamnet",
-      "overview_ru": "После смерти сына Хамнета Агнес остаётся в Стратфорде с детьми, а Уильям Шекспир возвращается в Лондон, чтобы написать пьесу, которая станет одним из его величайших творений.",
-      "overview_en": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
-      "year": 2025,
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "genres_ru": [
-        "драма",
-        "мелодрама"
-      ],
-      "genres_en": [
-        "Drama",
-        "Romance"
-      ],
-      "digital_release_date": "2026-10-06",
-      "digital_release_country": "FR",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-      "imdb_rating": 7.8,
-      "imdb_votes": 138057,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 969681,
-      "imdb_id": "tt22084616",
-      "title_ru": "Человек-паук: Новый день",
-      "title_en": "Spider-Man: Brand New Day",
-      "title_original": "Spider-Man: Brand New Day",
-      "overview_ru": "Одинокий и повзрослевший Питер Паркер полностью посвящает себя борьбе с преступностью в Нью-Йорке, поскольку 4 года назад после заклинания Доктора Стрэнджа мир и все близкие забыли его. Но с ростом угроз и нагрузки на Человека-паука, его способности претерпевают странные изменения, способные поставить под угрозу его существование. Тем временем в городе случается новая цепочка преступлений, которая приводит к появлению одного из самых опасных противников в жизни Питера.",
-      "overview_en": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "year": 2026,
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "genres_ru": [
-        "фантастика",
-        "боевик",
-        "приключения"
-      ],
-      "genres_en": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "digital_release_date": "2026-10-06",
-      "digital_release_country": "US",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "imdb_rating": 8.0,
-      "imdb_votes": 327986,
-      "rating_checked_at": "2026-11-26T16:56:47Z"
-    },
-    {
-      "tmdb_id": 1084244,
-      "imdb_id": "tt29355505",
-      "title_ru": "История игрушек 5",
-      "title_en": "Toy Story 5",
-      "title_original": "Toy Story 5",
-      "overview_ru": "Жизнь игрушек Бонни меняется с появлением Лилипада - умного планшета, который становится новой любимицей девочки и постепенно отвлекает её от привычных игр. Джесси и остальные игрушки оказываются перед необычным противником, способным конкурировать с ними за внимание ребёнка. Когда ситуация осложняется исчезновением Джесси и Булзая, - Вуди и Базз вновь объединяются, чтобы спасти друзей и вернуть Бонни радость настоящих игр. Впереди их ждёт новое приключение, в котором столкнутся мир традиционных игрушек и современные технологии.",
-      "overview_en": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-      "year": 2026,
-      "genre_ids": [
-        16,
-        10751,
-        35,
-        12
-      ],
-      "genres_ru": [
-        "мультфильм",
-        "семейный",
-        "комедия",
-        "приключения"
-      ],
-      "genres_en": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Adventure"
-      ],
-      "digital_release_date": "2026-10-06",
-      "digital_release_country": "IL",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "imdb_rating": 7.4,
-      "imdb_votes": 81658,
-      "rating_checked_at": "2026-11-26T16:56:47Z"
-    },
-    {
-      "tmdb_id": 1088166,
-      "imdb_id": "tt11539996",
-      "title_ru": "Диспетчер",
-      "title_en": "Relay",
-      "title_original": "Relay",
-      "overview_ru": "Сара работала в компании, где выводили новый сорт пшеницы и решили игнорировать опасные побочные эффекты. Девушка выкрала отчёты с доказательствами, но теперь, опасаясь за свою жизнь, решила вернуть бумаги в обмен на гарантию собственной безопасности. Она обращается к анонимному специалисту, помогающему людям в подобных ситуациях, который общается со своими клиентами через специальную диспетчерскую службу.",
-      "overview_en": "A broker of lucrative payoffs between corrupt corporations and the individuals who threaten them breaks his own rules when a new client seeks his protection to stay alive.",
-      "year": 2025,
-      "genre_ids": [
-        28,
-        18,
-        53
-      ],
-      "genres_ru": [
-        "боевик",
-        "драма",
-        "триллер"
-      ],
-      "genres_en": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "digital_release_date": "2026-10-07",
-      "digital_release_country": "FR",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mpwccO2L8LUVtVTJTdgUVgoQqAo.jpg",
-      "imdb_rating": 7.0,
-      "imdb_votes": 41510,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1447853,
-      "imdb_id": "tt36150957",
-      "title_ru": "Oasis: Не оглядывайся в гневе",
-      "title_en": "Oasis: Don't Look Back in Anger",
-      "title_original": "Oasis: Don't Look Back in Anger",
-      "overview_ru": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
-      "overview_en": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
-      "year": 2026,
-      "genre_ids": [
-        99,
-        10402
-      ],
-      "genres_ru": [
-        "документальный",
-        "музыка"
-      ],
-      "genres_en": [
-        "Documentary",
-        "Music"
-      ],
-      "digital_release_date": "2026-10-09",
-      "digital_release_country": "US",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-      "imdb_rating": 8.6,
-      "imdb_votes": 801,
-      "rating_checked_at": "2026-11-26T16:56:47Z"
-    },
-    {
-      "tmdb_id": 1796809,
-      "imdb_id": "tt49058294",
-      "title_ru": "Remain Calm",
-      "title_en": "Remain Calm",
-      "title_original": "Remain Calm",
-      "overview_ru": "The story follows the two gas station clerks whose routine night shift turns into a fight for survival. A government agent warns them about Mr. Frett, a terrifying creature that tracks and hunts people who show any signs of anxiety, stress, or panic. To stay alive, the characters must force themselves into a state of aggressive positivity and calm.",
-      "overview_en": "The story follows the two gas station clerks whose routine night shift turns into a fight for survival. A government agent warns them about Mr. Frett, a terrifying creature that tracks and hunts people who show any signs of anxiety, stress, or panic. To stay alive, the characters must force themselves into a state of aggressive positivity and calm.",
-      "year": 2026,
-      "genre_ids": [
-        27
-      ],
-      "genres_ru": [
-        "ужасы"
-      ],
-      "genres_en": [
-        "Horror"
-      ],
-      "digital_release_date": "2026-10-12",
-      "digital_release_country": "US",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mwS8LsBd7FWp0XomfzVpynrGhHR.jpg",
-      "imdb_rating": 7.3,
-      "imdb_votes": 2372,
-      "rating_checked_at": "2026-11-30T19:15:44Z"
-    },
-    {
-      "tmdb_id": 1356670,
-      "imdb_id": "tt32204858",
-      "title_ru": "Ночная смена",
-      "title_en": "Late Shift",
-      "title_original": "Heldin",
-      "overview_ru": "Флория Линд работает медсестрой в недоукомплектованном отделении в больнице в Швейцарии. Несмотря на суматоху и постоянную нагрузку, Флория заботливо и уверенно ухаживает за пациентами, однако в стрессовой ситуации она допускает серьёзную ошибку.",
-      "overview_en": "Dedicated nurse Floria navigates the relentless pace of her hospital’s understaffed surgical ward with humanity and warmth. As her overnight shift intensifies, she is pushed to the brink in a race against time.",
-      "year": 2025,
-      "genre_ids": [
-        18
-      ],
-      "genres_ru": [
-        "драма"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-13",
-      "digital_release_country": "CN",
-      "production_country_code": "DE",
-      "poster_url": "https://image.tmdb.org/t/p/w500/2X2FZIYdXYNwDbStJhgeoVn0pWH.jpg",
-      "imdb_rating": 7.7,
-      "imdb_votes": 11566,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1227739,
-      "imdb_id": "tt26733325",
-      "title_ru": "Возвращение домой",
-      "title_en": "Homebound",
-      "title_original": "Homebound",
-      "overview_ru": "Двое друзей детства из маленькой деревни на севере Индии, далит Чандан и мусульманин Мохаммед, пытаются вырваться из бедности и избежать частых проявлений дискриминации, поступив на службу в полицию. Они сдают вступительный экзамен в полицейскую академию, на одно место в которой претендуют сотни кандидатов. Ожидание результатов экзамена занимает почти год, и Мохаммед устраивается на работу продавцом. Тем временем Чандан влюбляется в девушку и пытается поступить вместе с ней в университет, но из-за нехватки денег в семье ему приходится устроиться на работу на текстильной фабрике в Гуджарате. Мохаммед также оказывается на фабрике, и кажется, что дела у друзей идут в гору. Однако вскоре начинается пандемия COVID-19, и работа на фабрике останавливается.",
-      "overview_en": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
-      "year": 2025,
-      "genre_ids": [
-        18
-      ],
-      "genres_ru": [
-        "драма"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-14",
-      "digital_release_country": "RO",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
-      "imdb_rating": 7.9,
-      "imdb_votes": 14518,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1318413,
-      "imdb_id": "tt32547691",
-      "title_ru": "Давление",
-      "title_en": "Pressure",
-      "title_original": "Pressure",
-      "overview_ru": "Июнь 1944 года. Высадка в Нормандии, крупнейшая в истории морская десантная операция, уже подготовлена, и любая задержка грозит тем, что немецкая разведка раскроет планы союзников. Главному метеорологу Великобритании Джеймсу Стэггу предстоит убедить все командование союзных сил во главе с генералом Дуайтом Эйзенхауэром довериться его нестандартным методам и изменить планы операции. У ученых остается лишь 72 часа на точный прогноз сразу двух надвигающихся штормов, но от этого зависит судьба всего Западного фронта.",
-      "overview_en": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
-      "year": 2026,
-      "genre_ids": [
-        53,
-        36,
-        10752
-      ],
-      "genres_ru": [
-        "триллер",
-        "история",
-        "военный"
-      ],
-      "genres_en": [
-        "Thriller",
-        "History",
-        "War"
-      ],
-      "digital_release_date": "2026-10-18",
-      "digital_release_country": "BR",
-      "production_country_code": "GB",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
-      "imdb_rating": 7.3,
-      "imdb_votes": 37390,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1317149,
-      "imdb_id": "tt31514146",
-      "title_ru": "Я ругаюсь",
-      "title_en": "I Swear",
-      "title_original": "I Swear",
-      "overview_ru": "1983 год. Подросток из Шотландии Джон мечтает о футболе, но внезапно появившиеся тики делают его жертвой школьной травли. После нервного срыва ему диагностируют синдром Туретта. Вскоре о болезни Джона выходит документальный фильм, который приносит ему известность, но навсегда меняет жизнь семьи и осложняет отношения с матерью.",
-      "overview_en": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
-      "year": 2025,
-      "genre_ids": [
-        18,
-        36
-      ],
-      "genres_ru": [
-        "драма",
-        "история"
-      ],
-      "genres_en": [
-        "Drama",
-        "History"
-      ],
-      "digital_release_date": "2026-10-19",
-      "digital_release_country": "IL",
-      "production_country_code": "GB",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
-      "imdb_rating": 8.3,
-      "imdb_votes": 68158,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1255718,
-      "imdb_id": "tt27550504",
-      "title_ru": "Полицейский в штатском",
-      "title_en": "Plainclothes",
-      "title_original": "Plainclothes",
-      "overview_ru": "Подающий надежды офицер под прикрытием, которому поручено заманивать и арестовывать геев, бросает вызов служебным приказам, когда влюбляется в свою цель.",
-      "overview_en": "In 1990s New York, an undercover police officer receives an assignment to lure and arrest gay men. However, he's surprised to discover a scintillating connection with one of his targets. As their secret connection deepens and internal pressure to deliver arrests intensifies, he finds himself torn between duty and desire.",
-      "year": 2025,
-      "genre_ids": [
-        18,
-        10749,
-        80
-      ],
-      "genres_ru": [
-        "драма",
-        "мелодрама",
-        "криминал"
-      ],
-      "genres_en": [
-        "Drama",
-        "Romance",
-        "Crime"
-      ],
-      "digital_release_date": "2026-10-20",
-      "digital_release_country": "IT",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bT5QN5QARV5TblAt9jDVQQsnSec.jpg",
-      "imdb_rating": 7.0,
-      "imdb_votes": 5775,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1294698,
-      "imdb_id": "tt34794183",
-      "title_ru": "Дело №137",
-      "title_en": "Case 137",
-      "title_original": "Dossier 137",
-      "overview_ru": "2018 год. Во время протестов в Париже подросток тяжело ранен полицией. Сотрудник отдела внутренних расследований берется за проверку происшествия, однако с каждым днем дело становится все запутаннее. Свидетельства противоречивы, детали неочевидны, и понять, что произошло на самом деле, оказывается не так просто.",
-      "overview_en": "When Internal Affairs officer Stéphanie investigates a young man severely injured during a chaotic Paris demonstration and finds no police misconduct, the routine case hits close to home upon her discovering the victim is from her native town.",
-      "year": 2025,
-      "genre_ids": [
-        80,
-        18
-      ],
-      "genres_ru": [
-        "криминал",
-        "драма"
-      ],
-      "genres_en": [
-        "Crime",
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-22",
-      "digital_release_country": "CA",
-      "production_country_code": "FR",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4QL4LcsYX8mdNktst0CnyHQDRLg.jpg",
-      "imdb_rating": 7.2,
-      "imdb_votes": 4301,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1500536,
-      "imdb_id": "tt36598036",
-      "title_ru": "Нанкинский фотограф",
-      "title_en": "Dead to Rights",
-      "title_original": "南京照相馆",
-      "overview_ru": "1937-ой год. Чтобы спастись во время Нанкинской резни, почтальон Су Лючан выдаёт себя за сотрудника фотоателье. Однако он не только проявляет снимки для японцев, но и прячет в фотостудии группу китайских солдат и гражданских. А также пытается безопасно переправить беженцев и обнародовать доказательства военных преступлений японской армии.",
-      "overview_en": "During the 1937 Nanjing Massacre, a postman poses as a photo developer, helping Japanese forces while secretly sheltering Chinese refugees. He later risks his life evacuating them and revealing evidence of the atrocities.",
-      "year": 2025,
-      "genre_ids": [
-        10752,
-        18,
-        36
-      ],
-      "genres_ru": [
-        "военный",
-        "драма",
-        "история"
-      ],
-      "genres_en": [
-        "War",
-        "Drama",
-        "History"
-      ],
-      "digital_release_date": "2026-10-23",
-      "digital_release_country": "DE",
-      "production_country_code": "CN",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rx9xTly73NssFHPg9gKrX9tJdDI.jpg",
-      "imdb_rating": 7.6,
-      "imdb_votes": 3810,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1379266,
-      "imdb_id": "tt35231039",
-      "title_ru": "Национальное достояние",
-      "title_en": "Kokuho",
-      "title_original": "国宝",
-      "overview_ru": "Послевоенная Япония. После смерти отца-якудза парень становится актёром театра кабуки.",
-      "overview_en": "Nagasaki, 1964. Following the death of his Yakuza father,  the leader of a yakuza gang, gifted Kikuo is taken under the wing of famed Kabuki actor.  Alongside the great performer's only son, Shunsuke, he dedicates his life to the traditional artform. Over the ensuing decades, the destiny of the two young disciples entwines and twists – and only one will become the greatest Japanese master of Kabuki.",
-      "year": 2025,
-      "genre_ids": [
-        18
-      ],
-      "genres_ru": [
-        "драма"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "digital_release_date": "2026-10-24",
-      "digital_release_country": "RO",
-      "production_country_code": "JP",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8fHBOSOIUKNkQVsZvC7lfUDJo1W.jpg",
-      "imdb_rating": 7.5,
-      "imdb_votes": 6403,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1317288,
-      "imdb_id": "tt32916440",
-      "title_ru": "Марти Великолепный",
-      "title_en": "Marty Supreme",
-      "title_original": "Marty Supreme",
-      "overview_ru": "Молодой амбициозный парень Марти Маузер готов пойти на всё ради осуществления своей мечты, чтобы доказать всему миру, что для него нет ничего невозможного.",
-      "overview_en": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
-      "year": 2025,
-      "genre_ids": [
-        18,
-        53
-      ],
-      "genres_ru": [
-        "драма",
-        "триллер"
-      ],
-      "genres_en": [
-        "Drama",
-        "Thriller"
-      ],
-      "digital_release_date": "2026-10-26",
-      "digital_release_country": "TH",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
-      "imdb_rating": 7.5,
-      "imdb_votes": 223911,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1503762,
-      "imdb_id": "tt13609648",
-      "title_ru": "Разум и чувства",
-      "title_en": "Sense and Sensibility",
-      "title_original": "Sense and Sensibility",
-      "overview_ru": "Сестры Элинор и Марианна Дэшвуд вынуждены покинуть свое поместье в Суссексе, чтобы жить у дальнего родственника, сталкиваясь при этом как с романтическими, так и с финансовыми трудностями.",
-      "overview_en": "A charming, witty, and deeply relatable story of love and sisterhood.",
-      "year": 2026,
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "genres_ru": [
-        "драма",
-        "мелодрама"
-      ],
-      "genres_en": [
-        "Drama",
-        "Romance"
-      ],
-      "digital_release_date": "2026-10-26",
-      "digital_release_country": "GB",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
-      "imdb_rating": 7.2,
-      "imdb_votes": 1752,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1144107,
-      "imdb_id": "tt37284198",
-      "title_ru": "The Legend of Hei 2",
-      "title_en": "The Legend of Hei 2",
-      "title_original": "罗小黑战记 2",
-      "overview_ru": "When an attack shatters the fragile peace between the spirit world and humanity, Hei teams up with Luye, the last disciple of his Shifu Wuxian, to expose a conspiracy that threatens both realms - and the bond they've sworn to protect.",
-      "overview_en": "When an attack shatters the fragile peace between the spirit world and humanity, Hei teams up with Luye, the last disciple of his Shifu Wuxian, to expose a conspiracy that threatens both realms - and the bond they've sworn to protect.",
-      "year": 2025,
-      "genre_ids": [
-        16,
-        14,
-        28,
-        12
-      ],
-      "genres_ru": [
-        "мультфильм",
-        "фэнтези",
-        "боевик",
-        "приключения"
-      ],
-      "genres_en": [
-        "Animation",
-        "Fantasy",
-        "Action",
-        "Adventure"
-      ],
-      "digital_release_date": "2026-10-26",
-      "digital_release_country": "PL",
-      "production_country_code": "CN",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dRCUBiTKtsmju3fmSS4MK0ywcqR.jpg",
-      "imdb_rating": 8.1,
-      "imdb_votes": 2055,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1329016,
-      "imdb_id": "tt33095251",
-      "title_ru": "Тони",
-      "title_en": "Tony",
-      "title_original": "Tony",
-      "overview_ru": "Лето в Провинстауне пахнет океаном, солнцем и устрицами, а целый год здесь умещается в несколько курортных месяцев. 19-летний Тони приезжает сюда без чётких планов на жизнь — с амбициями стать писателем и желанием покорить девушку. Случайная подработка на кухне местного ресторана превращает беззаботные каникулы в головокружительное погружение в мир хаоса, адреналина и страсти.",
-      "overview_en": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
-      "year": 2026,
-      "genre_ids": [
-        18,
-        35
-      ],
-      "genres_ru": [
-        "драма",
-        "комедия"
-      ],
-      "genres_en": [
-        "Drama",
-        "Comedy"
-      ],
-      "digital_release_date": "2026-10-26",
-      "digital_release_country": "DE",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-      "imdb_rating": 7.6,
-      "imdb_votes": 8219,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1465063,
-      "imdb_id": "tt36583977",
-      "title_ru": "Остров забвения",
-      "title_en": "Forgotten Island",
-      "title_original": "Forgotten Island",
-      "overview_ru": "На Филиппинах 1990-ых годов две лучшие подруги, Джо и Раисса, готовятся расстаться после окончания школы: Раисса должна уехать в США вместе с родителями. В последнюю ночь перед её отъездом девушки неожиданно попадают в таинственный мир Накали — остров, населённый магическими и мифическими существами. Здесь они обнаруживают, что чем дольше остаются на острове, тем быстрее исчезают их воспоминания. Теперь Джо и Раиссе предстоит найти способ вернуться домой, пока они окончательно не забудут друг друга и всё, что связывало их в прошлом.",
-      "overview_en": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
-      "year": 2026,
-      "genre_ids": [
-        16,
-        14,
-        12
-      ],
-      "genres_ru": [
-        "мультфильм",
-        "фэнтези",
-        "приключения"
-      ],
-      "genres_en": [
-        "Animation",
-        "Fantasy",
-        "Adventure"
-      ],
-      "digital_release_date": "2026-10-27",
-      "digital_release_country": "US",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-      "imdb_rating": 7.7,
-      "imdb_votes": 1331,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1165369,
-      "imdb_id": "tt35856133",
-      "title_ru": "Де Голль. Часть 2. Свобода",
-      "title_en": "De Gaulle: Liberté",
-      "title_original": "La Bataille de Gaulle : J'écris ton nom",
-      "overview_ru": "1943 год. Де Голль уже не одинокий изгнанник, но впереди новая борьба: Францию могут освободить, не позволив ей самой определить своё будущее. Пока генерал Леклерк ведёт силы «Свободной Франции» через Северную Африку, Жан Мулен под именем «Рекс» объединяет разрозненные движения Сопротивления. В подполье продолжает борьбу и Ливия. На фоне боёв, предательств и дипломатических столкновений де Голль вступает в политическую дуэль с Анри Жиро и союзниками, отстаивая право Франции говорить собственным голосом.",
-      "overview_en": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
-      "year": 2026,
-      "genre_ids": [
-        18,
-        10752,
-        36
-      ],
-      "genres_ru": [
-        "драма",
-        "военный",
-        "история"
-      ],
-      "genres_en": [
-        "Drama",
-        "War",
-        "History"
-      ],
-      "digital_release_date": "2026-10-29",
-      "digital_release_country": "FR",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/297x0HIqSCp19pN9wlduK9PONRv.jpg",
-      "imdb_rating": 8.0,
-      "imdb_votes": 1748,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
-    },
-    {
-      "tmdb_id": 1339713,
-      "imdb_id": "tt37287335",
-      "title_ru": "Обсессия",
-      "title_en": "Obsession",
-      "title_original": "Obsession",
-      "overview_ru": "Безнадёжный романтик Беар давно и безответно влюблён в красавицу Ники. Однажды в магазине эзотерики он находит странную безделушку — волшебную палочку. Если её сломать, исполнится твоё заветное желание. Беар загадывает, чтобы Ники любила его больше всех на свете. И девушка правда в него влюбляется. Однако его счастью быстро приходит конец. Парень замечает, что Ники буквально им одержима, а её знаки внимания становятся всё более пугающими. Оказывается, желание парня исполнилось, но совсем не так, как он мечтал.",
-      "overview_en": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "year": 2026,
-      "genre_ids": [
-        27,
-        53
-      ],
-      "genres_ru": [
-        "ужасы",
-        "триллер"
-      ],
-      "genres_en": [
-        "Horror",
-        "Thriller"
-      ],
-      "digital_release_date": "2026-10-30",
-      "digital_release_country": "CN",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-      "imdb_rating": 7.8,
-      "imdb_votes": 392842,
-      "rating_checked_at": "2026-11-26T16:56:47Z"
-    },
-    {
-      "tmdb_id": 1124142,
-      "imdb_id": "tt27706593",
-      "title_ru": "Гнев улья",
-      "title_en": "The Rivals of Amziah King",
-      "title_original": "The Rivals of Amziah King",
-      "overview_ru": "Небольшой город в штате Оклахома. Харизматичный Амзиа Кинг руководит группой блюграсс-музыкантов и одновременно управляет ведущим в городе предприятием по производству мёда. Однажды в город возвращается Катери, его приёмная дочь, и Амзиа решает восстановить связь и привлечь девушку к семейному бизнесу, предложив вместе с ним ухаживать за пасекой. Катери с радостью соглашается и постепенно втягивается в новое для неё дело. Но однажды все ульи похищают.",
-      "overview_en": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
-      "year": 2026,
-      "genre_ids": [
-        80,
-        18,
-        53
-      ],
-      "genres_ru": [
-        "криминал",
-        "драма",
-        "триллер"
-      ],
-      "genres_en": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "digital_release_date": "2026-11-01",
-      "digital_release_country": "NZ",
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
-      "imdb_rating": 7.3,
-      "imdb_votes": 3018,
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
@@ -1100,6 +194,35 @@
       "imdb_rating": 7.0,
       "imdb_votes": 31970,
       "rating_checked_at": "2026-11-26T16:56:47Z"
+    },
+    {
+      "tmdb_id": 1503762,
+      "imdb_id": "tt13609648",
+      "title_ru": "Разум и чувства",
+      "title_en": "Sense and Sensibility",
+      "title_original": "Sense and Sensibility",
+      "overview_ru": "Сестры Элинор и Марианна Дэшвуд вынуждены покинуть свое поместье в Суссексе, чтобы жить у дальнего родственника, сталкиваясь при этом как с романтическими, так и с финансовыми трудностями.",
+      "overview_en": "A charming, witty, and deeply relatable story of love and sisterhood.",
+      "year": 2026,
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "genres_ru": [
+        "драма",
+        "мелодрама"
+      ],
+      "genres_en": [
+        "Drama",
+        "Romance"
+      ],
+      "digital_release_date": "2026-11-03",
+      "digital_release_country": "US",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+      "imdb_rating": 7.2,
+      "imdb_votes": 1752,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
       "tmdb_id": 1419406,
@@ -1198,6 +321,38 @@
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
+      "tmdb_id": 1465063,
+      "imdb_id": "tt36583977",
+      "title_ru": "Остров забвения",
+      "title_en": "Forgotten Island",
+      "title_original": "Forgotten Island",
+      "overview_ru": "На Филиппинах 1990-ых годов две лучшие подруги, Джо и Раисса, готовятся расстаться после окончания школы: Раисса должна уехать в США вместе с родителями. В последнюю ночь перед её отъездом девушки неожиданно попадают в таинственный мир Накали — остров, населённый магическими и мифическими существами. Здесь они обнаруживают, что чем дольше остаются на острове, тем быстрее исчезают их воспоминания. Теперь Джо и Раиссе предстоит найти способ вернуться домой, пока они окончательно не забудут друг друга и всё, что связывало их в прошлом.",
+      "overview_en": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
+      "year": 2026,
+      "genre_ids": [
+        16,
+        14,
+        12
+      ],
+      "genres_ru": [
+        "мультфильм",
+        "фэнтези",
+        "приключения"
+      ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "digital_release_date": "2026-11-08",
+      "digital_release_country": "BR",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
+      "imdb_rating": 7.7,
+      "imdb_votes": 1331,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
       "tmdb_id": 1263337,
       "imdb_id": "tt7526136",
       "title_ru": "Сердце зверя",
@@ -1225,6 +380,125 @@
       "imdb_rating": 7.1,
       "imdb_votes": 44562,
       "rating_checked_at": "2026-11-26T16:56:47Z"
+    },
+    {
+      "tmdb_id": 1161617,
+      "imdb_id": "tt26394837",
+      "title_ru": "Код 3",
+      "title_en": "Code 3",
+      "title_original": "Code 3",
+      "overview_ru": "Рассказ о парамедике, который настолько измотан работой, что вынужден уволиться. Однако перед этим он должен отработать последнюю 24-часовую смену, чтобы обучить своего преемника.",
+      "overview_en": "A burned-out paramedic tries to survive his last 24 hours on the job while training a new recruit.",
+      "year": 2025,
+      "genre_ids": [
+        35,
+        28,
+        18
+      ],
+      "genres_ru": [
+        "комедия",
+        "боевик",
+        "драма"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Action",
+        "Drama"
+      ],
+      "digital_release_date": "2026-11-12",
+      "digital_release_country": "BR",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
+      "imdb_rating": 7.2,
+      "imdb_votes": 22648,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
+      "tmdb_id": 969681,
+      "imdb_id": "tt22084616",
+      "title_ru": "Человек-паук: Новый день",
+      "title_en": "Spider-Man: Brand New Day",
+      "title_original": "Spider-Man: Brand New Day",
+      "overview_ru": "Одинокий и повзрослевший Питер Паркер полностью посвящает себя борьбе с преступностью в Нью-Йорке, поскольку 4 года назад после заклинания Доктора Стрэнджа мир и все близкие забыли его. Но с ростом угроз и нагрузки на Человека-паука, его способности претерпевают странные изменения, способные поставить под угрозу его существование. Тем временем в городе случается новая цепочка преступлений, которая приводит к появлению одного из самых опасных противников в жизни Питера.",
+      "overview_en": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "year": 2026,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "genres_ru": [
+        "фантастика",
+        "боевик",
+        "приключения"
+      ],
+      "genres_en": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "digital_release_date": "2026-11-13",
+      "digital_release_country": "CN",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "imdb_rating": 8.0,
+      "imdb_votes": 327986,
+      "rating_checked_at": "2026-11-26T16:56:47Z"
+    },
+    {
+      "tmdb_id": 1339713,
+      "imdb_id": "tt37287335",
+      "title_ru": "Обсессия",
+      "title_en": "Obsession",
+      "title_original": "Obsession",
+      "overview_ru": "Безнадёжный романтик Беар давно и безответно влюблён в красавицу Ники. Однажды в магазине эзотерики он находит странную безделушку — волшебную палочку. Если её сломать, исполнится твоё заветное желание. Беар загадывает, чтобы Ники любила его больше всех на свете. И девушка правда в него влюбляется. Однако его счастью быстро приходит конец. Парень замечает, что Ники буквально им одержима, а её знаки внимания становятся всё более пугающими. Оказывается, желание парня исполнилось, но совсем не так, как он мечтал.",
+      "overview_en": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "year": 2026,
+      "genre_ids": [
+        27,
+        53
+      ],
+      "genres_ru": [
+        "ужасы",
+        "триллер"
+      ],
+      "genres_en": [
+        "Horror",
+        "Thriller"
+      ],
+      "digital_release_date": "2026-11-14",
+      "digital_release_country": "BR",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "imdb_rating": 7.8,
+      "imdb_votes": 392842,
+      "rating_checked_at": "2026-11-26T16:56:47Z"
+    },
+    {
+      "tmdb_id": 1464883,
+      "imdb_id": "tt36580119",
+      "title_ru": "Президентский торт",
+      "title_en": "The President's Cake",
+      "title_original": "The President's Cake",
+      "overview_ru": "Ирак, 1990-е годы. Учитель поручает 9-летней Ламии испечь торт ко дню рождения Саддама Хуссейна, угрожая наказанием, если девочка не справится. Ламия отправляется с бабушкой в соседний город за ингредиентами, однако поездка оборачивается приключением.",
+      "overview_en": "While people across 1990’s Iraq struggle to survive, 9-year-old Lamia has been selected to prepare a cake to celebrate the President’s birthday. In a landscape of fear and scarcity, where basic ingredients are nearly impossible to find, Lamia sets out on a determined journey throughout the big city in search of eggs, flour, and sugar. Accompanied by her grandmother, her loyal friend Saeed, and her pet rooster Hindi, she navigates vendors and police officers along the way.",
+      "year": 2026,
+      "genre_ids": [
+        18
+      ],
+      "genres_ru": [
+        "драма"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "digital_release_date": "2026-11-16",
+      "digital_release_country": "FR",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/uSrozVUxIUaer6FIUHHFtOdbqj8.jpg",
+      "imdb_rating": 7.5,
+      "imdb_votes": 4747,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
       "tmdb_id": 1368337,
@@ -1256,6 +530,70 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "imdb_rating": 8.4,
       "imdb_votes": 544815,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
+      "tmdb_id": 1165369,
+      "imdb_id": "tt35856133",
+      "title_ru": "Де Голль. Часть 2. Свобода",
+      "title_en": "De Gaulle: Liberté",
+      "title_original": "La Bataille de Gaulle : J'écris ton nom",
+      "overview_ru": "1943 год. Де Голль уже не одинокий изгнанник, но впереди новая борьба: Францию могут освободить, не позволив ей самой определить своё будущее. Пока генерал Леклерк ведёт силы «Свободной Франции» через Северную Африку, Жан Мулен под именем «Рекс» объединяет разрозненные движения Сопротивления. В подполье продолжает борьбу и Ливия. На фоне боёв, предательств и дипломатических столкновений де Голль вступает в политическую дуэль с Анри Жиро и союзниками, отстаивая право Франции говорить собственным голосом.",
+      "overview_en": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
+      "year": 2026,
+      "genre_ids": [
+        18,
+        10752,
+        36
+      ],
+      "genres_ru": [
+        "драма",
+        "военный",
+        "история"
+      ],
+      "genres_en": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "digital_release_date": "2026-11-19",
+      "digital_release_country": "BR",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/297x0HIqSCp19pN9wlduK9PONRv.jpg",
+      "imdb_rating": 8.0,
+      "imdb_votes": 1748,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
+      "tmdb_id": 1318413,
+      "imdb_id": "tt32547691",
+      "title_ru": "Давление",
+      "title_en": "Pressure",
+      "title_original": "Pressure",
+      "overview_ru": "Июнь 1944 года. Высадка в Нормандии, крупнейшая в истории морская десантная операция, уже подготовлена, и любая задержка грозит тем, что немецкая разведка раскроет планы союзников. Главному метеорологу Великобритании Джеймсу Стэггу предстоит убедить все командование союзных сил во главе с генералом Дуайтом Эйзенхауэром довериться его нестандартным методам и изменить планы операции. У ученых остается лишь 72 часа на точный прогноз сразу двух надвигающихся штормов, но от этого зависит судьба всего Западного фронта.",
+      "overview_en": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+      "year": 2026,
+      "genre_ids": [
+        53,
+        36,
+        10752
+      ],
+      "genres_ru": [
+        "триллер",
+        "история",
+        "военный"
+      ],
+      "genres_en": [
+        "Thriller",
+        "History",
+        "War"
+      ],
+      "digital_release_date": "2026-11-19",
+      "digital_release_country": "LT",
+      "production_country_code": "GB",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+      "imdb_rating": 7.3,
+      "imdb_votes": 37390,
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
@@ -1317,6 +655,35 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 199903,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
+      "tmdb_id": 1329016,
+      "imdb_id": "tt33095251",
+      "title_ru": "Тони",
+      "title_en": "Tony",
+      "title_original": "Tony",
+      "overview_ru": "Лето в Провинстауне пахнет океаном, солнцем и устрицами, а целый год здесь умещается в несколько курортных месяцев. 19-летний Тони приезжает сюда без чётких планов на жизнь — с амбициями стать писателем и желанием покорить девушку. Случайная подработка на кухне местного ресторана превращает беззаботные каникулы в головокружительное погружение в мир хаоса, адреналина и страсти.",
+      "overview_en": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "year": 2026,
+      "genre_ids": [
+        18,
+        35
+      ],
+      "genres_ru": [
+        "драма",
+        "комедия"
+      ],
+      "genres_en": [
+        "Drama",
+        "Comedy"
+      ],
+      "digital_release_date": "2026-11-20",
+      "digital_release_country": "US",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "imdb_rating": 7.6,
+      "imdb_votes": 8219,
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
@@ -1535,6 +902,41 @@
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
+      "tmdb_id": 1560520,
+      "imdb_id": "tt32333324",
+      "title_ru": "Бэтмен: Падение рыцаря. Часть первая",
+      "title_en": "Batman: Knightfall Part 1: Knightfall",
+      "title_original": "Batman: Knightfall Part 1: Knightfall",
+      "overview_ru": "Когда таинственный исполин, известный лишь как Бэйн, освобождает из лечебницы Аркхем всех заклятых врагов Бэтмена, Крестоносец в плаще оказывается на пределе своих психических и физических сил.",
+      "overview_en": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+      "year": 2026,
+      "genre_ids": [
+        16,
+        28,
+        12,
+        18
+      ],
+      "genres_ru": [
+        "мультфильм",
+        "боевик",
+        "приключения",
+        "драма"
+      ],
+      "genres_en": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "digital_release_date": "2026-12-07",
+      "digital_release_country": "US",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "imdb_rating": 7.8,
+      "imdb_votes": 7682,
+      "rating_checked_at": "2026-12-02T02:30:34Z"
+    },
+    {
       "tmdb_id": 857800,
       "imdb_id": "tt10365912",
       "title_ru": "Становясь Led Zeppelin",
@@ -1617,7 +1019,7 @@
         "Science Fiction"
       ],
       "digital_release_date": "2026-12-08",
-      "digital_release_country": "BR",
+      "digital_release_country": "US",
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "imdb_rating": 7.5,
@@ -1657,6 +1059,38 @@
       "rating_checked_at": "2026-11-28T15:33:24Z"
     },
     {
+      "tmdb_id": 950028,
+      "imdb_id": "tt14173636",
+      "title_ru": "Приглашение",
+      "title_en": "The Invite",
+      "title_original": "The Invite",
+      "overview_ru": "Джо и Анджела уже давно в браке, и у них 12-летняя дочь. Страсть и понимание в их отношениях давно уступили место ежедневным взаимным колкостям и ссорам. Единственное, что пока ещё сближает супругов — обсуждение Хока и Пины из квартиры этажом выше, ведь почти каждую ночь оттуда доносятся громкие страстные стоны и крики. Однажды Анджела к явному неудовольствию Джо приглашает тех самых соседей на ужин. Постепенно светская беседа переходит в неожиданное русло, когда выясняются различные пикантные подробности.",
+      "overview_en": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "year": 2026,
+      "genre_ids": [
+        35,
+        18,
+        10749
+      ],
+      "genres_ru": [
+        "комедия",
+        "драма",
+        "мелодрама"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "digital_release_date": "2026-12-11",
+      "digital_release_country": "BR",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "imdb_rating": 7.5,
+      "imdb_votes": 68555,
+      "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
       "tmdb_id": 1432474,
       "imdb_id": "tt34895535",
       "title_ru": "Нимроды",
@@ -1683,7 +1117,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 1188,
-      "rating_checked_at": "2026-11-24T17:47:31Z"
+      "rating_checked_at": "2026-12-02T02:30:34Z"
     },
     {
       "tmdb_id": 1061474,
