@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T02:30:34Z",
+  "generated_at": "2026-12-03T07:22:01Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 40,
+  "count": 43,
   "movies": [
     {
       "tmdb_id": 1165366,
@@ -332,17 +332,23 @@
       "genre_ids": [
         16,
         14,
-        12
+        12,
+        10751,
+        35
       ],
       "genres_ru": [
         "мультфильм",
         "фэнтези",
-        "приключения"
+        "приключения",
+        "семейный",
+        "комедия"
       ],
       "genres_en": [
         "Animation",
         "Fantasy",
-        "Adventure"
+        "Adventure",
+        "Family",
+        "Comedy"
       ],
       "digital_release_date": "2026-11-08",
       "digital_release_country": "BR",
@@ -719,7 +725,7 @@
       "title_en": "Wicker",
       "title_original": "Wicker",
       "overview_ru": "Одинокая рыбачка, живущая на окраине небольшой прибрежной деревни, всю жизнь терпит насмешки от своих соседей. Однажды, устав от одиночества, она обращается к местному корзинщику и заказывает себе мужа, сплетённого из лозы. Её неожиданная привязанность к причудливому творению пробуждает ревность и угрожает порядкам деревни.",
-      "overview_en": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+      "overview_en": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "year": 2026,
       "genre_ids": [
         10749,
@@ -804,6 +810,64 @@
       "imdb_rating": 8.3,
       "imdb_votes": 1083,
       "rating_checked_at": "2026-11-26T16:56:47Z"
+    },
+    {
+      "tmdb_id": 1124566,
+      "imdb_id": "tt27714581",
+      "title_ru": "Сентиментальная ценность",
+      "title_en": "Sentimental Value",
+      "title_original": "Affeksjonsverdi",
+      "overview_ru": "После смерти бывшей жены некогда знаменитый кинорежиссёр Густав Борг приезжает на похороны. Он встречается со взрослыми дочерьми, с которыми не виделся много лет, и предлагает старшей дочери Норе, театральной актрисе, роль в своём новом фильме. Густав собирается снимать картину по очень личному сценарию и в доме, где жило несколько поколений его семьи, но обиженная на отца Нора отказывается. Тогда её место занимает молодая голливудская звезда.",
+      "overview_en": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star.",
+      "year": 2025,
+      "genre_ids": [
+        18
+      ],
+      "genres_ru": [
+        "драма"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "digital_release_date": "2026-11-29",
+      "digital_release_country": "CN",
+      "production_country_code": "FR",
+      "poster_url": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
+      "imdb_rating": 7.7,
+      "imdb_votes": 91204,
+      "rating_checked_at": "2026-12-03T07:22:01Z"
+    },
+    {
+      "tmdb_id": 1325734,
+      "imdb_id": "tt33071426",
+      "title_ru": "Вот это драма!",
+      "title_en": "The Drama",
+      "title_original": "The Drama",
+      "overview_ru": "Чарли и Эмма познакомились в кафе два года назад, а через неделю должны пожениться. Они активно готовятся к торжеству: репетируют свадебный танец, общаются с диджеем и фотографом и выбирают напитки на праздничный стол. Однажды за ужином с друзьями Эмма раскрывает неожиданный секрет своего прошлого, и это откровение вынуждает Чарли задуматься, знает ли он её на самом деле.",
+      "overview_en": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails.",
+      "year": 2026,
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ],
+      "genres_ru": [
+        "мелодрама",
+        "комедия",
+        "драма"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "digital_release_date": "2026-12-01",
+      "digital_release_country": "JP",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+      "imdb_rating": 7.1,
+      "imdb_votes": 134533,
+      "rating_checked_at": "2026-12-03T07:22:01Z"
     },
     {
       "tmdb_id": 1422041,
@@ -1149,7 +1213,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 443733,
-      "rating_checked_at": "2026-11-25T17:16:26Z"
+      "rating_checked_at": "2026-12-03T07:22:01Z"
     },
     {
       "tmdb_id": 1405769,
@@ -1208,6 +1272,32 @@
       "imdb_rating": 7.6,
       "imdb_votes": 1190,
       "rating_checked_at": "2026-11-28T15:33:24Z"
+    },
+    {
+      "tmdb_id": 1288251,
+      "imdb_id": "tt9018874",
+      "title_ru": "Hello Beautiful",
+      "title_en": "Hello Beautiful",
+      "title_original": "Hello Beautiful",
+      "overview_ru": "Hello Beautiful is a powerful and emotionally charged film that delves into the harrowing yet transformative journey of Willow, a successful model whose life is shattered by a devastating breast cancer diagnosis. Based on Christine Handy's bestselling novel Walk Beside Me, the film explores themes of identity, resilience, and the enduring strength of the human spirit in the face of unimaginable adversity.",
+      "overview_en": "Hello Beautiful is a powerful and emotionally charged film that delves into the harrowing yet transformative journey of Willow, a successful model whose life is shattered by a devastating breast cancer diagnosis. Based on Christine Handy's bestselling novel Walk Beside Me, the film explores themes of identity, resilience, and the enduring strength of the human spirit in the face of unimaginable adversity.",
+      "year": 2027,
+      "genre_ids": [
+        18
+      ],
+      "genres_ru": [
+        "драма"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "digital_release_date": "2027-01-19",
+      "digital_release_country": "US",
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
+      "imdb_rating": 8.5,
+      "imdb_votes": 1128,
+      "rating_checked_at": "2026-12-03T07:22:01Z"
     },
     {
       "tmdb_id": 1311031,
