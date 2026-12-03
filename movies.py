@@ -78,6 +78,8 @@ class Candidate:
     genres_en: List[str]
     digital_date: date
     digital_country: str
+    digital_releases: List[Tuple[date, str]]
+    primary_digital_release: Tuple[date, str]
     production_country_code: Optional[str]
     poster_url: Optional[str]
 
@@ -280,28 +282,29 @@ def load_genres(
     return result
 
 
-def select_digital_release(
+def select_digital_releases(
     detail: Dict[str, Any],
-    window: ReleaseWindow,
-) -> Optional[Tuple[date, str]]:
+) -> List[Tuple[date, str]]:
+    """Return every unique digital release date and its country.
+
+    The list is intentionally not filtered by the current discovery window:
+    the primary release must stay the same when the window moves forward.
+    """
+
     release_dates = detail.get("release_dates")
     if not isinstance(release_dates, dict):
-        return None
+        return []
     results = release_dates.get("results")
     if not isinstance(results, list):
-        return None
+        return []
 
-    priority = {
-        "us": 0, "gb": 1, "ca": 2, "au": 3, "nz": 4,
-        "ie": 5, "de": 6, "fr": 7, "it": 8, "es": 9,
-        "jp": 10, "ru": 11,
-    }
-    best: Optional[Tuple[date, int, str]] = None
-
+    releases: Dict[Tuple[date, str], None] = {}
     for country_entry in results:
         if not isinstance(country_entry, dict):
             continue
         country = str(country_entry.get("iso_3166_1") or "").upper()
+        if not country:
+            continue
         dates = country_entry.get("release_dates")
         if not isinstance(dates, list):
             continue
@@ -314,19 +317,41 @@ def select_digital_release(
             if release_type != 4:
                 continue
             released = parse_date(release.get("release_date"))
-            if released is None or released < window.start or released > window.end:
-                continue
-            candidate = (
-                released,
-                priority.get(country.lower(), 99),
-                country,
-            )
-            if best is None or candidate < best:
-                best = candidate
+            if released is not None:
+                releases[(released, country)] = None
 
-    if best is None:
-        return None
-    return best[0], best[2]
+    return sorted(releases)
+
+
+def choose_primary_release(
+    releases: List[Tuple[date, str]],
+    production_country: Optional[str],
+) -> Tuple[date, str]:
+    """Choose a stable primary release by country priority, not by date."""
+
+    if not releases:
+        raise ValueError("No digital releases")
+
+    priorities: List[str] = []
+    if production_country:
+        priorities.append(production_country)
+    priorities.extend(
+        ["US", "GB", "CA", "AU", "NZ", "IE", "DE",
+         "FR", "IT", "ES", "JP", "RU"]
+    )
+
+    by_country: Dict[str, List[date]] = {}
+    for released, country in releases:
+        by_country.setdefault(country, []).append(released)
+
+    for country in priorities:
+        dates = by_country.get(country)
+        if dates:
+            return min(dates), country
+
+    return min(releases)
+
+
 
 
 def discover_ids_for_region(
@@ -574,7 +599,7 @@ def fetch_tmdb_detail(
 
 def build_candidate(
     detail: Dict[str, Any],
-    digital: Tuple[date, str],
+    digital_releases: List[Tuple[date, str]],
     genres_ru: Dict[int, str],
     genres_en: Dict[int, str],
     min_year: int,
@@ -641,6 +666,13 @@ def build_candidate(
     elif country_codes:
         production_country_code = country_codes[0]
 
+    if not digital_releases:
+        return None
+    primary = choose_primary_release(
+        digital_releases,
+        production_country_code,
+    )
+
     poster_path = detail.get("poster_path")
     poster_url = (
         f"{IMAGE_BASE}{poster_path}"
@@ -660,8 +692,10 @@ def build_candidate(
         genre_ids=genre_ids,
         genres_ru=[genres_ru[g] for g in genre_ids if g in genres_ru],
         genres_en=[genres_en[g] for g in genre_ids if g in genres_en],
-        digital_date=digital[0],
-        digital_country=digital[1],
+        digital_date=primary[0],
+        digital_country=primary[1],
+        digital_releases=digital_releases,
+        primary_digital_release=primary,
         production_country_code=production_country_code,
         poster_url=poster_url,
     )
@@ -880,12 +914,12 @@ def main(argv: Optional[List[str]] = None) -> int:
 
             if not isinstance(detail.get("release_dates"), dict):
                 missing_release_dates += 1
-            digital = select_digital_release(detail, window)
-            if digital is not None:
+            digital_releases = select_digital_releases(detail)
+            if digital_releases:
                 digital_found += 1
                 candidate = build_candidate(
                     detail,
-                    digital,
+                    digital_releases,
                     genres_ru,
                     genres_en,
                     args.min_year,
@@ -967,12 +1001,14 @@ def main(argv: Optional[List[str]] = None) -> int:
             )
             if not isinstance(detail, dict):
                 continue
-            digital = select_digital_release(detail, window)
-            if digital is None:
-                digital = (item.digital_date, item.digital_country)
+            digital_releases = select_digital_releases(detail)
+            if not digital_releases:
+                digital_releases = [
+                    (item.digital_date, item.digital_country)
+                ]
             candidate = build_candidate(
                 detail,
-                digital,
+                digital_releases,
                 genres_ru,
                 genres_en,
                 args.min_year,
@@ -1061,6 +1097,17 @@ def main(argv: Optional[List[str]] = None) -> int:
                 "genres_en": candidate.genres_en,
                 "digital_release_date": candidate.digital_date.isoformat(),
                 "digital_release_country": candidate.digital_country,
+                "digital_releases": [
+                    {
+                        "date": released.isoformat(),
+                        "country": country,
+                    }
+                    for released, country in candidate.digital_releases
+                ],
+                "primary_digital_release": {
+                    "date": candidate.primary_digital_release[0].isoformat(),
+                    "country": candidate.primary_digital_release[1],
+                },
                 "production_country_code": candidate.production_country_code,
                 "poster_url": candidate.poster_url,
                 "imdb_rating": round(rating, 1),
