@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:57:41.329359Z",
+  "generated_at": "2026-12-05T23:39:26.675252Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -51369,22 +51369,6 @@
       "away_team_code": "STO"
     },
     {
-      "fixture_id": "401879210",
-      "kickoff_utc": "2026-12-05T15:00:00Z",
-      "tournament": "Premier League",
-      "country": "England",
-      "stage": "2026-27 English Premier League",
-      "season": 2026,
-      "league_id": "700",
-      "league_slug": "eng.1",
-      "home_team_id": "360",
-      "home_team": "Manchester United",
-      "home_team_code": "MAN",
-      "away_team_id": "388",
-      "away_team": "Coventry City",
-      "away_team_code": "COV"
-    },
-    {
       "fixture_id": "401879211",
       "kickoff_utc": "2026-12-05T15:00:00Z",
       "tournament": "Premier League",
@@ -51495,6 +51479,22 @@
       "away_team_id": "120",
       "away_team": "Vicenza",
       "away_team_code": "VIC"
+    },
+    {
+      "fixture_id": "401879210",
+      "kickoff_utc": "2026-12-05T16:35:00Z",
+      "tournament": "Premier League",
+      "country": "England",
+      "stage": "2026-27 English Premier League",
+      "season": 2026,
+      "league_id": "700",
+      "league_slug": "eng.1",
+      "home_team_id": "360",
+      "home_team": "Manchester United",
+      "home_team_code": "MAN",
+      "away_team_id": "388",
+      "away_team": "Coventry City",
+      "away_team_code": "COV"
     },
     {
       "fixture_id": "401879788",
@@ -55833,6 +55833,22 @@
       "away_team_code": "NSR"
     },
     {
+      "fixture_id": "401938082",
+      "kickoff_utc": "2026-12-16T18:00:00Z",
+      "tournament": "Copa del Rey",
+      "country": "Spain",
+      "stage": "2026-27 Spanish Copa del Rey, Round of 32",
+      "season": 2026,
+      "league_id": "3951",
+      "league_slug": "esp.copa_del_rey",
+      "home_team_id": "131470",
+      "home_team": "Reus FC Reddis",
+      "home_team_code": "REU",
+      "away_team_id": "89",
+      "away_team": "Real Sociedad",
+      "away_team_code": "RSO"
+    },
+    {
       "fixture_id": "401938085",
       "kickoff_utc": "2026-12-16T18:00:00Z",
       "tournament": "Copa del Rey",
@@ -55897,22 +55913,6 @@
       "away_team_code": "OSA"
     },
     {
-      "fixture_id": "401938068",
-      "kickoff_utc": "2026-12-16T20:00:00Z",
-      "tournament": "Copa del Rey",
-      "country": "Spain",
-      "stage": "2026-27 Spanish Copa del Rey, Round of 32",
-      "season": 2026,
-      "league_id": "3951",
-      "league_slug": "esp.copa_del_rey",
-      "home_team_id": "3842",
-      "home_team": "Cádiz",
-      "home_team_code": "CAD",
-      "away_team_id": "3788",
-      "away_team": "Sporting Gijón",
-      "away_team_code": "RSG"
-    },
-    {
       "fixture_id": "401938069",
       "kickoff_utc": "2026-12-16T20:00:00Z",
       "tournament": "Copa del Rey",
@@ -55959,22 +55959,6 @@
       "away_team_id": "1068",
       "away_team": "Atlético Madrid",
       "away_team_code": "ATM"
-    },
-    {
-      "fixture_id": "401938082",
-      "kickoff_utc": "2026-12-16T20:00:00Z",
-      "tournament": "Copa del Rey",
-      "country": "Spain",
-      "stage": "2026-27 Spanish Copa del Rey, Round of 32",
-      "season": 2026,
-      "league_id": "3951",
-      "league_slug": "esp.copa_del_rey",
-      "home_team_id": "131470",
-      "home_team": "Reus FC Reddis",
-      "home_team_code": "REU",
-      "away_team_id": "89",
-      "away_team": "Real Sociedad",
-      "away_team_code": "RSO"
     },
     {
       "fixture_id": "401938084",
@@ -56055,6 +56039,22 @@
       "away_team_id": "21833",
       "away_team": "Abha",
       "away_team_code": "ABH"
+    },
+    {
+      "fixture_id": "401938068",
+      "kickoff_utc": "2026-12-17T18:00:00Z",
+      "tournament": "Copa del Rey",
+      "country": "Spain",
+      "stage": "2026-27 Spanish Copa del Rey, Round of 32",
+      "season": 2026,
+      "league_id": "3951",
+      "league_slug": "esp.copa_del_rey",
+      "home_team_id": "3842",
+      "home_team": "Cádiz",
+      "home_team_code": "CAD",
+      "away_team_id": "3788",
+      "away_team": "Sporting Gijón",
+      "away_team_code": "RSG"
     },
     {
       "fixture_id": "401938070",
