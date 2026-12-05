@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:08:40.984378Z",
+  "generated_at": "2026-12-05T05:26:36.392476Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -1217,7 +1217,7 @@
     {
       "id": "387",
       "name": "Bradford City",
-      "code": "BRD",
+      "code": "BRA",
       "country": "England",
       "region": "",
       "is_national": false
@@ -6122,7 +6122,7 @@
       "id": "5807",
       "name": "Union St.-Gilloise",
       "code": "USG",
-      "country": "Belgium",
+      "country": "Germany",
       "region": "",
       "is_national": false
     },
@@ -6489,7 +6489,7 @@
     {
       "id": "133370",
       "name": "Wimborne Town",
-      "code": "WIM",
+      "code": "WBT",
       "country": "England",
       "region": "",
       "is_national": false
@@ -9939,7 +9939,7 @@
       "league_slug": "eng.league_cup",
       "home_team_id": "387",
       "home_team": "Bradford City",
-      "home_team_code": "BRD",
+      "home_team_code": "BRA",
       "away_team_id": "303",
       "away_team": "Rochdale",
       "away_team_code": "RCH"
@@ -14451,7 +14451,7 @@
       "league_slug": "eng.league_cup",
       "home_team_id": "387",
       "home_team": "Bradford City",
-      "home_team_code": "BRD",
+      "home_team_code": "BRA",
       "away_team_id": "379",
       "away_team": "Burnley",
       "away_team_code": "BUR"
@@ -18854,7 +18854,7 @@
       "home_team_code": "LEY",
       "away_team_id": "387",
       "away_team": "Bradford City",
-      "away_team_code": "BRD"
+      "away_team_code": "BRA"
     },
     {
       "fixture_id": "401914259",
@@ -34611,7 +34611,7 @@
       "league_slug": "eng.league_cup",
       "home_team_id": "387",
       "home_team": "Bradford City",
-      "home_team_code": "BRD",
+      "home_team_code": "BRA",
       "away_team_id": "342",
       "away_team": "Peterborough United",
       "away_team_code": "PET"
@@ -39907,7 +39907,7 @@
       "league_slug": "eng.fa",
       "home_team_id": "387",
       "home_team": "Bradford City",
-      "home_team_code": "BRD",
+      "home_team_code": "BRA",
       "away_team_id": "20771",
       "away_team": "Marine",
       "away_team_code": "MAR"
@@ -40643,7 +40643,7 @@
       "league_slug": "eng.fa",
       "home_team_id": "133370",
       "home_team": "Wimborne Town",
-      "home_team_code": "WIM",
+      "home_team_code": "WBT",
       "away_team_id": "2594",
       "away_team": "Crawley Town",
       "away_team_code": "CRA"
@@ -50595,10 +50595,10 @@
       "league_slug": "eng.fa",
       "home_team_id": "133370",
       "home_team": "Wimborne Town",
-      "home_team_code": "WIM",
+      "home_team_code": "WBT",
       "away_team_id": "387",
       "away_team": "Bradford City",
-      "away_team_code": "BRD"
+      "away_team_code": "BRA"
     },
     {
       "fixture_id": "401899511",
@@ -55702,7 +55702,7 @@
       "home_team_code": "MNC",
       "away_team_id": "387",
       "away_team": "Bradford City",
-      "away_team_code": "BRD"
+      "away_team_code": "BRA"
     },
     {
       "fixture_id": "401900853",
