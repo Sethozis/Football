@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:52:41Z",
+  "generated_at": "2026-12-05T15:40:05Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 59,
+  "count": 60,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -69,7 +69,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/haS6bnqDqZoi5sYcCPJWaj2yMbB.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 26175,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 857800,
@@ -128,7 +128,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 9712,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1043808,
@@ -387,7 +387,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/4PeJrEYkngzkksUCGHr1b6bEAa0.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 22648,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1419406,
@@ -452,7 +452,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/cHKo3m8N1fwvEy2ZEr0xGmmMODV.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 14893,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1235304,
@@ -509,7 +509,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/hPj1RiuhW72lIfa8UrIncDGSSD0.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 5033,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1317288,
@@ -596,7 +596,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 223911,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1442908,
@@ -3996,7 +3996,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 199903,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1318413,
@@ -4062,7 +4062,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 37390,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 614945,
@@ -5436,7 +5436,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
       "imdb_rating": 8.3,
       "imdb_votes": 86814,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 950028,
@@ -5502,7 +5502,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 68555,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1084244,
@@ -5812,7 +5812,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/xAdcsPCcW3I0bS4zUwDHWWZjSpd.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 3018,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1329016,
@@ -5879,7 +5879,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 8219,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1240889,
@@ -6190,7 +6190,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 52320,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 969681,
@@ -6274,6 +6274,14 @@
         {
           "date": "2026-11-27",
           "country": "MX"
+        },
+        {
+          "date": "2026-11-28",
+          "country": "AR"
+        },
+        {
+          "date": "2026-11-28",
+          "country": "VE"
         },
         {
           "date": "2026-12-29",
@@ -6397,9 +6405,9 @@
       },
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/myd1K3gefdNAWFsGNRDdMeiK9Qg.jpg",
-      "imdb_rating": 7.7,
-      "imdb_votes": 1331,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "imdb_rating": 7.4,
+      "imdb_votes": 13303,
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1198654,
@@ -6442,7 +6450,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 1165,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1375441,
@@ -6532,10 +6540,10 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 1752,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1633056,
@@ -6580,7 +6588,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/wJ9FLxq3Q6D4ve8TUepYsr0PL3p.jpg",
       "imdb_rating": 8.0,
       "imdb_votes": 1267,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1165366,
@@ -6638,7 +6646,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 2804,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1472844,
@@ -6678,7 +6686,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/oWr91tk4m8YS77sGY64Tg7KQsIb.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 567,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1263337,
@@ -6781,7 +6789,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/uSrozVUxIUaer6FIUHHFtOdbqj8.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 4747,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1368337,
@@ -6839,7 +6847,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "imdb_rating": 8.4,
       "imdb_votes": 544815,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1401459,
@@ -6875,7 +6883,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 4193,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1195803,
@@ -6917,7 +6925,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 4315,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1391021,
@@ -6957,6 +6965,61 @@
       "imdb_rating": 8.3,
       "imdb_votes": 1083,
       "rating_checked_at": "2026-12-04T14:52:41Z"
+    },
+    {
+      "tmdb_id": 1811599,
+      "imdb_id": "tt50307351",
+      "title_ru": "Tyson Fury",
+      "title_en": "Tyson Fury",
+      "title_original": "Tyson Fury",
+      "overview_ru": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
+      "overview_en": "Discover the man beneath the Fury in this feature length documentary from Lucy Wilcox. With exclusive access to Paris, Tyson and John Fury, this film charts the rise, fall and redemption of the one and only Gypsy King.",
+      "year": 2026,
+      "genre_ids": [
+        99,
+        18
+      ],
+      "genres_ru": [
+        "документальный",
+        "драма"
+      ],
+      "genres_en": [
+        "Documentary",
+        "Drama"
+      ],
+      "digital_release_date": "2026-11-27",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-11-27",
+          "country": "DE"
+        },
+        {
+          "date": "2026-11-27",
+          "country": "KR"
+        },
+        {
+          "date": "2026-11-27",
+          "country": "PH"
+        },
+        {
+          "date": "2026-11-27",
+          "country": "SG"
+        },
+        {
+          "date": "2026-11-27",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-11-27",
+        "country": "US"
+      },
+      "production_country_code": "GB",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+      "imdb_rating": 7.5,
+      "imdb_votes": 503,
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1422041,
@@ -6999,7 +7062,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 820,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1165369,
@@ -7049,7 +7112,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/297x0HIqSCp19pN9wlduK9PONRv.jpg",
       "imdb_rating": 8.0,
       "imdb_votes": 1748,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1755291,
@@ -7177,7 +7240,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "imdb_rating": 8.7,
       "imdb_votes": 15186,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1405769,
@@ -7267,7 +7330,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/hi7MNT0OtviWqXxJDTxLxpfdoKp.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 1190,
-      "rating_checked_at": "2026-11-28T15:33:24Z"
+      "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
       "tmdb_id": 1288251,
