@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:40:05Z",
+  "generated_at": "2026-12-06T15:41:25Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -5087,7 +5087,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 3823,
-      "rating_checked_at": "2026-11-29T15:35:53Z"
+      "rating_checked_at": "2026-12-06T15:41:25Z"
     },
     {
       "tmdb_id": 1340206,
@@ -5278,10 +5278,6 @@
         {
           "date": "2026-11-17",
           "country": "US"
-        },
-        {
-          "date": "2026-12-03",
-          "country": "FR"
         }
       ],
       "primary_digital_release": {
@@ -6360,7 +6356,7 @@
       "title_en": "Forgotten Island",
       "title_original": "Forgotten Island",
       "overview_ru": "На Филиппинах 1990-ых годов две лучшие подруги, Джо и Раисса, готовятся расстаться после окончания школы: Раисса должна уехать в США вместе с родителями. В последнюю ночь перед её отъездом девушки неожиданно попадают в таинственный мир Накали — остров, населённый магическими и мифическими существами. Здесь они обнаруживают, что чем дольше остаются на острове, тем быстрее исчезают их воспоминания. Теперь Джо и Раиссе предстоит найти способ вернуться домой, пока они окончательно не забудут друг друга и всё, что связывало их в прошлом.",
-      "overview_en": "While celebrating their last night together, high school graduates and best friends Jo and Raissa stumble upon a mysterious portal that transports them to the fantastical island of Nakali. When they discover that the memories of their entire friendship are the price for returning home, Jo and Raissa must race to find a way to leave the island before they forget each other forever.",
+      "overview_en": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
       "year": 2026,
       "genre_ids": [
         16,
@@ -6694,7 +6690,7 @@
       "title_ru": "Сердце зверя",
       "title_en": "Heart of the Beast",
       "title_original": "Heart of the Beast",
-      "overview_ru": "После авиакатастрофы офицер спецназа Джеймс Белмонт и его боевая собака Один оказываются в глухой и суровой местности Аляски. Оставшись без связи и помощи, они вынуждены преодолевать заснеженные просторы, голод, холод и опасность диких животных. Пытаясь найти путь к цивилизации, Джеймс и Один проходят через тяжёлые испытания, полагаясь друг на друга и на свою подготовку. Их путешествие постепенно превращается в борьбу не только за выживание, но и за возвращение домой.",
+      "overview_ru": "Спецназовец в отставке Джеймс Белмонт и его боевой пёс Один, травмированные на войне, путешествуют на небольшом самолёте по Аляске. Во время очередного перелёта у Джеймса случается приступ, самолёт теряет управление и разбивается, а Одина выбрасывает в лесной массив. Чудом уцелев, Джеймс и Один пытаются выжить посреди дикой природы и добраться до цивилизации.",
       "overview_en": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "year": 2026,
       "genre_ids": [
@@ -7291,7 +7287,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 1786,
-      "rating_checked_at": "2026-11-29T15:35:53Z"
+      "rating_checked_at": "2026-12-06T15:41:25Z"
     },
     {
       "tmdb_id": 1061798,
