@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:41:25Z",
+  "generated_at": "2026-12-08T18:27:17Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1911,7 +1911,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 9967,
-      "rating_checked_at": "2026-11-30T19:15:44Z"
+      "rating_checked_at": "2026-12-08T18:27:17Z"
     },
     {
       "tmdb_id": 1007757,
@@ -2940,6 +2940,10 @@
         {
           "date": "2026-12-01",
           "country": "JP"
+        },
+        {
+          "date": "2026-12-16",
+          "country": "FR"
         }
       ],
       "primary_digital_release": {
@@ -5077,6 +5081,10 @@
         {
           "date": "2026-12-07",
           "country": "US"
+        },
+        {
+          "date": "2026-12-31",
+          "country": "PH"
         }
       ],
       "primary_digital_release": {
@@ -6442,7 +6450,7 @@
         "date": "2026-11-03",
         "country": "GB"
       },
-      "production_country_code": "US",
+      "production_country_code": "GB",
       "poster_url": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 1165,
@@ -6554,19 +6562,22 @@
         16,
         12,
         35,
-        14
+        14,
+        80
       ],
       "genres_ru": [
         "мультфильм",
         "приключения",
         "комедия",
-        "фэнтези"
+        "фэнтези",
+        "криминал"
       ],
       "genres_en": [
         "Animation",
         "Adventure",
         "Comedy",
-        "Fantasy"
+        "Fantasy",
+        "Crime"
       ],
       "digital_release_date": "2026-11-06",
       "digital_release_country": "CN",
@@ -6876,7 +6887,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 4193,
       "rating_checked_at": "2026-12-05T15:40:05Z"
@@ -7012,7 +7023,7 @@
         "country": "US"
       },
       "production_country_code": "GB",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 503,
       "rating_checked_at": "2026-12-05T15:40:05Z"
@@ -7055,7 +7066,7 @@
         "country": "US"
       },
       "production_country_code": "ES",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 820,
       "rating_checked_at": "2026-12-05T15:40:05Z"
@@ -7183,6 +7194,10 @@
         },
         {
           "date": "2026-12-08",
+          "country": "RO"
+        },
+        {
+          "date": "2026-12-08",
           "country": "US"
         }
       ],
@@ -7226,6 +7241,10 @@
         {
           "date": "2026-12-08",
           "country": "US"
+        },
+        {
+          "date": "2027-02-04",
+          "country": "DE"
         }
       ],
       "primary_digital_release": {
