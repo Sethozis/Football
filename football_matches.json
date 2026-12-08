@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:00:05.102953Z",
+  "generated_at": "2026-12-08T17:57:29.319438Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -6122,7 +6122,7 @@
       "id": "5807",
       "name": "Union St.-Gilloise",
       "code": "USG",
-      "country": "Germany",
+      "country": "Belgium",
       "region": "",
       "is_national": false
     },
@@ -56409,6 +56409,22 @@
       "away_team_code": "DIR"
     },
     {
+      "fixture_id": "401937565",
+      "kickoff_utc": "2026-12-18T17:00:00Z",
+      "tournament": "Coupe de France",
+      "country": "France",
+      "stage": "2026-27 Coupe de France, Round of 64",
+      "season": 2026,
+      "league_id": "3952",
+      "league_slug": "fra.coupe_de_france",
+      "home_team_id": "2502",
+      "home_team": "Nice",
+      "home_team_code": "NIC",
+      "away_team_id": "179",
+      "away_team": "Toulouse",
+      "away_team_code": "TOU"
+    },
+    {
       "fixture_id": "401885012",
       "kickoff_utc": "2026-12-18T17:30:00Z",
       "tournament": "2. Bundesliga",
@@ -56503,22 +56519,6 @@
       "away_team_id": "4050",
       "away_team": "Cremonese",
       "away_team_code": "CRE"
-    },
-    {
-      "fixture_id": "401937565",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "tournament": "Coupe de France",
-      "country": "France",
-      "stage": "2026-27 Coupe de France, Round of 64",
-      "season": 2026,
-      "league_id": "3952",
-      "league_slug": "fra.coupe_de_france",
-      "home_team_id": "2502",
-      "home_team": "Nice",
-      "home_team_code": "NIC",
-      "away_team_id": "179",
-      "away_team": "Toulouse",
-      "away_team_code": "TOU"
     },
     {
       "fixture_id": "401937569",
