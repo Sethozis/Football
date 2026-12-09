@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:27:17Z",
+  "generated_at": "2026-12-09T20:59:41Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 60,
+  "count": 61,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -5656,7 +5656,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 7682,
-      "rating_checked_at": "2026-12-02T02:30:34Z"
+      "rating_checked_at": "2026-12-09T20:59:41Z"
     },
     {
       "tmdb_id": 1729723,
@@ -5769,7 +5769,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 1188,
-      "rating_checked_at": "2026-12-02T02:30:34Z"
+      "rating_checked_at": "2026-12-09T20:59:41Z"
     },
     {
       "tmdb_id": 1124142,
@@ -6184,6 +6184,10 @@
         {
           "date": "2026-12-03",
           "country": "DE"
+        },
+        {
+          "date": "2026-12-18",
+          "country": "US"
         }
       ],
       "primary_digital_release": {
@@ -6887,7 +6891,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3PPPIeSdeivjUn3O9RahGiaJ9b8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 4193,
       "rating_checked_at": "2026-12-05T15:40:05Z"
@@ -7066,7 +7070,7 @@
         "country": "US"
       },
       "production_country_code": "ES",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 820,
       "rating_checked_at": "2026-12-05T15:40:05Z"
@@ -7256,6 +7260,48 @@
       "imdb_rating": 8.7,
       "imdb_votes": 15186,
       "rating_checked_at": "2026-12-05T15:40:05Z"
+    },
+    {
+      "tmdb_id": 1381273,
+      "imdb_id": "tt34385689",
+      "title_ru": "Бумажный тигр",
+      "title_en": "Paper Tiger",
+      "title_original": "Paper Tiger",
+      "overview_ru": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-за чего их крепкая связь начинает рушиться, а предательство становится не таким уж немыслимым.",
+      "overview_en": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "year": 2026,
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "genres_ru": [
+        "криминал",
+        "драма",
+        "триллер"
+      ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "digital_release_date": "2026-12-15",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-12-15",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-15",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "imdb_rating": 7.0,
+      "imdb_votes": 556,
+      "rating_checked_at": "2026-12-09T20:59:41Z"
     },
     {
       "tmdb_id": 1405769,
