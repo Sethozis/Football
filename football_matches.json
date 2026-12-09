@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:57:29.319438Z",
+  "generated_at": "2026-12-09T03:15:24.577939Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -56409,6 +56409,22 @@
       "away_team_code": "DIR"
     },
     {
+      "fixture_id": "401937562",
+      "kickoff_utc": "2026-12-18T17:00:00Z",
+      "tournament": "Coupe de France",
+      "country": "France",
+      "stage": "2026-27 Coupe de France, Round of 64",
+      "season": 2026,
+      "league_id": "3952",
+      "league_slug": "fra.coupe_de_france",
+      "home_team_id": "7730",
+      "home_team": "Nimes",
+      "home_team_code": "NIM",
+      "away_team_id": "21306",
+      "away_team": "AS Cannes",
+      "away_team_code": "ASC"
+    },
+    {
       "fixture_id": "401937565",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "tournament": "Coupe de France",
@@ -57031,22 +57047,6 @@
       "away_team_id": "21769",
       "away_team": "La Tamponnaise",
       "away_team_code": "LAT"
-    },
-    {
-      "fixture_id": "401937562",
-      "kickoff_utc": "2026-12-19T14:30:00Z",
-      "tournament": "Coupe de France",
-      "country": "France",
-      "stage": "2026-27 Coupe de France, Round of 64",
-      "season": 2026,
-      "league_id": "3952",
-      "league_slug": "fra.coupe_de_france",
-      "home_team_id": "7730",
-      "home_team": "Nimes",
-      "home_team_code": "NIM",
-      "away_team_id": "21306",
-      "away_team": "AS Cannes",
-      "away_team_code": "ASC"
     },
     {
       "fixture_id": "401937567",
