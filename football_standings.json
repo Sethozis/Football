@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:16:40.456826Z",
+  "generated_at": "2026-12-09T19:47:23.326099Z",
   "tables": [
     {
       "league_id": "eng.1",
@@ -3895,18 +3895,34 @@
           "team_name": "Como",
           "team_code": "COM",
           "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-          "played": 5,
+          "played": 6,
           "wins": 4,
-          "draws": 0,
+          "draws": 1,
           "losses": 1,
           "goals_for": 20,
           "goals_against": 6,
           "goal_difference": 14,
-          "points": 12,
+          "points": 13,
           "note": "Qualifies for round of 16"
         },
         {
           "rank": 5,
+          "team_id": "244",
+          "team_name": "Real Betis",
+          "team_code": "BET",
+          "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "played": 6,
+          "wins": 4,
+          "draws": 1,
+          "losses": 1,
+          "goals_for": 10,
+          "goals_against": 6,
+          "goal_difference": 4,
+          "points": 13,
+          "note": "Qualifies for round of 16"
+        },
+        {
+          "rank": 6,
           "team_id": "364",
           "team_name": "Liverpool",
           "team_code": "LIV",
@@ -3918,22 +3934,6 @@
           "goals_for": 17,
           "goals_against": 10,
           "goal_difference": 7,
-          "points": 12,
-          "note": "Qualifies for round of 16"
-        },
-        {
-          "rank": 6,
-          "team_id": "244",
-          "team_name": "Real Betis",
-          "team_code": "BET",
-          "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "played": 5,
-          "wins": 4,
-          "draws": 0,
-          "losses": 1,
-          "goals_for": 10,
-          "goals_against": 6,
-          "goal_difference": 4,
           "points": 12,
           "note": "Qualifies for round of 16"
         },
@@ -4131,6 +4131,22 @@
         },
         {
           "rank": 19,
+          "team_id": "493",
+          "team_name": "Shakhtar Donetsk",
+          "team_code": "SHK",
+          "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+          "played": 6,
+          "wins": 2,
+          "draws": 1,
+          "losses": 3,
+          "goals_for": 7,
+          "goals_against": 5,
+          "goal_difference": 2,
+          "points": 7,
+          "note": "Knockout phase playoffs - unseeded"
+        },
+        {
+          "rank": 20,
           "team_id": "134",
           "team_name": "VfB Stuttgart",
           "team_code": "VFB",
@@ -4146,7 +4162,7 @@
           "note": "Knockout phase playoffs - unseeded"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "team_id": "1068",
           "team_name": "Atlético Madrid",
           "team_code": "ATM",
@@ -4162,7 +4178,7 @@
           "note": "Knockout phase playoffs - unseeded"
         },
         {
-          "rank": 21,
+          "rank": 22,
           "team_id": "510",
           "team_name": "Viking FK",
           "team_code": "VFK",
@@ -4178,7 +4194,7 @@
           "note": "Knockout phase playoffs - unseeded"
         },
         {
-          "rank": 22,
+          "rank": 23,
           "team_id": "114",
           "team_name": "Napoli",
           "team_code": "NAP",
@@ -4194,7 +4210,7 @@
           "note": "Knockout phase playoffs - unseeded"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "team_id": "11420",
           "team_name": "RB Leipzig",
           "team_code": "RBL",
@@ -4210,7 +4226,7 @@
           "note": "Knockout phase playoffs - unseeded"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "team_id": "2980",
           "team_name": "Bodo/Glimt",
           "team_code": "BOD",
@@ -4223,10 +4239,10 @@
           "goals_against": 9,
           "goal_difference": -4,
           "points": 7,
-          "note": "Knockout phase playoffs - unseeded"
+          "note": "Eliminated"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "team_id": "104",
           "team_name": "AS Roma",
           "team_code": "ROM",
@@ -4242,7 +4258,7 @@
           "note": "Eliminated"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "team_id": "4411",
           "team_name": "LASK Linz",
           "team_code": "LAS",
@@ -4258,7 +4274,7 @@
           "note": "Eliminated"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "team_id": "437",
           "team_name": "FC Porto",
           "team_code": "FCP",
@@ -4271,22 +4287,6 @@
           "goals_against": 7,
           "goal_difference": 0,
           "points": 6,
-          "note": "Eliminated"
-        },
-        {
-          "rank": 28,
-          "team_id": "493",
-          "team_name": "Shakhtar Donetsk",
-          "team_code": "SHK",
-          "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-          "played": 5,
-          "wins": 1,
-          "draws": 1,
-          "losses": 3,
-          "goals_for": 4,
-          "goals_against": 5,
-          "goal_difference": -1,
-          "points": 4,
           "note": "Eliminated"
         },
         {
@@ -4407,13 +4407,13 @@
           "team_name": "Slovan Bratislava",
           "team_code": "SLB",
           "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "goals_for": 1,
-          "goals_against": 19,
-          "goal_difference": -18,
+          "goals_against": 22,
+          "goal_difference": -21,
           "points": 0,
           "note": "Eliminated"
         }
