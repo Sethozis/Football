@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:59:41Z",
+  "generated_at": "2026-12-10T22:45:28Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -179,7 +179,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/3BrcqOLQDp8WMCYb6kDdvqSTYnM.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 2967,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1061474,
@@ -321,7 +321,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 443733,
-      "rating_checked_at": "2026-12-03T07:22:01Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1161617,
@@ -1562,7 +1562,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/a6wheh1243vceZ7Dqb0knYmKqaj.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 8375,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 804370,
@@ -1649,6 +1649,10 @@
         {
           "date": "2026-02-27",
           "country": "ES"
+        },
+        {
+          "date": "2026-12-09",
+          "country": "RO"
         },
         {
           "date": "2026-12-10",
@@ -1771,7 +1775,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
       "imdb_rating": 7.7,
       "imdb_votes": 91204,
-      "rating_checked_at": "2026-12-03T07:22:01Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1220564,
@@ -2880,7 +2884,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 25237,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1325734,
@@ -2954,7 +2958,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 134533,
-      "rating_checked_at": "2026-12-03T07:22:01Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1330021,
@@ -3917,7 +3921,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 53595,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 936075,
@@ -5032,7 +5036,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 56194,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1515899,
@@ -5161,7 +5165,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 33733,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1365378,
@@ -5197,7 +5201,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/hQagR2IJiVN2FBFWmuz7XOQdVOF.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 1800,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1339713,
@@ -5358,7 +5362,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 28424,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1311031,
@@ -5599,7 +5603,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 81658,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1560520,
@@ -5726,7 +5730,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 540,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1432474,
@@ -6085,7 +6089,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 10079,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1760576,
@@ -6133,7 +6137,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/layTkFN24JouxXQpYyMIn8WxBrB.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 530,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1204680,
@@ -6359,7 +6363,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
       "imdb_rating": 8.6,
       "imdb_votes": 801,
-      "rating_checked_at": "2026-12-03T12:27:36Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 1465063,
@@ -6738,6 +6742,10 @@
         {
           "date": "2026-11-24",
           "country": "RO"
+        },
+        {
+          "date": "2026-12-24",
+          "country": "US"
         }
       ],
       "primary_digital_release": {
@@ -7030,49 +7038,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/1EfhxWfgf5y1xEjzUcQYfpWLb0g.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 503,
-      "rating_checked_at": "2026-12-05T15:40:05Z"
-    },
-    {
-      "tmdb_id": 1422041,
-      "imdb_id": "tt35511966",
-      "title_ru": "Чёрный шар",
-      "title_en": "LA BOLA NEGRA",
-      "title_original": "La bola negra",
-      "overview_ru": "3 мужчины, живущие в разные эпохи - в 1932-ом, 1937-ом и 2017-ом годах, оказываются связаны между собой историей желания, любви, боли и наследия. Их судьбы перекликаются через поколения, показывая, как отношение к однополой любви меняется со временем, но оставленные прошлым травмы продолжают влиять на людей спустя десятилетия.",
-      "overview_en": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "year": 2026,
-      "genre_ids": [
-        18,
-        10752
-      ],
-      "genres_ru": [
-        "драма",
-        "военный"
-      ],
-      "genres_en": [
-        "Drama",
-        "War"
-      ],
-      "digital_release_date": "2026-12-02",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2026-12-02",
-          "country": "CA"
-        },
-        {
-          "date": "2026-12-02",
-          "country": "US"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2026-12-02",
-        "country": "US"
-      },
-      "production_country_code": "ES",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
-      "imdb_rating": 7.0,
-      "imdb_votes": 820,
       "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
@@ -7394,6 +7359,53 @@
       "rating_checked_at": "2026-12-05T15:40:05Z"
     },
     {
+      "tmdb_id": 1422041,
+      "imdb_id": "tt35511966",
+      "title_ru": "Чёрный шар",
+      "title_en": "LA BOLA NEGRA",
+      "title_original": "La bola negra",
+      "overview_ru": "Трое мужчин, живущих в разные эпохи, оказываются связаны между собой темами сексуальности, любви, боли и наследия. Их судьбы перекликаются через поколения, раскрывая отношение к однополой любви в разные времена. А травмы, пережитые в прошлом, накладывают свой след на людей спустя десятилетия.",
+      "overview_en": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "year": 2026,
+      "genre_ids": [
+        18,
+        10752
+      ],
+      "genres_ru": [
+        "драма",
+        "военный"
+      ],
+      "genres_en": [
+        "Drama",
+        "War"
+      ],
+      "digital_release_date": "2027-01-01",
+      "digital_release_country": "ES",
+      "digital_releases": [
+        {
+          "date": "2026-12-02",
+          "country": "CA"
+        },
+        {
+          "date": "2026-12-02",
+          "country": "US"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "ES"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2027-01-01",
+        "country": "ES"
+      },
+      "production_country_code": "ES",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
+      "imdb_rating": 7.0,
+      "imdb_votes": 820,
+      "rating_checked_at": "2026-12-05T15:40:05Z"
+    },
+    {
       "tmdb_id": 1288251,
       "imdb_id": "tt9018874",
       "title_ru": "Hello Beautiful",
@@ -7427,7 +7439,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
       "imdb_rating": 8.5,
       "imdb_votes": 1128,
-      "rating_checked_at": "2026-12-03T07:22:01Z"
+      "rating_checked_at": "2026-12-10T22:45:28Z"
     }
   ]
 }
