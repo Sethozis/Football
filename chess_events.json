@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:11:34.756324Z",
+  "generated_at": "2026-12-11T21:24:17.763128Z",
   "source": "Wikipedia / FIDE",
   "schedule_windows": [
     {
@@ -49,16 +49,6 @@
         }
       ],
       "games": [
-        {
-          "id": "world_championship-2026-game-14-not-required-cancelled",
-          "tournament": "world_championship",
-          "stage": "Game 14 (Not required; cancelled)",
-          "if_required": false,
-          "date": "2026-12-11",
-          "time": "15:00",
-          "timezone": "Europe/Zurich",
-          "start_utc": "2026-12-11T14:00:00Z"
-        },
         {
           "id": "world_championship-2026-tie-breaks-not-required-cancelled",
           "tournament": "world_championship",
