@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:47:21.217699Z",
+  "generated_at": "2026-12-12T04:53:39.597937Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -54729,6 +54729,22 @@
       "away_team_code": "CDS"
     },
     {
+      "fixture_id": "401900858",
+      "kickoff_utc": "2026-12-12T16:00:00Z",
+      "tournament": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "stage": "2026-27 Saudi Pro League",
+      "season": 2026,
+      "league_id": "21231",
+      "league_slug": "ksa.1",
+      "home_team_id": "817",
+      "home_team": "Al Nassr",
+      "home_team_code": "NSR",
+      "away_team_id": "793",
+      "away_team": "Al Shabab",
+      "away_team_code": "SHA"
+    },
+    {
       "fixture_id": "401876370",
       "kickoff_utc": "2026-12-12T16:15:00Z",
       "tournament": "Ligue 1",
@@ -54839,22 +54855,6 @@
       "away_team_id": "363",
       "away_team": "Chelsea",
       "away_team_code": "CHE"
-    },
-    {
-      "fixture_id": "401900858",
-      "kickoff_utc": "2026-12-12T17:30:00Z",
-      "tournament": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "stage": "2026-27 Saudi Pro League",
-      "season": 2026,
-      "league_id": "21231",
-      "league_slug": "ksa.1",
-      "home_team_id": "817",
-      "home_team": "Al Nassr",
-      "home_team_code": "NSR",
-      "away_team_id": "793",
-      "away_team": "Al Shabab",
-      "away_team_code": "SHA"
     },
     {
       "fixture_id": "401899492",
@@ -60921,6 +60921,22 @@
       "away_team_code": "M05"
     },
     {
+      "fixture_id": "401939126",
+      "kickoff_utc": "2027-01-08T19:45:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "387",
+      "home_team": "Bradford City",
+      "home_team_code": "BRA",
+      "away_team_id": "359",
+      "away_team": "Arsenal",
+      "away_team_code": "ARS"
+    },
+    {
       "fixture_id": "401872242",
       "kickoff_utc": "2027-01-09T10:30:00Z",
       "tournament": "AFC Asian Cup",
@@ -60935,6 +60951,22 @@
       "away_team_id": "4384",
       "away_team": "Singapore",
       "away_team_code": "SIN"
+    },
+    {
+      "fixture_id": "401939115",
+      "kickoff_utc": "2027-01-09T12:15:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "366",
+      "home_team": "Sunderland",
+      "home_team_code": "SUN",
+      "away_team_id": "369",
+      "away_team": "Middlesbrough",
+      "away_team_code": "MID"
     },
     {
       "fixture_id": "401900437",
@@ -61241,54 +61273,6 @@
       "away_team_code": "WAT"
     },
     {
-      "fixture_id": "401938981",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "324",
-      "home_team": "Exeter City",
-      "home_team_code": "EXE",
-      "away_team_id": "382",
-      "away_team": "Manchester City",
-      "away_team_code": "MNC"
-    },
-    {
-      "fixture_id": "401938982",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "304",
-      "home_team": "Mansfield Town",
-      "home_team_code": "MNF",
-      "away_team_id": "367",
-      "away_team": "Tottenham Hotspur",
-      "away_team_code": "TOT"
-    },
-    {
-      "fixture_id": "401938983",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "388",
-      "home_team": "Coventry City",
-      "home_team_code": "COV",
-      "away_team_id": "642",
-      "away_team": "Barrow",
-      "away_team_code": "BRW"
-    },
-    {
       "fixture_id": "401938984",
       "kickoff_utc": "2027-01-09T15:00:00Z",
       "tournament": "FA Cup",
@@ -61319,22 +61303,6 @@
       "away_team_id": "343",
       "away_team": "Chesterfield",
       "away_team_code": "CHE"
-    },
-    {
-      "fixture_id": "401938986",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "363",
-      "home_team": "Chelsea",
-      "home_team_code": "CHE",
-      "away_team_id": "360",
-      "away_team": "Manchester United",
-      "away_team_code": "MAN"
     },
     {
       "fixture_id": "401938987",
@@ -61417,22 +61385,6 @@
       "away_team_code": "CRY"
     },
     {
-      "fixture_id": "401939112",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "393",
-      "home_team": "Nottingham Forest",
-      "home_team_code": "NFO",
-      "away_team_id": "364",
-      "away_team": "Liverpool",
-      "away_team_code": "LIV"
-    },
-    {
       "fixture_id": "401939113",
       "kickoff_utc": "2027-01-09T15:00:00Z",
       "tournament": "FA Cup",
@@ -61465,22 +61417,6 @@
       "away_team_code": "QPR"
     },
     {
-      "fixture_id": "401939115",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "366",
-      "home_team": "Sunderland",
-      "home_team_code": "SUN",
-      "away_team_id": "369",
-      "away_team": "Middlesbrough",
-      "away_team_code": "MID"
-    },
-    {
       "fixture_id": "401939116",
       "kickoff_utc": "2027-01-09T15:00:00Z",
       "tournament": "FA Cup",
@@ -61511,22 +61447,6 @@
       "away_team_id": "374",
       "away_team": "Derby County",
       "away_team_code": "DER"
-    },
-    {
-      "fixture_id": "401939118",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "365",
-      "home_team": "Blackburn Rovers",
-      "home_team_code": "BLK",
-      "away_team_id": "361",
-      "away_team": "Newcastle United",
-      "away_team_code": "NEW"
     },
     {
       "fixture_id": "401939119",
@@ -61641,22 +61561,6 @@
       "away_team_code": "CAR"
     },
     {
-      "fixture_id": "401939126",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "387",
-      "home_team": "Bradford City",
-      "home_team_code": "BRA",
-      "away_team_id": "359",
-      "away_team": "Arsenal",
-      "away_team_code": "ARS"
-    },
-    {
       "fixture_id": "401939127",
       "kickoff_utc": "2027-01-09T15:00:00Z",
       "tournament": "FA Cup",
@@ -61737,6 +61641,22 @@
       "away_team_code": "MIL"
     },
     {
+      "fixture_id": "401939112",
+      "kickoff_utc": "2027-01-09T17:15:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "393",
+      "home_team": "Nottingham Forest",
+      "home_team_code": "NFO",
+      "away_team_id": "364",
+      "away_team": "Liverpool",
+      "away_team_code": "LIV"
+    },
+    {
       "fixture_id": "401884687",
       "kickoff_utc": "2027-01-09T17:30:00Z",
       "tournament": "Bundesliga",
@@ -61801,6 +61721,22 @@
       "away_team_code": "GEN"
     },
     {
+      "fixture_id": "401938981",
+      "kickoff_utc": "2027-01-09T20:00:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "324",
+      "home_team": "Exeter City",
+      "home_team_code": "EXE",
+      "away_team_id": "382",
+      "away_team": "Manchester City",
+      "away_team_code": "MNC"
+    },
+    {
       "fixture_id": "401872245",
       "kickoff_utc": "2027-01-10T10:30:00Z",
       "tournament": "AFC Asian Cup",
@@ -61833,6 +61769,22 @@
       "away_team_code": "LAZ"
     },
     {
+      "fixture_id": "401938983",
+      "kickoff_utc": "2027-01-10T12:00:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "388",
+      "home_team": "Coventry City",
+      "home_team_code": "COV",
+      "away_team_id": "642",
+      "away_team": "Barrow",
+      "away_team_code": "BRW"
+    },
+    {
       "fixture_id": "401872246",
       "kickoff_utc": "2027-01-10T13:30:00Z",
       "tournament": "AFC Asian Cup",
@@ -61847,6 +61799,22 @@
       "away_team_id": "4375",
       "away_team": "Iraq",
       "away_team_code": "IRQ"
+    },
+    {
+      "fixture_id": "401938982",
+      "kickoff_utc": "2027-01-10T13:30:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "304",
+      "home_team": "Mansfield Town",
+      "home_team_code": "MNF",
+      "away_team_id": "367",
+      "away_team": "Tottenham Hotspur",
+      "away_team_code": "TOT"
     },
     {
       "fixture_id": "401875046",
@@ -61943,6 +61911,22 @@
       "away_team_id": "131",
       "away_team": "Bayer Leverkusen",
       "away_team_code": "B04"
+    },
+    {
+      "fixture_id": "401938986",
+      "kickoff_utc": "2027-01-10T16:30:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "363",
+      "home_team": "Chelsea",
+      "home_team_code": "CHE",
+      "away_team_id": "360",
+      "away_team": "Manchester United",
+      "away_team_code": "MAN"
     },
     {
       "fixture_id": "401875015",
@@ -62439,6 +62423,22 @@
       "away_team_id": "3997",
       "away_team": "Sassuolo",
       "away_team_code": "SAS"
+    },
+    {
+      "fixture_id": "401939118",
+      "kickoff_utc": "2027-01-11T19:30:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "365",
+      "home_team": "Blackburn Rovers",
+      "home_team_code": "BLK",
+      "away_team_id": "361",
+      "away_team": "Newcastle United",
+      "away_team_code": "NEW"
     },
     {
       "fixture_id": "401874835",
