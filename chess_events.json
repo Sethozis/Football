@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:24:17.763128Z",
+  "generated_at": "2026-12-12T20:04:53.507360Z",
   "source": "Wikipedia / FIDE",
   "schedule_windows": [
     {
@@ -10,56 +10,8 @@
     {
       "tournament": "world_championship",
       "start": "2026-11-24",
-      "end": "2026-12-12"
+      "end": "2026-12-10"
     }
   ],
-  "events": [
-    {
-      "id": "world_championship-2026",
-      "tournament": "world_championship",
-      "name_en": "World Chess Championship Match",
-      "name_ru": "Матч за звание чемпиона мира",
-      "year": 2026,
-      "source": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
-      "timezone": "Europe/Zurich",
-      "window_start": "2026-11-24",
-      "window_end": "2026-12-12",
-      "participants": [
-        {
-          "name_en": "Gukesh Dommaraju",
-          "name_ru": "Гукеш Доммараджу",
-          "first_name_en": "Gukesh",
-          "last_name_en": "Dommaraju",
-          "first_name_ru": "Гукеш",
-          "last_name_ru": "Доммараджу",
-          "country_code": "IND",
-          "country_en": "India",
-          "country_ru": "Индия"
-        },
-        {
-          "name_en": "Javokhir Sindarov",
-          "name_ru": "Жавохир Синдаров",
-          "first_name_en": "Javokhir",
-          "last_name_en": "Sindarov",
-          "first_name_ru": "Жавохир",
-          "last_name_ru": "Синдаров",
-          "country_code": "UZB",
-          "country_en": "Uzbekistan",
-          "country_ru": "Узбекистан"
-        }
-      ],
-      "games": [
-        {
-          "id": "world_championship-2026-tie-breaks-not-required-cancelled",
-          "tournament": "world_championship",
-          "stage": "Tie-breaks (Not required; cancelled)",
-          "if_required": false,
-          "date": "2026-12-12",
-          "time": null,
-          "timezone": "Europe/Zurich",
-          "start_utc": null
-        }
-      ]
-    }
-  ]
+  "events": []
 }
