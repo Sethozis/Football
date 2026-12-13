@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:12:59Z",
+  "generated_at": "2026-12-13T21:37:46Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 62,
+  "count": 63,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -453,6 +453,104 @@
       "imdb_rating": 7.0,
       "imdb_votes": 14893,
       "rating_checked_at": "2026-12-12T22:12:59Z"
+    },
+    {
+      "tmdb_id": 639988,
+      "imdb_id": "tt1527793",
+      "title_ru": "Метод исключения",
+      "title_en": "No Other Choice",
+      "title_original": "어쩔수가없다",
+      "overview_ru": "Четверть века проработав в бумажной промышленности, Ю Ман-су стал высококлассным специалистом. Он выкупил и отремонтировал принадлежавший отцу загородный дом и считает себя счастливым семьянином и состоявшимся человеком, поэтому сильным шоком для мужчины становится внезапное увольнение. За несколько месяцев так и не найдя работу по специальности, Ман-су сталкивается с перспективой потери дома и от отчаяния решает физически устранить конкурентов на должность в компании мечты — таких же безработных бедолаг с блестящими резюме.",
+      "overview_en": "After being laid off and humiliated by a ruthless job market, a veteran paper mill manager descends into violence in a desperate bid to reclaim his dignity.",
+      "year": 2025,
+      "genre_ids": [
+        35,
+        80,
+        53
+      ],
+      "genres_ru": [
+        "комедия",
+        "криминал",
+        "триллер"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Crime",
+        "Thriller"
+      ],
+      "digital_release_date": "2025-11-20",
+      "digital_release_country": "KR",
+      "digital_releases": [
+        {
+          "date": "2025-11-20",
+          "country": "KR"
+        },
+        {
+          "date": "2026-02-17",
+          "country": "US"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "AU"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "BR"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "ES"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "GB"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "IE"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "IN"
+        },
+        {
+          "date": "2026-03-13",
+          "country": "RU"
+        },
+        {
+          "date": "2026-03-19",
+          "country": "LT"
+        },
+        {
+          "date": "2026-05-21",
+          "country": "DE"
+        },
+        {
+          "date": "2026-07-16",
+          "country": "KR"
+        },
+        {
+          "date": "2026-07-31",
+          "country": "RO"
+        },
+        {
+          "date": "2026-08-13",
+          "country": "IL"
+        },
+        {
+          "date": "2026-12-20",
+          "country": "FR"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2025-11-20",
+        "country": "KR"
+      },
+      "production_country_code": "KR",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
+      "imdb_rating": 7.5,
+      "imdb_votes": 76791,
+      "rating_checked_at": "2026-12-13T21:37:46Z"
     },
     {
       "tmdb_id": 1235304,
@@ -1574,20 +1672,20 @@
       "overview_en": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
       "year": 2025,
       "genre_ids": [
-        12,
         16,
+        12,
         10751,
         878
       ],
       "genres_ru": [
-        "приключения",
         "мультфильм",
+        "приключения",
         "семейный",
         "фантастика"
       ],
       "genres_en": [
-        "Adventure",
         "Animation",
+        "Adventure",
         "Family",
         "Science Fiction"
       ],
@@ -5158,6 +5256,10 @@
         {
           "date": "2026-12-31",
           "country": "PH"
+        },
+        {
+          "date": "2026-12-31",
+          "country": "TH"
         }
       ],
       "primary_digital_release": {
@@ -5168,7 +5270,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 3823,
-      "rating_checked_at": "2026-12-06T15:41:25Z"
+      "rating_checked_at": "2026-12-13T21:37:46Z"
     },
     {
       "tmdb_id": 1340206,
@@ -5359,6 +5461,10 @@
         {
           "date": "2026-11-17",
           "country": "US"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "TH"
         }
       ],
       "primary_digital_release": {
@@ -7390,7 +7496,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 1786,
-      "rating_checked_at": "2026-12-06T15:41:25Z"
+      "rating_checked_at": "2026-12-13T21:37:46Z"
     },
     {
       "tmdb_id": 1061798,
@@ -7473,7 +7579,7 @@
         "country": "ES"
       },
       "production_country_code": "ES",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rAG97wRYka5eXXJW7qSFTMTLfVX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 820,
       "rating_checked_at": "2026-12-12T22:12:59Z"
