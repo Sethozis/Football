@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:59:24.176647Z",
+  "generated_at": "2026-12-15T00:00:15.985091Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -55658,7 +55658,7 @@
     },
     {
       "fixture_id": "401900854",
-      "kickoff_utc": "2026-12-15T17:30:00Z",
+      "kickoff_utc": "2026-12-15T17:00:00Z",
       "tournament": "Saudi Pro League",
       "country": "Saudi Arabia",
       "stage": "2026-27 Saudi Pro League",
@@ -55818,7 +55818,7 @@
     },
     {
       "fixture_id": "401900852",
-      "kickoff_utc": "2026-12-16T17:30:00Z",
+      "kickoff_utc": "2026-12-16T16:00:00Z",
       "tournament": "Saudi Pro League",
       "country": "Saudi Arabia",
       "stage": "2026-27 Saudi Pro League",
@@ -56010,7 +56010,7 @@
     },
     {
       "fixture_id": "401900850",
-      "kickoff_utc": "2026-12-17T17:30:00Z",
+      "kickoff_utc": "2026-12-17T16:00:00Z",
       "tournament": "Saudi Pro League",
       "country": "Saudi Arabia",
       "stage": "2026-27 Saudi Pro League",
@@ -56409,6 +56409,22 @@
       "away_team_code": "DIR"
     },
     {
+      "fixture_id": "401900846",
+      "kickoff_utc": "2026-12-18T14:45:00Z",
+      "tournament": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "stage": "2026-27 Saudi Pro League",
+      "season": 2026,
+      "league_id": "21231",
+      "league_slug": "ksa.1",
+      "home_team_id": "18459",
+      "home_team": "Al Taawoun",
+      "home_team_code": "TAA",
+      "away_team_id": "21446",
+      "away_team": "Al Faisaly",
+      "away_team_code": "ALF"
+    },
+    {
       "fixture_id": "401937562",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "tournament": "Coupe de France",
@@ -56471,22 +56487,6 @@
       "away_team_id": "7013",
       "away_team": "VfL Osnabruck",
       "away_team_code": "OSN"
-    },
-    {
-      "fixture_id": "401900846",
-      "kickoff_utc": "2026-12-18T17:30:00Z",
-      "tournament": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "stage": "2026-27 Saudi Pro League",
-      "season": 2026,
-      "league_id": "21231",
-      "league_slug": "ksa.1",
-      "home_team_id": "18459",
-      "home_team": "Al Taawoun",
-      "home_team_code": "TAA",
-      "away_team_id": "21446",
-      "away_team": "Al Faisaly",
-      "away_team_code": "ALF"
     },
     {
       "fixture_id": "401875016",
@@ -58202,7 +58202,7 @@
     },
     {
       "fixture_id": "401900903",
-      "kickoff_utc": "2026-12-21T17:30:00Z",
+      "kickoff_utc": "2026-12-21T17:00:00Z",
       "tournament": "Saudi Pro League",
       "country": "Saudi Arabia",
       "stage": "2026-27 Saudi Pro League",
@@ -60921,6 +60921,22 @@
       "away_team_code": "M05"
     },
     {
+      "fixture_id": "401939119",
+      "kickoff_utc": "2027-01-08T19:30:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "375",
+      "home_team": "Leicester City",
+      "home_team_code": "LEI",
+      "away_team_id": "350",
+      "away_team": "Wigan Athletic",
+      "away_team_code": "WGA"
+    },
+    {
       "fixture_id": "401939126",
       "kickoff_utc": "2027-01-08T19:45:00Z",
       "tournament": "FA Cup",
@@ -61449,22 +61465,6 @@
       "away_team_code": "DER"
     },
     {
-      "fixture_id": "401939119",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "375",
-      "home_team": "Leicester City",
-      "home_team_code": "LEI",
-      "away_team_id": "350",
-      "away_team": "Wigan Athletic",
-      "away_team_code": "WGA"
-    },
-    {
       "fixture_id": "401939120",
       "kickoff_utc": "2027-01-09T15:00:00Z",
       "tournament": "FA Cup",
@@ -61559,22 +61559,6 @@
       "away_team_id": "347",
       "away_team": "Cardiff City",
       "away_team_code": "CAR"
-    },
-    {
-      "fixture_id": "401939127",
-      "kickoff_utc": "2027-01-09T15:00:00Z",
-      "tournament": "FA Cup",
-      "country": "England",
-      "stage": "2026-27 English FA Cup, Third Round",
-      "season": 2026,
-      "league_id": "3918",
-      "league_slug": "eng.fa",
-      "home_team_id": "383",
-      "home_team": "West Bromwich Albion",
-      "home_team_code": "WBA",
-      "away_team_id": "336",
-      "away_team": "Stoke City",
-      "away_team_code": "STK"
     },
     {
       "fixture_id": "401900830",
@@ -61879,6 +61863,22 @@
       "away_team_id": "598",
       "away_team": "1. FC Union Berlin",
       "away_team_code": "FCU"
+    },
+    {
+      "fixture_id": "401939127",
+      "kickoff_utc": "2027-01-10T14:30:00Z",
+      "tournament": "FA Cup",
+      "country": "England",
+      "stage": "2026-27 English FA Cup, Third Round",
+      "season": 2026,
+      "league_id": "3918",
+      "league_slug": "eng.fa",
+      "home_team_id": "383",
+      "home_team": "West Bromwich Albion",
+      "home_team_code": "WBA",
+      "away_team_id": "336",
+      "away_team": "Stoke City",
+      "away_team_code": "STK"
     },
     {
       "fixture_id": "401899461",
