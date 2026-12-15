@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:37:46Z",
+  "generated_at": "2026-12-15T01:43:59Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 63,
+  "count": 62,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -695,972 +695,6 @@
       "imdb_rating": 7.5,
       "imdb_votes": 223911,
       "rating_checked_at": "2026-12-12T22:12:59Z"
-    },
-    {
-      "tmdb_id": 1442908,
-      "imdb_id": "tt33508491",
-      "title_ru": "Певцы",
-      "title_en": "The Singers",
-      "title_original": "The Singers",
-      "overview_ru": "В номинированном на «Оскар» короткометражном фильме одинокие мужчины, коротающие вечер в пивном баре, спонтанно устраивают песенный конкурс, где каждый изливает душу.",
-      "overview_en": "An impromptu singing contest at a dive bar turns a lonely night into a soul-baring moment of shared harmony.",
-      "year": 2026,
-      "genre_ids": [
-        10402,
-        18,
-        35
-      ],
-      "genres_ru": [
-        "музыка",
-        "драма",
-        "комедия"
-      ],
-      "genres_en": [
-        "Music",
-        "Drama",
-        "Comedy"
-      ],
-      "digital_release_date": "2026-02-13",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2026-02-12",
-          "country": "AS"
-        },
-        {
-          "date": "2026-02-12",
-          "country": "CK"
-        },
-        {
-          "date": "2026-02-12",
-          "country": "NU"
-        },
-        {
-          "date": "2026-02-12",
-          "country": "PF"
-        },
-        {
-          "date": "2026-02-12",
-          "country": "UM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AF"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AQ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "AZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BB"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BF"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BJ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "BZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CF"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CV"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CX"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "CZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "DE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "DJ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "DK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "DM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "DO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "DZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "EC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "EE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "EG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "EH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ER"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ES"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ET"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "FI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "FJ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "FK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "FM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "FO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "FR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GB"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GF"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GP"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GQ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "GY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "HK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "HM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "HN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "HR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "HT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "HU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ID"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IQ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "IT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "JM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "JO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "JP"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "KZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LB"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LV"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "LY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ME"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ML"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MP"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MQ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MV"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MX"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "MZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NF"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NP"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "NZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "OM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "PY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "QA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "RE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "RO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "RS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "RW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SB"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ST"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SV"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "SZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TD"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TH"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TJ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TK"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TL"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TO"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TR"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TW"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "TZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "UA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "UG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "US"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "UY"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "UZ"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VC"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VG"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VI"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VN"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "VU"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "WF"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "WS"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "YE"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "YT"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ZA"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ZM"
-        },
-        {
-          "date": "2026-02-13",
-          "country": "ZW"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2026-02-13",
-        "country": "US"
-      },
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/a6wheh1243vceZ7Dqb0knYmKqaj.jpg",
-      "imdb_rating": 7.2,
-      "imdb_votes": 8375,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
     },
     {
       "tmdb_id": 804370,
@@ -5786,7 +4820,7 @@
       "title_ru": "Бэтмен: Падение рыцаря. Часть первая",
       "title_en": "Batman: Knightfall Part 1: Knightfall",
       "title_original": "Batman: Knightfall Part 1: Knightfall",
-      "overview_ru": "Когда таинственный исполин, известный лишь как Бэйн, освобождает из лечебницы Аркхем всех заклятых врагов Бэтмена, Крестоносец в плаще оказывается на пределе своих психических и физических сил.",
+      "overview_ru": "Суперзлодей Бейн прибывает в Готэм, чтобы завладеть городом и искоренить в нём слабость. Он устраивает взрыв в психиатрической лечебнице Аркхем и выпускает на свободу всех пациентов и заключённых, чтобы сломить Бэтмена.",
       "overview_en": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
       "year": 2026,
       "genre_ids": [
@@ -5812,11 +4846,99 @@
       "digital_releases": [
         {
           "date": "2026-08-25",
+          "country": "AR"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "AT"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "AU"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "BE"
+        },
+        {
+          "date": "2026-08-25",
           "country": "BR"
         },
         {
           "date": "2026-08-25",
+          "country": "CA"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "CH"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "CL"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "CO"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "DE"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "EC"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "ES"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "FR"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "GB"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "GT"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "HK"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "MX"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "NL"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "NZ"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "PA"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "PE"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "TW"
+        },
+        {
+          "date": "2026-08-25",
           "country": "US"
+        },
+        {
+          "date": "2026-08-25",
+          "country": "VE"
         },
         {
           "date": "2026-12-07",
@@ -6739,7 +5861,7 @@
     {
       "tmdb_id": 1633056,
       "imdb_id": "tt43515101",
-      "title_ru": "Восемь бессмертных!",
+      "title_ru": "Все желания исполнятся!",
       "title_en": "All Wishes Come True!",
       "title_original": "八仙！",
       "overview_ru": "Eight grassroot mortals use their street smarts and hilarious schemes to defy powerful gods, earning their title as the Eight Immortals.",
@@ -7370,18 +6492,18 @@
       "year": 2026,
       "genre_ids": [
         16,
-        12,
-        14
+        14,
+        12
       ],
       "genres_ru": [
         "мультфильм",
-        "приключения",
-        "фэнтези"
+        "фэнтези",
+        "приключения"
       ],
       "genres_en": [
         "Animation",
-        "Adventure",
-        "Fantasy"
+        "Fantasy",
+        "Adventure"
       ],
       "digital_release_date": "2026-12-08",
       "digital_release_country": "US",
@@ -7453,7 +6575,7 @@
       "title_ru": "Можно только представить 2",
       "title_en": "I Can Only Imagine 2",
       "title_original": "I Can Only Imagine 2",
-      "overview_ru": "2012 год. Барт Миллард, вокалист христианской рок-группы MercyMe, находится на пике карьеры после выхода самой популярной песни коллектива, однако в семейной жизни он сталкивается с проблемами. Домашняя жизнь Барта и его жены Шеннон теперь постоянно связана с заботой об их юном сыне Сэме, который страдает сахарным диабетом 1-го типа и нуждается в частых инъекциях инсулина.\r Когда группе выпадает шанс возглавить новое турне, вокалист прежде всего волнуется за сына, который недостаточно серьёзно относится к своему здоровью и обижается на родителей из-за их постоянного внимания. Барт предлагает взять с собой Сэма в гастроли, и, неожиданно для него, Шеннон и менеджер группы соглашаются с идеей. Тем временем к турне также присоединяется сольный певец Тим Тиммонс, которому предстоит выступать на разогреве.",
+      "overview_ru": "2012 год. Барт Миллард, вокалист христианской рок-группы MercyMe, находится на пике карьеры после выхода самой популярной песни коллектива, однако в семейной жизни он сталкивается с проблемами. Домашняя жизнь Барта и его жены Шеннон теперь постоянно связана с заботой об их юном сыне Сэме, который страдает сахарным диабетом 1-го типа и нуждается в частых инъекциях инсулина.  Когда группе выпадает шанс возглавить новое турне, вокалист прежде всего волнуется за сына, который недостаточно серьёзно относится к своему здоровью и обижается на родителей из-за их постоянного внимания. Барт предлагает взять с собой Сэма в гастроли, и, неожиданно для него, Шеннон и менеджер группы соглашаются с идеей. Тем временем к турне также присоединяется сольный певец Тим Тиммонс, которому предстоит выступать на разогреве.",
       "overview_en": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
       "year": 2026,
       "genre_ids": [
@@ -7579,7 +6701,7 @@
         "country": "ES"
       },
       "production_country_code": "ES",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1RQ59MdEDsd3ArHJsf0luS6R6Dd.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 820,
       "rating_checked_at": "2026-12-12T22:12:59Z"
