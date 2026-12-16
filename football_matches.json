@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:31:21.148862Z",
+  "generated_at": "2026-12-16T23:39:34.633312Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -69764,9 +69764,9 @@
       "home_team_id": "131556",
       "home_team": "TBD Home",
       "home_team_code": "TBD",
-      "away_team_id": "131554",
-      "away_team": "TBD Away",
-      "away_team_code": "TBD"
+      "away_team_id": "109",
+      "away_team": "Fiorentina",
+      "away_team_code": "FIO"
     },
     {
       "fixture_id": "401912259",
