@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:22:26Z",
+  "generated_at": "2026-12-16T17:16:20Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 61,
+  "count": 62,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -6627,6 +6627,50 @@
       "imdb_rating": 7.1,
       "imdb_votes": 1786,
       "rating_checked_at": "2026-12-13T21:37:46Z"
+    },
+    {
+      "tmdb_id": 1397364,
+      "imdb_id": "tt34886821",
+      "title_ru": "Грация",
+      "title_en": "La Grazia",
+      "title_original": "La grazia",
+      "overview_ru": "Бывший судья и ревностный католик Мариано Де Сантис по прозвищу «Железобетон» проводит последние месяцы в президентском кресле. Ему ещё предстоит подписать закон о праве на эвтаназию. Одновременно Мариано получает два прошения о помиловании заключённых, убивших своих супругов. Мариано и сам вдовец, горячо любивший жену. И вот уже сорок лет ему не даёт покоя вопрос: кто был её тайным любовником? Подводя итоги своего правления и всей жизни, Де Сантис принимает решения, которые удивят даже его близких.",
+      "overview_en": "As his tenure as President of Italy nears its end, Mariano De Santis faces wrenching decisions-both political and deeply personal. Amid these moral quandaries, he must confront his own conscience and seek guidance from those closest to him, including his confidante and daughter, Dorotea.",
+      "year": 2025,
+      "genre_ids": [
+        18
+      ],
+      "genres_ru": [
+        "драма"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "digital_release_date": "2026-12-23",
+      "digital_release_country": "FR",
+      "digital_releases": [
+        {
+          "date": "2026-05-28",
+          "country": "RU"
+        },
+        {
+          "date": "2026-10-02",
+          "country": "RO"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "FR"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-23",
+        "country": "FR"
+      },
+      "production_country_code": "IT",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lnPGzi7BNc17WtxXso16CjNjT5K.jpg",
+      "imdb_rating": 7.3,
+      "imdb_votes": 11740,
+      "rating_checked_at": "2026-12-16T17:16:20Z"
     },
     {
       "tmdb_id": 1061798,
