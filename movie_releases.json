@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:43:59Z",
+  "generated_at": "2026-12-16T02:22:26Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 62,
+  "count": 61,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -1116,7 +1116,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 9967,
-      "rating_checked_at": "2026-12-08T18:27:17Z"
+      "rating_checked_at": "2026-12-16T02:22:26Z"
     },
     {
       "tmdb_id": 1007757,
@@ -5105,6 +5105,14 @@
           "country": "NZ"
         },
         {
+          "date": "2026-12-14",
+          "country": "GB"
+        },
+        {
+          "date": "2026-12-14",
+          "country": "IE"
+        },
+        {
           "date": "2026-12-27",
           "country": "US"
         }
@@ -5181,7 +5189,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 8219,
       "rating_checked_at": "2026-12-12T22:12:59Z"
@@ -6705,42 +6713,6 @@
       "imdb_rating": 7.0,
       "imdb_votes": 820,
       "rating_checked_at": "2026-12-12T22:12:59Z"
-    },
-    {
-      "tmdb_id": 1288251,
-      "imdb_id": "tt9018874",
-      "title_ru": "Hello Beautiful",
-      "title_en": "Hello Beautiful",
-      "title_original": "Hello Beautiful",
-      "overview_ru": "Hello Beautiful is a powerful and emotionally charged film that delves into the harrowing yet transformative journey of Willow, a successful model whose life is shattered by a devastating breast cancer diagnosis. Based on Christine Handy's bestselling novel Walk Beside Me, the film explores themes of identity, resilience, and the enduring strength of the human spirit in the face of unimaginable adversity.",
-      "overview_en": "Hello Beautiful is a powerful and emotionally charged film that delves into the harrowing yet transformative journey of Willow, a successful model whose life is shattered by a devastating breast cancer diagnosis. Based on Christine Handy's bestselling novel Walk Beside Me, the film explores themes of identity, resilience, and the enduring strength of the human spirit in the face of unimaginable adversity.",
-      "year": 2027,
-      "genre_ids": [
-        18
-      ],
-      "genres_ru": [
-        "драма"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "digital_release_date": "2027-01-19",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2027-01-19",
-          "country": "US"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2027-01-19",
-        "country": "US"
-      },
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/feWUSak0KrHxkl0C9PfO2LKlZsT.jpg",
-      "imdb_rating": 8.5,
-      "imdb_votes": 1128,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
     }
   ]
 }
