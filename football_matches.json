@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:09:32.485045Z",
+  "generated_at": "2026-12-17T21:39:13.049435Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -69690,7 +69690,7 @@
     },
     {
       "fixture_id": "401942272",
-      "kickoff_utc": "2027-02-02T20:00:00Z",
+      "kickoff_utc": "2027-02-02T19:45:00Z",
       "tournament": "DFB-Pokal",
       "country": "Germany",
       "stage": "2026-27 German Cup, Quarterfinals",
@@ -69706,7 +69706,7 @@
     },
     {
       "fixture_id": "401942285",
-      "kickoff_utc": "2027-02-02T20:00:00Z",
+      "kickoff_utc": "2027-02-03T19:45:00Z",
       "tournament": "DFB-Pokal",
       "country": "Germany",
       "stage": "2026-27 German Cup, Quarterfinals",
@@ -69719,38 +69719,6 @@
       "away_team_id": "132",
       "away_team": "Bayern Munich",
       "away_team_code": "MUN"
-    },
-    {
-      "fixture_id": "401942286",
-      "kickoff_utc": "2027-02-02T20:00:00Z",
-      "tournament": "DFB-Pokal",
-      "country": "Germany",
-      "stage": "2026-27 German Cup, Quarterfinals",
-      "season": 2026,
-      "league_id": "3954",
-      "league_slug": "ger.dfb_pokal",
-      "home_team_id": "7884",
-      "home_team": "Holstein Kiel",
-      "home_team_code": "KSV",
-      "away_team_id": "134",
-      "away_team": "VfB Stuttgart",
-      "away_team_code": "VFB"
-    },
-    {
-      "fixture_id": "401942293",
-      "kickoff_utc": "2027-02-02T20:00:00Z",
-      "tournament": "DFB-Pokal",
-      "country": "Germany",
-      "stage": "2026-27 German Cup, Quarterfinals",
-      "season": 2026,
-      "league_id": "3954",
-      "league_slug": "ger.dfb_pokal",
-      "home_team_id": "3812",
-      "home_team": "SV Darmstadt 98",
-      "home_team_code": "SVD",
-      "away_team_id": "11420",
-      "away_team": "RB Leipzig",
-      "away_team_code": "RBL"
     },
     {
       "fixture_id": "401912254",
@@ -71593,6 +71561,22 @@
       "away_team_code": "HIL"
     },
     {
+      "fixture_id": "401942286",
+      "kickoff_utc": "2027-02-09T19:45:00Z",
+      "tournament": "DFB-Pokal",
+      "country": "Germany",
+      "stage": "2026-27 German Cup, Quarterfinals",
+      "season": 2026,
+      "league_id": "3954",
+      "league_slug": "ger.dfb_pokal",
+      "home_team_id": "7884",
+      "home_team": "Holstein Kiel",
+      "home_team_code": "KSV",
+      "away_team_id": "134",
+      "away_team": "VfB Stuttgart",
+      "away_team_code": "VFB"
+    },
+    {
       "fixture_id": "401912556",
       "kickoff_utc": "2027-02-10T10:00:00Z",
       "tournament": "AFC Champions League Elite",
@@ -71623,6 +71607,22 @@
       "away_team_id": "9693",
       "away_team": "Pohang Steelers",
       "away_team_code": "POH"
+    },
+    {
+      "fixture_id": "401942293",
+      "kickoff_utc": "2027-02-10T19:45:00Z",
+      "tournament": "DFB-Pokal",
+      "country": "Germany",
+      "stage": "2026-27 German Cup, Quarterfinals",
+      "season": 2026,
+      "league_id": "3954",
+      "league_slug": "ger.dfb_pokal",
+      "home_team_id": "3812",
+      "home_team": "SV Darmstadt 98",
+      "home_team_code": "SVD",
+      "away_team_id": "11420",
+      "away_team": "RB Leipzig",
+      "away_team_code": "RBL"
     },
     {
       "fixture_id": "401878706",
