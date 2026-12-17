@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:01:32.355022Z",
+  "generated_at": "2026-12-17T12:09:32.485045Z",
   "timezone": "UTC",
   "source": "ESPN",
   "upcoming_days": 365,
@@ -59801,22 +59801,6 @@
       "away_team_code": "RSF"
     },
     {
-      "fixture_id": "401876657",
-      "kickoff_utc": "2027-01-02T18:00:00Z",
-      "tournament": "Ligue 2",
-      "country": "France",
-      "stage": "2026-27 Ligue 2",
-      "season": 2026,
-      "league_id": "3926",
-      "league_slug": "fra.2",
-      "home_team_id": "3243",
-      "home_team": "Stade de Reims",
-      "home_team_code": "REI",
-      "away_team_id": "3266",
-      "away_team": "Stade Laval",
-      "away_team_code": "SLF"
-    },
-    {
       "fixture_id": "401876658",
       "kickoff_utc": "2027-01-02T18:00:00Z",
       "tournament": "Ligue 2",
@@ -60359,6 +60343,22 @@
       "away_team_id": "131858",
       "away_team": "RC Celta Fortuna",
       "away_team_code": "CEL"
+    },
+    {
+      "fixture_id": "401876657",
+      "kickoff_utc": "2027-01-04T19:45:00Z",
+      "tournament": "Ligue 2",
+      "country": "France",
+      "stage": "2026-27 Ligue 2",
+      "season": 2026,
+      "league_id": "3926",
+      "league_slug": "fra.2",
+      "home_team_id": "3243",
+      "home_team": "Stade de Reims",
+      "home_team_code": "REI",
+      "away_team_id": "3266",
+      "away_team": "Stade Laval",
+      "away_team_code": "SLF"
     },
     {
       "fixture_id": "401876659",
