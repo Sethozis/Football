@@ -18,6 +18,7 @@ Coverage:
   * Bundesliga + DFB-Pokal
   * Ligue 1 + Coupe de France
   * Russian Premier League
+  * Saudi Super Cup (from Arabic Wikipedia, because ESPN does not expose it)
 
 ESPN does not expose a Russian Cup competition through these endpoints, so
 that competition is omitted for now.
@@ -39,7 +40,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
@@ -569,6 +570,188 @@ def load_team_country(slug: str, season: int, team_id: str) -> str:
     return (venue.get("address") or {}).get("country") or ""
 
 
+WIKIPEDIA_API = "https://ar.wikipedia.org/w/api.php"
+SAUDI_SUPER_CUP_LEAGUE_SLUG = "ksa.super_cup"
+ARABIC_MONTHS = {
+    "يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4,
+    "مايو": 5, "يونيو": 6, "يوليو": 7, "أغسطس": 8,
+    "سبتمبر": 9, "أكتوبر": 10, "نوفمبر": 11, "ديسمبر": 12,
+    "كانون الثاني": 1, "شباط": 2, "آذار": 3, "نيسان": 4,
+    "أيار": 5, "حزيران": 6, "تموز": 7, "آب": 8,
+    "أيلول": 9, "تشرين الأول": 10, "تشرين الثاني": 11,
+    "كانون الأول": 12,
+}
+SAUDI_SUPER_CUP_TEAM_ALIASES = {
+    "القادسية": "Al Qadsiah",
+    "الأهلي": "Al Ahli",
+    "النصر": "Al Nassr",
+    "الخلود": "Al Kholood",
+}
+
+
+def wikipedia_wikitext(title: str) -> str:
+    query = urllib.parse.urlencode({
+        "action": "parse",
+        "page": title,
+        "prop": "wikitext",
+        "format": "json",
+        "redirects": "1",
+    })
+    payload = get_json(f"{WIKIPEDIA_API}?{query}")
+    if not payload:
+        return ""
+    parse = payload.get("parse")
+    if not isinstance(parse, dict):
+        return ""
+    wikitext = parse.get("wikitext")
+    if not isinstance(wikitext, dict):
+        return ""
+    value = wikitext.get("*")
+    return value if isinstance(value, str) else ""
+
+
+def normalize_team_name(value: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", value.lower())
+
+
+def arabic_link_text(value: str) -> str:
+    match = re.search(r"\[\[([^\]]+)\]\]", value)
+    if not match:
+        return value.strip()
+    inner = match.group(1)
+    if "|" in inner:
+        inner = inner.rsplit("|", 1)[1]
+    return inner.strip()
+
+
+def parse_arabic_date(value: str) -> Optional[date]:
+    match = re.search(
+        r"(\d{1,2})\s+([^\d\s]+)\s+(\d{4})",
+        value,
+    )
+    if not match:
+        return None
+    month = ARABIC_MONTHS.get(match.group(2))
+    if month is None:
+        return None
+    try:
+        return date(
+            int(match.group(3)),
+            month,
+            int(match.group(1)),
+        )
+    except ValueError:
+        return None
+
+
+def collect_saudi_super_cup_matches(
+    now: datetime,
+    horizon: datetime,
+    team_directory: Dict[str, Dict[str, Any]],
+) -> List[Dict[str, Any]]:
+    """Read the Saudi Super Cup schedule from Arabic Wikipedia.
+
+    ESPN does not publish this competition, but its fixtures are listed in
+    {{صندوق كرة قدم}} boxes on the Arabic Wikipedia page.
+    """
+    teams_by_name = {
+        normalize_team_name(row.get("name", "")): row
+        for row in team_directory.values()
+    }
+    result: List[Dict[str, Any]] = []
+
+    for page_year in [now.year - 1, now.year, now.year + 1]:
+        wikitext = wikipedia_wikitext(f"كأس السوبر السعودي {page_year}")
+        if not wikitext:
+            continue
+
+        blocks: List[List[str]] = []
+        current: Optional[List[str]] = None
+        for line in wikitext.splitlines():
+            stripped = line.strip()
+            if stripped.startswith("{{صندوق كرة قدم"):
+                current = []
+                continue
+            if current is not None:
+                if stripped == "}}":
+                    blocks.append(current)
+                    current = None
+                else:
+                    current.append(line)
+
+        for index, block in enumerate(blocks):
+            fields: Dict[str, str] = {}
+            for line in block:
+                stripped = line.strip()
+                if not stripped.startswith("|") or "=" not in stripped:
+                    continue
+                key, value = stripped[1:].split("=", 1)
+                fields[key.strip()] = value.strip()
+
+            home_text = arabic_link_text(fields.get("فريق1", ""))
+            away_text = arabic_link_text(fields.get("فريق2", ""))
+            home_alias = SAUDI_SUPER_CUP_TEAM_ALIASES.get(home_text)
+            away_alias = SAUDI_SUPER_CUP_TEAM_ALIASES.get(away_text)
+            if not home_alias or not away_alias:
+                continue
+
+            home_row = teams_by_name.get(
+                normalize_team_name(home_alias)
+            )
+            away_row = teams_by_name.get(
+                normalize_team_name(away_alias)
+            )
+            if not home_row or not away_row:
+                continue
+
+            game_date = parse_arabic_date(fields.get("تاريخ", ""))
+            time_match = re.search(
+                r"(\d{1,2}):(\d{2})",
+                fields.get("وقت", ""),
+            )
+            if game_date is None or time_match is None:
+                continue
+
+            # Matches are listed in Saudi local time (UTC+3).
+            kickoff = datetime(
+                game_date.year,
+                game_date.month,
+                game_date.day,
+                int(time_match.group(1)),
+                int(time_match.group(2)),
+                tzinfo=timezone(timedelta(hours=3)),
+            ).astimezone(timezone.utc)
+            if kickoff < now - timedelta(days=45) or kickoff > horizon:
+                continue
+
+            stage = "Final" if index >= 2 else "Semi-final"
+            result.append({
+                "fixture_id": (
+                    f"wikipedia-saudi-super-cup-"
+                    f"{page_year}-{index + 1}"
+                ),
+                "kickoff_utc": utc_iso(kickoff),
+                "tournament": "Saudi Super Cup",
+                "country": "Saudi Arabia",
+                "stage": stage,
+                "season": page_year,
+                "league_id": SAUDI_SUPER_CUP_LEAGUE_SLUG,
+                "league_slug": SAUDI_SUPER_CUP_LEAGUE_SLUG,
+                "home_team_id": home_row["id"],
+                "home_team": home_row["name"],
+                "home_team_code": home_row.get("code", "XXX"),
+                "away_team_id": away_row["id"],
+                "away_team": away_row["name"],
+                "away_team_code": away_row.get("code", "XXX"),
+            })
+
+    logging.info(
+        "Saudi Super Cup: %s matches from Wikipedia",
+        len(result),
+    )
+    return result
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Fetch upcoming football fixtures from ESPN."
@@ -748,6 +931,14 @@ def main() -> int:
         logging.error("No successful ESPN requests; keeping the previous JSON.")
         return 1
 
+    matches.extend(
+        collect_saudi_super_cup_matches(
+            now,
+            horizon,
+            team_directory,
+        )
+    )
+
     matches.sort(
         key=lambda item: (
             item["kickoff_utc"],
@@ -759,7 +950,7 @@ def main() -> int:
     output = {
         "generated_at": utc_iso(now),
         "timezone": "UTC",
-        "source": "ESPN",
+        "source": "ESPN + Wikipedia",
         "upcoming_days": args.days,
         "include_past": True,
         "season_only": True,
