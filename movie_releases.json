@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:05:38Z",
+  "generated_at": "2026-12-18T12:47:10Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 62,
+  "count": 64,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -179,7 +179,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/3BrcqOLQDp8WMCYb6kDdvqSTYnM.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 2967,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1061474,
@@ -321,7 +321,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 443733,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1161617,
@@ -907,7 +907,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
       "imdb_rating": 7.7,
       "imdb_votes": 91204,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1220564,
@@ -2085,7 +2085,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 25237,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1325734,
@@ -2159,7 +2159,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 134533,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1330021,
@@ -3122,7 +3122,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 53595,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 936075,
@@ -4237,7 +4237,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 56194,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1515899,
@@ -4307,72 +4307,6 @@
       "rating_checked_at": "2026-12-13T21:37:46Z"
     },
     {
-      "tmdb_id": 1340206,
-      "imdb_id": "tt33296751",
-      "title_ru": "Настройщик",
-      "title_en": "Tuner",
-      "title_original": "Tuner",
-      "overview_ru": "Жизнь Ники – страдающего гиперакузией талантливого настройщика фортепиано из Лондона – переворачивается с ног на голову, когда он обнаруживает, что его навыки и тонкий слух настройки можно применять для взлома сейфов. Когда его наставник и партнёр Гарри попадает в больницу, парень решает присоединиться к банде грабителей, чтобы помочь оплатить счета за лечение.",
-      "overview_en": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
-      "year": 2026,
-      "genre_ids": [
-        80,
-        10749,
-        10402
-      ],
-      "genres_ru": [
-        "криминал",
-        "мелодрама",
-        "музыка"
-      ],
-      "genres_en": [
-        "Crime",
-        "Romance",
-        "Music"
-      ],
-      "digital_release_date": "2026-06-23",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2026-06-01",
-          "country": "NZ"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "RO"
-        },
-        {
-          "date": "2026-06-23",
-          "country": "US"
-        },
-        {
-          "date": "2026-08-04",
-          "country": "CN"
-        },
-        {
-          "date": "2026-08-13",
-          "country": "BR"
-        },
-        {
-          "date": "2026-09-03",
-          "country": "LT"
-        },
-        {
-          "date": "2026-09-21",
-          "country": "US"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2026-06-23",
-        "country": "US"
-      },
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
-      "imdb_rating": 7.2,
-      "imdb_votes": 33733,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
-    },
-    {
       "tmdb_id": 1365378,
       "imdb_id": "tt36313062",
       "title_ru": "Мечтать не вредно",
@@ -4406,7 +4340,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/hQagR2IJiVN2FBFWmuz7XOQdVOF.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 1800,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1339713,
@@ -4561,6 +4495,10 @@
         {
           "date": "2026-09-03",
           "country": "LT"
+        },
+        {
+          "date": "2026-12-16",
+          "country": "BR"
         }
       ],
       "primary_digital_release": {
@@ -4571,7 +4509,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 28424,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1311031,
@@ -4812,7 +4750,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 81658,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1560520,
@@ -5027,7 +4965,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 540,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1432474,
@@ -5111,6 +5049,10 @@
         {
           "date": "2026-12-14",
           "country": "IE"
+        },
+        {
+          "date": "2026-12-16",
+          "country": "BR"
         },
         {
           "date": "2026-12-27",
@@ -5394,7 +5336,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 10079,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1760576,
@@ -5442,7 +5384,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/layTkFN24JouxXQpYyMIn8WxBrB.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 530,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1204680,
@@ -5672,7 +5614,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
       "imdb_rating": 8.6,
       "imdb_votes": 801,
-      "rating_checked_at": "2026-12-10T22:45:28Z"
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1465063,
@@ -6212,7 +6154,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rhKlzjAJCEKUjxEk1qwr4bgbXlG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3YeBtM00zpUfCBqcx3ZNNeqdXuE.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 4193,
       "rating_checked_at": "2026-12-12T22:12:59Z"
@@ -6677,6 +6619,156 @@
       "rating_checked_at": "2026-12-16T17:16:20Z"
     },
     {
+      "tmdb_id": 1457866,
+      "imdb_id": "tt36408401",
+      "title_ru": "Новые похождения Клиффа Бута",
+      "title_en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title_original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview_ru": "Спустя восемь лет после событий «Однажды в… Голливуде» Клифф Бут возвращается в изменившийся Лос-Анджелес. Теперь он работает решалой в тени голливудской студийной системы, и вскоре оказывается втянут в опасную паутину секретов, преступлений и предательств, которая проверит на прочность всё, что он знает о верности и выживании.",
+      "overview_en": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "year": 2026,
+      "genre_ids": [
+        53,
+        80,
+        35
+      ],
+      "genres_ru": [
+        "триллер",
+        "криминал",
+        "комедия"
+      ],
+      "genres_en": [
+        "Thriller",
+        "Crime",
+        "Comedy"
+      ],
+      "digital_release_date": "2026-12-23",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-12-23",
+          "country": "AR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "AU"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "BR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "CA"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "CL"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "CZ"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "DK"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "ES"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "FI"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "FR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "GB"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "ID"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "IE"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "IL"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "IN"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "IT"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "KR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "NO"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "PH"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "PL"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "PR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "RO"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "SE"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "SG"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "TH"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "TR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "US"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "VE"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-23",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
+      "imdb_rating": 7.7,
+      "imdb_votes": 8527,
+      "rating_checked_at": "2026-12-18T12:47:10Z"
+    },
+    {
       "tmdb_id": 1061798,
       "imdb_id": "tt36955518",
       "title_ru": "Джим Куин",
@@ -6714,6 +6806,108 @@
       "imdb_rating": 7.6,
       "imdb_votes": 1190,
       "rating_checked_at": "2026-12-12T22:12:59Z"
+    },
+    {
+      "tmdb_id": 1437696,
+      "imdb_id": "tt37304295",
+      "title_ru": "Отечество",
+      "title_en": "Fatherland",
+      "title_original": "Fatherland",
+      "overview_ru": "1949 год. Немецкий писатель Томас Манн впервые после прихода нацистов к власти возвращается в Германию, чтобы получить премию Гёте города Франкфурта. Затем вместе с дочерью Эрикой он отправляется на машине в город Веймар, который теперь находится в советской зоне оккупации, чтобы посетить торжество по случаю 200-летия Иоганна Вольфганга фон Гёте.",
+      "overview_en": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "year": 2026,
+      "genre_ids": [
+        18,
+        36
+      ],
+      "genres_ru": [
+        "драма",
+        "история"
+      ],
+      "genres_en": [
+        "Drama",
+        "History"
+      ],
+      "digital_release_date": "2026-12-25",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-12-25",
+          "country": "CA"
+        },
+        {
+          "date": "2026-12-25",
+          "country": "GB"
+        },
+        {
+          "date": "2026-12-25",
+          "country": "IE"
+        },
+        {
+          "date": "2026-12-25",
+          "country": "IN"
+        },
+        {
+          "date": "2026-12-25",
+          "country": "MX"
+        },
+        {
+          "date": "2026-12-25",
+          "country": "TR"
+        },
+        {
+          "date": "2026-12-25",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-25",
+        "country": "US"
+      },
+      "production_country_code": "PL",
+      "poster_url": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
+      "imdb_rating": 7.3,
+      "imdb_votes": 1773,
+      "rating_checked_at": "2026-12-18T12:47:10Z"
+    },
+    {
+      "tmdb_id": 1567605,
+      "imdb_id": "tt38773219",
+      "title_ru": "Эбенезер",
+      "title_en": "Ebenezer",
+      "title_original": "Ebenezer",
+      "overview_ru": "Эбенезер Скрудж сталкивается с видениями своего прошлого, настоящего и будущего, стремясь обрести шанс на искупление.",
+      "overview_en": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "year": 2026,
+      "genre_ids": [
+        14,
+        35
+      ],
+      "genres_ru": [
+        "фэнтези",
+        "комедия"
+      ],
+      "genres_en": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "digital_release_date": "2026-12-29",
+      "digital_release_country": "IE",
+      "digital_releases": [
+        {
+          "date": "2026-12-29",
+          "country": "IE"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-29",
+        "country": "IE"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "imdb_rating": 7.2,
+      "imdb_votes": 24178,
+      "rating_checked_at": "2026-12-18T12:47:10Z"
     },
     {
       "tmdb_id": 1422041,
