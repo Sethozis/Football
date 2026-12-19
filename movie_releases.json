@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:47:10Z",
+  "generated_at": "2026-12-19T12:08:29Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 64,
+  "count": 67,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -390,6 +390,984 @@
       "rating_checked_at": "2026-12-12T22:12:59Z"
     },
     {
+      "tmdb_id": 1062722,
+      "imdb_id": "tt1312221",
+      "title_ru": "Франкенштейн",
+      "title_en": "Frankenstein",
+      "title_original": "Frankenstein",
+      "overview_ru": "1857 год. Команда застрявшего в северных льдах датского корабля спасает раненого мужчину от похожего на человека чудовища, которое невозможно убить. Тот рассказывает капитану свою историю: его зовут Виктор Франкенштейн, он сын знаменитого врача, и с самого детства вынашивал идею оживить мёртвую плоть. У него появилась возможность проводить в этой сфере всевозможные эксперименты, когда дядя невесты младшего брата Виктора предложил ему неограниченное финансирование.",
+      "overview_en": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+      "year": 2025,
+      "genre_ids": [
+        18,
+        14,
+        27
+      ],
+      "genres_ru": [
+        "драма",
+        "фэнтези",
+        "ужасы"
+      ],
+      "genres_en": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "digital_release_date": "2025-11-07",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2025-11-06",
+          "country": "AS"
+        },
+        {
+          "date": "2025-11-06",
+          "country": "CK"
+        },
+        {
+          "date": "2025-11-06",
+          "country": "NU"
+        },
+        {
+          "date": "2025-11-06",
+          "country": "PF"
+        },
+        {
+          "date": "2025-11-06",
+          "country": "UM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AF"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AQ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "AZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BB"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BF"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BJ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "BZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CF"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CV"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CX"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "CZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "DE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "DJ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "DK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "DM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "DO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "DZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "EC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "EE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "EG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "EH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ER"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ES"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ET"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "FI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "FJ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "FK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "FM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "FO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "FR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GB"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GF"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GP"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GQ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "GY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "HK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "HM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "HN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "HR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "HT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "HU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ID"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IQ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "IT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "JM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "JO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "JP"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "KZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LB"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LV"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "LY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ME"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ML"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MP"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MQ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MV"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MX"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "MZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NF"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NP"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "NZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "OM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "PY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "QA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "RE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "RO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "RS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "RW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SB"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ST"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SV"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "SZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TD"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TH"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TJ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TK"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TL"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TO"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TR"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TV"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TW"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "TZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "UA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "UG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "US"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "UY"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "UZ"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VC"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VG"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VI"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VN"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "VU"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "WF"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "WS"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "YE"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "YT"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ZA"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ZM"
+        },
+        {
+          "date": "2025-11-07",
+          "country": "ZW"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "SG"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2025-11-07",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+      "imdb_rating": 7.4,
+      "imdb_votes": 341004,
+      "rating_checked_at": "2026-12-19T12:08:29Z"
+    },
+    {
       "tmdb_id": 1419406,
       "imdb_id": "tt34610311",
       "title_ru": "Охота за тенью",
@@ -755,7 +1733,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/mWlvHFxTDhq9O5WSOHywa32QIez.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 9462,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1443576,
@@ -799,7 +1777,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/3682SbY3rsNKsQzFpPUKrWdGmmx.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 5338,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1124566,
@@ -989,7 +1967,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 63958,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1119449,
@@ -1059,6 +2037,105 @@
       "imdb_rating": 7.0,
       "imdb_votes": 82197,
       "rating_checked_at": "2026-12-12T22:12:59Z"
+    },
+    {
+      "tmdb_id": 1317149,
+      "imdb_id": "tt31514146",
+      "title_ru": "Я ругаюсь",
+      "title_en": "I Swear",
+      "title_original": "I Swear",
+      "overview_ru": "1983 год. Подросток из Шотландии Джон мечтает о футболе, но внезапно появившиеся тики делают его жертвой школьной травли. После нервного срыва ему диагностируют синдром Туретта. Вскоре о болезни Джона выходит документальный фильм, который приносит ему известность, но навсегда меняет жизнь семьи и осложняет отношения с матерью.",
+      "overview_en": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
+      "year": 2025,
+      "genre_ids": [
+        18,
+        36
+      ],
+      "genres_ru": [
+        "драма",
+        "история"
+      ],
+      "genres_en": [
+        "Drama",
+        "History"
+      ],
+      "digital_release_date": "2026-03-10",
+      "digital_release_country": "GB",
+      "digital_releases": [
+        {
+          "date": "2026-03-10",
+          "country": "GB"
+        },
+        {
+          "date": "2026-03-10",
+          "country": "IE"
+        },
+        {
+          "date": "2026-03-26",
+          "country": "PL"
+        },
+        {
+          "date": "2026-05-01",
+          "country": "NZ"
+        },
+        {
+          "date": "2026-06-02",
+          "country": "US"
+        },
+        {
+          "date": "2026-07-07",
+          "country": "RO"
+        },
+        {
+          "date": "2026-07-08",
+          "country": "ID"
+        },
+        {
+          "date": "2026-08-02",
+          "country": "HK"
+        },
+        {
+          "date": "2026-08-02",
+          "country": "KR"
+        },
+        {
+          "date": "2026-08-02",
+          "country": "PH"
+        },
+        {
+          "date": "2026-08-22",
+          "country": "SG"
+        },
+        {
+          "date": "2026-08-22",
+          "country": "TH"
+        },
+        {
+          "date": "2026-08-22",
+          "country": "US"
+        },
+        {
+          "date": "2026-08-22",
+          "country": "VN"
+        },
+        {
+          "date": "2026-10-19",
+          "country": "IL"
+        },
+        {
+          "date": "2026-12-15",
+          "country": "BR"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-03-10",
+        "country": "GB"
+      },
+      "production_country_code": "GB",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
+      "imdb_rating": 8.3,
+      "imdb_votes": 68158,
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1307373,
@@ -3185,6 +4262,10 @@
           "country": "FR"
         },
         {
+          "date": "2026-11-24",
+          "country": "RO"
+        },
+        {
           "date": "2026-12-18",
           "country": "AR"
         },
@@ -4307,6 +5388,72 @@
       "rating_checked_at": "2026-12-13T21:37:46Z"
     },
     {
+      "tmdb_id": 1340206,
+      "imdb_id": "tt33296751",
+      "title_ru": "Настройщик",
+      "title_en": "Tuner",
+      "title_original": "Tuner",
+      "overview_ru": "Жизнь Ники – страдающего гиперакузией талантливого настройщика фортепиано из Лондона – переворачивается с ног на голову, когда он обнаруживает, что его навыки и тонкий слух настройки можно применять для взлома сейфов. Когда его наставник и партнёр Гарри попадает в больницу, парень решает присоединиться к банде грабителей, чтобы помочь оплатить счета за лечение.",
+      "overview_en": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down.",
+      "year": 2026,
+      "genre_ids": [
+        80,
+        10749,
+        10402
+      ],
+      "genres_ru": [
+        "криминал",
+        "мелодрама",
+        "музыка"
+      ],
+      "genres_en": [
+        "Crime",
+        "Romance",
+        "Music"
+      ],
+      "digital_release_date": "2026-06-23",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-06-01",
+          "country": "NZ"
+        },
+        {
+          "date": "2026-06-23",
+          "country": "US"
+        },
+        {
+          "date": "2026-08-04",
+          "country": "CN"
+        },
+        {
+          "date": "2026-08-13",
+          "country": "BR"
+        },
+        {
+          "date": "2026-09-03",
+          "country": "LT"
+        },
+        {
+          "date": "2026-09-21",
+          "country": "US"
+        },
+        {
+          "date": "2026-12-18",
+          "country": "RO"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-06-23",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+      "imdb_rating": 7.2,
+      "imdb_votes": 33733,
+      "rating_checked_at": "2026-12-19T12:08:29Z"
+    },
+    {
       "tmdb_id": 1365378,
       "imdb_id": "tt36313062",
       "title_ru": "Мечтать не вредно",
@@ -4443,7 +5590,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 392842,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1280738,
@@ -5559,7 +6706,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "imdb_rating": 8.0,
       "imdb_votes": 327986,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1447853,
@@ -5660,6 +6807,10 @@
         {
           "date": "2026-12-24",
           "country": "IL"
+        },
+        {
+          "date": "2027-01-01",
+          "country": "US"
         }
       ],
       "primary_digital_release": {
@@ -5763,7 +6914,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 31970,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1503762,
@@ -6011,7 +7162,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 44562,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1464883,
@@ -6189,6 +7340,10 @@
         {
           "date": "2026-11-24",
           "country": "US"
+        },
+        {
+          "date": "2026-12-17",
+          "country": "RU"
         }
       ],
       "primary_digital_release": {
@@ -6238,7 +7393,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/uS5RSCYHw9DJFZ0mMLJaPnuKNjA.jpg",
       "imdb_rating": 8.3,
       "imdb_votes": 1083,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1811599,
@@ -6305,19 +7460,19 @@
       "overview_en": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
       "year": 2026,
       "genre_ids": [
+        36,
         18,
-        10752,
-        36
+        10752
       ],
       "genres_ru": [
+        "история",
         "драма",
-        "военный",
-        "история"
+        "военный"
       ],
       "genres_en": [
+        "History",
         "Drama",
-        "War",
-        "History"
+        "War"
       ],
       "digital_release_date": "2026-12-04",
       "digital_release_country": "US",
@@ -6383,7 +7538,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
       "imdb_rating": 7.9,
       "imdb_votes": 3173,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 1400940,
@@ -6433,7 +7588,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 62473,
-      "rating_checked_at": "2026-12-11T23:32:19Z"
+      "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
       "tmdb_id": 791523,
