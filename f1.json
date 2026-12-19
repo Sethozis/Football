@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:29:14.074389Z",
+  "generated_at": "2026-12-19T09:06:35.863673Z",
   "season": 2026,
   "timezone": "UTC",
   "source": "ESPN",
@@ -489,7 +489,7 @@
       "season": 2026,
       "name": "MSC Cruises Barcelona-Catalunya Grand Prix",
       "short_name": "MSC Cruises Barcelona-Catalunya GP",
-      "circuit": "Circuit de Catalunya",
+      "circuit": "Circuit De Catalunya",
       "city": "Barcelona",
       "country": "Spain",
       "country_code": "",
