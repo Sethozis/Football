@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:27:44.370745Z",
+  "generated_at": "2026-12-19T03:18:35.146261Z",
   "timezone": "UTC",
   "source": "ESPN + Wikipedia",
   "upcoming_days": 365,
@@ -72217,6 +72217,22 @@
       "away_team_code": "SOC"
     },
     {
+      "fixture_id": "401884967",
+      "kickoff_utc": "2027-02-13T12:00:00Z",
+      "tournament": "2. Bundesliga",
+      "country": "Germany",
+      "stage": "2026-27 German 2. Bundesliga",
+      "season": 2026,
+      "league_id": "3927",
+      "league_slug": "ger.2",
+      "home_team_id": "123",
+      "home_team": "Energie Cottbus",
+      "home_team_code": "COT",
+      "away_team_id": "138",
+      "away_team": "VfL Wolfsburg",
+      "away_team_code": "WOB"
+    },
+    {
       "fixture_id": "401884969",
       "kickoff_utc": "2027-02-13T12:00:00Z",
       "tournament": "2. Bundesliga",
@@ -72231,6 +72247,22 @@
       "away_team_id": "129",
       "away_team": "Hertha Berlin",
       "away_team_code": "BSC"
+    },
+    {
+      "fixture_id": "401884972",
+      "kickoff_utc": "2027-02-13T12:00:00Z",
+      "tournament": "2. Bundesliga",
+      "country": "Germany",
+      "stage": "2026-27 German 2. Bundesliga",
+      "season": 2026,
+      "league_id": "3927",
+      "league_slug": "ger.2",
+      "home_team_id": "269",
+      "home_team": "1. FC Nürnberg",
+      "home_team_code": "FCN",
+      "away_team_id": "7884",
+      "away_team": "Holstein Kiel",
+      "away_team_code": "KSV"
     },
     {
       "fixture_id": "401880525",
@@ -72503,38 +72535,6 @@
       "away_team_id": "2506",
       "away_team": "Arminia Bielefeld",
       "away_team_code": "DSC"
-    },
-    {
-      "fixture_id": "401884967",
-      "kickoff_utc": "2027-02-13T20:00:00Z",
-      "tournament": "2. Bundesliga",
-      "country": "Germany",
-      "stage": "2026-27 German 2. Bundesliga",
-      "season": 2026,
-      "league_id": "3927",
-      "league_slug": "ger.2",
-      "home_team_id": "123",
-      "home_team": "Energie Cottbus",
-      "home_team_code": "COT",
-      "away_team_id": "138",
-      "away_team": "VfL Wolfsburg",
-      "away_team_code": "WOB"
-    },
-    {
-      "fixture_id": "401884972",
-      "kickoff_utc": "2027-02-13T20:00:00Z",
-      "tournament": "2. Bundesliga",
-      "country": "Germany",
-      "stage": "2026-27 German 2. Bundesliga",
-      "season": 2026,
-      "league_id": "3927",
-      "league_slug": "ger.2",
-      "home_team_id": "269",
-      "home_team": "1. FC Nürnberg",
-      "home_team_code": "FCN",
-      "away_team_id": "7884",
-      "away_team": "Holstein Kiel",
-      "away_team_code": "KSV"
     },
     {
       "fixture_id": "401876314",
