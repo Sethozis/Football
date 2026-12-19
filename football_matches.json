@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:16:56.949459Z",
+  "generated_at": "2026-12-19T16:19:25.070597Z",
   "timezone": "UTC",
   "source": "ESPN + Wikipedia",
   "upcoming_days": 365,
@@ -57289,6 +57289,22 @@
       "away_team_code": "EIB"
     },
     {
+      "fixture_id": "wikipedia-saudi-super-cup-2026-1",
+      "kickoff_utc": "2026-12-19T16:00:00Z",
+      "tournament": "Saudi Super Cup",
+      "country": "Saudi Arabia",
+      "stage": "Semi-final",
+      "season": 2026,
+      "league_id": "ksa.super_cup",
+      "league_slug": "ksa.super_cup",
+      "home_team_id": "22022",
+      "home_team": "Al Qadsiah",
+      "home_team_code": "QAD",
+      "away_team_id": "8346",
+      "away_team": "Al Ahli",
+      "away_team_code": "AHL"
+    },
+    {
       "fixture_id": "401899485",
       "kickoff_utc": "2026-12-19T16:15:00Z",
       "tournament": "Serie B",
@@ -57383,22 +57399,6 @@
       "away_team_id": "3236",
       "away_team": "Le Havre AC",
       "away_team_code": "HAC"
-    },
-    {
-      "fixture_id": "wikipedia-saudi-super-cup-2026-1",
-      "kickoff_utc": "2026-12-19T17:00:00Z",
-      "tournament": "Saudi Super Cup",
-      "country": "Saudi Arabia",
-      "stage": "Semi-final",
-      "season": 2026,
-      "league_id": "ksa.super_cup",
-      "league_slug": "ksa.super_cup",
-      "home_team_id": "22022",
-      "home_team": "Al Qadsiah",
-      "home_team_code": "QAD",
-      "away_team_id": "8346",
-      "away_team": "Al Ahli",
-      "away_team_code": "AHL"
     },
     {
       "fixture_id": "401875044",
@@ -57913,6 +57913,22 @@
       "away_team_code": "OVI"
     },
     {
+      "fixture_id": "wikipedia-saudi-super-cup-2026-2",
+      "kickoff_utc": "2026-12-20T16:00:00Z",
+      "tournament": "Saudi Super Cup",
+      "country": "Saudi Arabia",
+      "stage": "Semi-final",
+      "season": 2026,
+      "league_id": "ksa.super_cup",
+      "league_slug": "ksa.super_cup",
+      "home_team_id": "817",
+      "home_team": "Al Nassr",
+      "home_team_code": "NSR",
+      "away_team_id": "22028",
+      "away_team": "Al Kholood",
+      "away_team_code": "KHO"
+    },
+    {
       "fixture_id": "401899480",
       "kickoff_utc": "2026-12-20T16:15:00Z",
       "tournament": "Serie B",
@@ -58039,22 +58055,6 @@
       "away_team_id": "360",
       "away_team": "Manchester United",
       "away_team_code": "MAN"
-    },
-    {
-      "fixture_id": "wikipedia-saudi-super-cup-2026-2",
-      "kickoff_utc": "2026-12-20T17:00:00Z",
-      "tournament": "Saudi Super Cup",
-      "country": "Saudi Arabia",
-      "stage": "Semi-final",
-      "season": 2026,
-      "league_id": "ksa.super_cup",
-      "league_slug": "ksa.super_cup",
-      "home_team_id": "817",
-      "home_team": "Al Nassr",
-      "home_team_code": "NSR",
-      "away_team_id": "22028",
-      "away_team": "Al Kholood",
-      "away_team_code": "KHO"
     },
     {
       "fixture_id": "401875045",
