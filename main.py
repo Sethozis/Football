@@ -18,7 +18,7 @@ Coverage:
   * Bundesliga + DFB-Pokal
   * Ligue 1 + Coupe de France
   * Russian Premier League
-  * Saudi Super Cup (from Arabic Wikipedia, because ESPN does not expose it)
+  * Saudi Super Cup (from FotMob, because ESPN does not expose it)
 
 ESPN does not expose a Russian Cup competition through these endpoints, so
 that competition is omitted for now.
@@ -40,7 +40,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
@@ -570,78 +570,44 @@ def load_team_country(slug: str, season: int, team_id: str) -> str:
     return (venue.get("address") or {}).get("country") or ""
 
 
-WIKIPEDIA_API = "https://ar.wikipedia.org/w/api.php"
+FOTMOB_SUPER_CUP_URL = (
+    "https://www.fotmob.com/en-GB/leagues/10074/fixtures/"
+    "super-cup?season={season}&group=by-date"
+)
 SAUDI_SUPER_CUP_LEAGUE_SLUG = "ksa.super_cup"
-ARABIC_MONTHS = {
-    "يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4,
-    "مايو": 5, "يونيو": 6, "يوليو": 7, "أغسطس": 8,
-    "سبتمبر": 9, "أكتوبر": 10, "نوفمبر": 11, "ديسمبر": 12,
-    "كانون الثاني": 1, "شباط": 2, "آذار": 3, "نيسان": 4,
-    "أيار": 5, "حزيران": 6, "تموز": 7, "آب": 8,
-    "أيلول": 9, "تشرين الأول": 10, "تشرين الثاني": 11,
-    "كانون الأول": 12,
+FOTMOB_SAUDI_TEAM_ALIASES = {
+    "alnassr": "Al Nassr",
+    "alnassrfc": "Al Nassr",
+    "alkholood": "Al Kholood",
+    "alahli": "Al Ahli",
+    "alqadsiah": "Al Qadsiah",
 }
-SAUDI_SUPER_CUP_TEAM_ALIASES = {
-    "القادسية": "Al Qadsiah",
-    "الأهلي": "Al Ahli",
-    "النصر": "Al Nassr",
-    "الخلود": "Al Kholood",
-}
-
-
-def wikipedia_wikitext(title: str) -> str:
-    query = urllib.parse.urlencode({
-        "action": "parse",
-        "page": title,
-        "prop": "wikitext",
-        "format": "json",
-        "redirects": "1",
-    })
-    payload = get_json(f"{WIKIPEDIA_API}?{query}")
-    if not payload:
-        return ""
-    parse = payload.get("parse")
-    if not isinstance(parse, dict):
-        return ""
-    wikitext = parse.get("wikitext")
-    if not isinstance(wikitext, dict):
-        return ""
-    value = wikitext.get("*")
-    return value if isinstance(value, str) else ""
 
 
 def normalize_team_name(value: str) -> str:
     return re.sub(r"[^a-z0-9]", "", value.lower())
 
 
-def arabic_link_text(value: str) -> str:
-    match = re.search(r"\[\[([^\]]+)\]\]", value)
-    if not match:
-        return value.strip()
-    inner = match.group(1)
-    if "|" in inner:
-        inner = inner.rsplit("|", 1)[1]
-    return inner.strip()
-
-
-def parse_arabic_date(value: str) -> Optional[date]:
-    match = re.search(
-        r"(\d{1,2})\s+([^\d\s]+)\s+(\d{4})",
-        value,
-    )
-    if not match:
-        return None
-    month = ARABIC_MONTHS.get(match.group(2))
-    if month is None:
-        return None
+def fetch_fotmob_html(url: str) -> str:
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/120.0 Safari/537.36"
+        ),
+        "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "en-GB,en;q=0.9",
+    }
     try:
-        return date(
-            int(match.group(3)),
-            month,
-            int(match.group(1)),
-        )
-    except ValueError:
-        return None
+        request = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(
+            request,
+            timeout=HTTP_TIMEOUT,
+        ) as response:
+            return response.read().decode("utf-8", errors="replace")
+    except (urllib.error.URLError, TimeoutError, ValueError) as error:
+        logging.warning("FotMob request failed for %s: %s", url, error)
+        return ""
 
 
 def collect_saudi_super_cup_matches(
@@ -649,49 +615,78 @@ def collect_saudi_super_cup_matches(
     horizon: datetime,
     team_directory: Dict[str, Dict[str, Any]],
 ) -> List[Dict[str, Any]]:
-    """Read the Saudi Super Cup schedule from Arabic Wikipedia.
+    """Load Saudi Super Cup fixtures from FotMob.
 
-    ESPN does not publish this competition, but its fixtures are listed in
-    {{صندوق كرة قدم}} boxes on the Arabic Wikipedia page.
+    ESPN does not expose this competition. FotMob's fixture page contains
+    exact UTC kickoff times, including the Saudi Super Cup semi-finals and
+    final.
     """
     teams_by_name = {
         normalize_team_name(row.get("name", "")): row
         for row in team_directory.values()
     }
     result: List[Dict[str, Any]] = []
+    seen_fixture_ids: Set[str] = set()
 
-    for page_year in [now.year - 1, now.year, now.year + 1]:
-        wikitext = wikipedia_wikitext(f"كأس السوبر السعودي {page_year}")
-        if not wikitext:
+    for season in [
+        f"{now.year - 1}-{now.year}",
+        f"{now.year}-{now.year + 1}",
+    ]:
+        url = FOTMOB_SUPER_CUP_URL.format(season=season)
+        html = fetch_fotmob_html(url)
+        if not html:
             continue
 
-        blocks: List[List[str]] = []
-        current: Optional[List[str]] = None
-        for line in wikitext.splitlines():
-            stripped = line.strip()
-            if stripped.startswith("{{صندوق كرة قدم"):
-                current = []
+        match = re.search(
+            r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',
+            html,
+            re.S,
+        )
+        if not match:
+            continue
+        try:
+            payload = json.loads(match.group(1))
+        except ValueError:
+            continue
+
+        fixtures = (
+            payload.get("props", {})
+            .get("pageProps", {})
+            .get("fixtures", {})
+            .get("allMatches", [])
+        )
+        if not isinstance(fixtures, list):
+            continue
+
+        for fixture in fixtures:
+            if not isinstance(fixture, dict):
                 continue
-            if current is not None:
-                if stripped == "}}":
-                    blocks.append(current)
-                    current = None
-                else:
-                    current.append(line)
+            fixture_id = fixture.get("id")
+            if fixture_id is None:
+                continue
+            fixture_key = str(fixture_id)
+            if fixture_key in seen_fixture_ids:
+                continue
 
-        for index, block in enumerate(blocks):
-            fields: Dict[str, str] = {}
-            for line in block:
-                stripped = line.strip()
-                if not stripped.startswith("|") or "=" not in stripped:
-                    continue
-                key, value = stripped[1:].split("=", 1)
-                fields[key.strip()] = value.strip()
+            status = fixture.get("status") or {}
+            if status.get("cancelled"):
+                continue
+            kickoff = parse_kickoff(status.get("utcTime"))
+            if kickoff is None:
+                continue
+            if kickoff < now - timedelta(days=45) or kickoff > horizon:
+                continue
 
-            home_text = arabic_link_text(fields.get("فريق1", ""))
-            away_text = arabic_link_text(fields.get("فريق2", ""))
-            home_alias = SAUDI_SUPER_CUP_TEAM_ALIASES.get(home_text)
-            away_alias = SAUDI_SUPER_CUP_TEAM_ALIASES.get(away_text)
+            home = fixture.get("home") or {}
+            away = fixture.get("away") or {}
+            home_name = str(home.get("name") or "")
+            away_name = str(away.get("name") or "")
+            home_alias = FOTMOB_SAUDI_TEAM_ALIASES.get(
+                normalize_team_name(home_name)
+            )
+            away_alias = FOTMOB_SAUDI_TEAM_ALIASES.get(
+                normalize_team_name(away_name)
+            )
             if not home_alias or not away_alias:
                 continue
 
@@ -704,37 +699,18 @@ def collect_saudi_super_cup_matches(
             if not home_row or not away_row:
                 continue
 
-            game_date = parse_arabic_date(fields.get("تاريخ", ""))
-            time_match = re.search(
-                r"(\d{1,2}):(\d{2})",
-                fields.get("وقت", ""),
+            stage = str(
+                fixture.get("roundName")
+                or fixture.get("round")
+                or ""
             )
-            if game_date is None or time_match is None:
-                continue
-
-            # Matches are listed in Saudi local time (UTC+3).
-            kickoff = datetime(
-                game_date.year,
-                game_date.month,
-                game_date.day,
-                int(time_match.group(1)),
-                int(time_match.group(2)),
-                tzinfo=timezone(timedelta(hours=3)),
-            ).astimezone(timezone.utc)
-            if kickoff < now - timedelta(days=45) or kickoff > horizon:
-                continue
-
-            stage = "Final" if index >= 2 else "Semi-final"
             result.append({
-                "fixture_id": (
-                    f"wikipedia-saudi-super-cup-"
-                    f"{page_year}-{index + 1}"
-                ),
+                "fixture_id": f"fotmob-{fixture_key}",
                 "kickoff_utc": utc_iso(kickoff),
                 "tournament": "Saudi Super Cup",
                 "country": "Saudi Arabia",
                 "stage": stage,
-                "season": page_year,
+                "season": now.year,
                 "league_id": SAUDI_SUPER_CUP_LEAGUE_SLUG,
                 "league_slug": SAUDI_SUPER_CUP_LEAGUE_SLUG,
                 "home_team_id": home_row["id"],
@@ -744,9 +720,10 @@ def collect_saudi_super_cup_matches(
                 "away_team": away_row["name"],
                 "away_team_code": away_row.get("code", "XXX"),
             })
+            seen_fixture_ids.add(fixture_key)
 
     logging.info(
-        "Saudi Super Cup: %s matches from Wikipedia",
+        "Saudi Super Cup: %s matches from FotMob",
         len(result),
     )
     return result
@@ -950,7 +927,7 @@ def main() -> int:
     output = {
         "generated_at": utc_iso(now),
         "timezone": "UTC",
-        "source": "ESPN + Wikipedia",
+        "source": "ESPN + FotMob",
         "upcoming_days": args.days,
         "include_past": True,
         "season_only": True,
