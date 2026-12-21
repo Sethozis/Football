@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:18:40Z",
+  "generated_at": "2026-12-21T15:21:58Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1532,7 +1532,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 76791,
-      "rating_checked_at": "2026-12-13T21:37:46Z"
+      "rating_checked_at": "2026-12-21T15:21:58Z"
     },
     {
       "tmdb_id": 1235304,
@@ -5389,7 +5389,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 3823,
-      "rating_checked_at": "2026-12-13T21:37:46Z"
+      "rating_checked_at": "2026-12-21T15:21:58Z"
     },
     {
       "tmdb_id": 1340206,
@@ -7315,7 +7315,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3YeBtM00zpUfCBqcx3ZNNeqdXuE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/2U5VsaHRWXu2pNUzBbpJINUoUCU.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 15430,
       "rating_checked_at": "2026-12-20T12:18:40Z"
@@ -7852,6 +7852,10 @@
         },
         {
           "date": "2026-12-18",
+          "country": "IL"
+        },
+        {
+          "date": "2026-12-18",
           "country": "IN"
         },
         {
@@ -8045,8 +8049,8 @@
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
       "imdb_rating": 7.1,
-      "imdb_votes": 1786,
-      "rating_checked_at": "2026-12-13T21:37:46Z"
+      "imdb_votes": 1966,
+      "rating_checked_at": "2026-12-21T15:21:58Z"
     },
     {
       "tmdb_id": 1397364,
@@ -8366,16 +8370,20 @@
         "Comedy"
       ],
       "digital_release_date": "2026-12-29",
-      "digital_release_country": "IE",
+      "digital_release_country": "US",
       "digital_releases": [
         {
           "date": "2026-12-29",
           "country": "IE"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "US"
         }
       ],
       "primary_digital_release": {
         "date": "2026-12-29",
-        "country": "IE"
+        "country": "US"
       },
       "production_country_code": "US",
       "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
