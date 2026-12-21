@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:57:14.182095Z",
+  "generated_at": "2026-12-21T03:20:30.567038Z",
   "timezone": "UTC",
   "source": "ESPN + FotMob",
   "upcoming_days": 365,
@@ -61921,9 +61921,9 @@
       "season": 2026,
       "league_id": "3952",
       "league_slug": "fra.coupe_de_france",
-      "home_team_id": "131556",
-      "home_team": "TBD Home",
-      "home_team_code": "TBD",
+      "home_team_id": "175",
+      "home_team": "Lens",
+      "home_team_code": "RCL",
       "away_team_id": "172",
       "away_team": "AJ Auxerre",
       "away_team_code": "AUX"
