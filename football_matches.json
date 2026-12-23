@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:55:29.246696Z",
+  "generated_at": "2026-12-23T22:27:14.568174Z",
   "timezone": "UTC",
   "source": "ESPN + FotMob",
   "upcoming_days": 365,
@@ -61369,6 +61369,22 @@
       "away_team_code": "ANN"
     },
     {
+      "fixture_id": "401947460",
+      "kickoff_utc": "2027-01-09T14:00:00Z",
+      "tournament": "Coupe de France",
+      "country": "France",
+      "stage": "2026-27 Coupe de France, Round of 32",
+      "season": 2026,
+      "league_id": "3952",
+      "league_slug": "fra.coupe_de_france",
+      "home_team_id": "3171",
+      "home_team": "Clermont Foot",
+      "home_team_code": "CLE",
+      "away_team_id": "2697",
+      "away_team": "Le Mans",
+      "away_team_code": "MNS"
+    },
+    {
       "fixture_id": "401874794",
       "kickoff_utc": "2027-01-09T14:00:00Z",
       "tournament": "Serie A",
@@ -62023,22 +62039,6 @@
       "away_team_id": "160",
       "away_team": "Paris Saint-Germain",
       "away_team_code": "PSG"
-    },
-    {
-      "fixture_id": "401947460",
-      "kickoff_utc": "2027-01-09T20:00:00Z",
-      "tournament": "Coupe de France",
-      "country": "France",
-      "stage": "2026-27 Coupe de France, Round of 32",
-      "season": 2026,
-      "league_id": "3952",
-      "league_slug": "fra.coupe_de_france",
-      "home_team_id": "131556",
-      "home_team": "TBD Home",
-      "home_team_code": "TBD",
-      "away_team_id": "2697",
-      "away_team": "Le Mans",
-      "away_team_code": "MNS"
     },
     {
       "fixture_id": "401938981",
