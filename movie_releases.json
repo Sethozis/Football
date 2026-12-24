@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:50:13Z",
+  "generated_at": "2026-12-24T13:55:01Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -5462,42 +5462,6 @@
       "rating_checked_at": "2026-12-19T12:08:29Z"
     },
     {
-      "tmdb_id": 1365378,
-      "imdb_id": "tt36313062",
-      "title_ru": "Мечтать не вредно",
-      "title_en": "The American Dream",
-      "title_original": "Le rêve américain",
-      "overview_ru": "Случай сводит двоих парней, чья жизнь полна неудач и неустроенности: один работает продавцом магазине, другой убирает аэропорт. Но их объединяет одна страсть — баскетбол. Не имея ни связей, ни денег они решают стать спортивными агентами. Мир больших денег и амбициозной мечты придется брать штурмом, главное — чтобы хватило смекалки, упорства, веры себя и отличного чувства юмора даже в самой безвыходной ситуации.",
-      "overview_en": "No one would have bet on Jérémy, stuck behind the counter of a video store, or on Bouna, who cleans airports. With no money, no connections, and painfully poor English, who could have predicted they’d one day become big-name agents in the NBA? What they lack in experience, they will make up for in audacity, while remaining true to their one credo, doing business with a human touch. Scouting raw talent while improvising their way up, they’ll fake it until they make it – chasing their American Dream and landing multi-million-dollar deals.",
-      "year": 2026,
-      "genre_ids": [
-        35
-      ],
-      "genres_ru": [
-        "комедия"
-      ],
-      "genres_en": [
-        "Comedy"
-      ],
-      "digital_release_date": "2026-06-25",
-      "digital_release_country": "RU",
-      "digital_releases": [
-        {
-          "date": "2026-06-25",
-          "country": "RU"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2026-06-25",
-        "country": "RU"
-      },
-      "production_country_code": "FR",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hQagR2IJiVN2FBFWmuz7XOQdVOF.jpg",
-      "imdb_rating": 7.3,
-      "imdb_votes": 1800,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
-    },
-    {
       "tmdb_id": 1339713,
       "imdb_id": "tt37287335",
       "title_ru": "Обсессия",
@@ -6056,7 +6020,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 7682,
-      "rating_checked_at": "2026-12-17T13:05:38Z"
+      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 1729723,
@@ -6169,7 +6133,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 1188,
-      "rating_checked_at": "2026-12-17T13:05:38Z"
+      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 1124142,
@@ -6471,6 +6435,10 @@
         {
           "date": "2026-10-02",
           "country": "RO"
+        },
+        {
+          "date": "2026-10-02",
+          "country": "TH"
         },
         {
           "date": "2026-10-02",
@@ -7316,6 +7284,10 @@
         {
           "date": "2026-11-24",
           "country": "US"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "RU"
         }
       ],
       "primary_digital_release": {
@@ -7640,6 +7612,10 @@
           "country": "US"
         },
         {
+          "date": "2026-12-23",
+          "country": "BR"
+        },
+        {
           "date": "2027-02-04",
           "country": "DE"
         }
@@ -7684,6 +7660,10 @@
         {
           "date": "2026-12-15",
           "country": "US"
+        },
+        {
+          "date": "2026-12-22",
+          "country": "RU"
         }
       ],
       "primary_digital_release": {
@@ -7694,7 +7674,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 556,
-      "rating_checked_at": "2026-12-17T13:05:38Z"
+      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 940009,
@@ -8102,7 +8082,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lnPGzi7BNc17WtxXso16CjNjT5K.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 11740,
-      "rating_checked_at": "2026-12-16T17:16:20Z"
+      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 1457866,
@@ -8110,7 +8090,7 @@
       "title_ru": "Новые похождения Клиффа Бута",
       "title_en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "title_original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "overview_ru": "Спустя восемь лет после событий «Однажды в… Голливуде» Клифф Бут возвращается в изменившийся Лос-Анджелес. Теперь он работает решалой в тени голливудской студийной системы, и вскоре оказывается втянут в опасную паутину секретов, преступлений и предательств, которая проверит на прочность всё, что он знает о верности и выживании.",
+      "overview_ru": "Лос-Анджелес, 1977 год. Клифф Бут — бывший каскадёр и дублёр актёра Рика Далтона — теперь становится посредником голливудских студий и помогает им устранять проблемы.",
       "overview_en": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "year": 2026,
       "genre_ids": [
@@ -8157,6 +8137,10 @@
         },
         {
           "date": "2026-12-23",
+          "country": "DE"
+        },
+        {
+          "date": "2026-12-23",
           "country": "DK"
         },
         {
@@ -8174,6 +8158,10 @@
         {
           "date": "2026-12-23",
           "country": "GB"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "HK"
         },
         {
           "date": "2026-12-23",
@@ -8198,6 +8186,10 @@
         {
           "date": "2026-12-23",
           "country": "KR"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "NL"
         },
         {
           "date": "2026-12-23",
@@ -8355,6 +8347,52 @@
       "imdb_rating": 7.3,
       "imdb_votes": 1773,
       "rating_checked_at": "2026-12-18T12:47:10Z"
+    },
+    {
+      "tmdb_id": 1300968,
+      "imdb_id": "tt32558705",
+      "title_ru": "Голодные игры: Рассвет жатвы",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "title_original": "The Hunger Games: Sunrise on the Reaping",
+      "overview_ru": "Молодой Хеймитч Эбернети из 12-го дистрикта участвует в легендарных 50-х Голодных играх. Но шансов уцелеть у него немного — в последний раз трибут из его района побеждал на играх сорок лет назад.",
+      "overview_en": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "year": 2026,
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "genres_ru": [
+        "фантастика",
+        "боевик",
+        "приключения"
+      ],
+      "genres_en": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "digital_release_date": "2026-12-28",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-12-28",
+          "country": "US"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-28",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "imdb_rating": 7.6,
+      "imdb_votes": 22802,
+      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 1567605,
