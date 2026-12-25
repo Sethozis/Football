@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:55:01Z",
+  "generated_at": "2026-12-25T13:49:18Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -7,7 +7,7 @@
     "from": "2026-11-01",
     "to": "2027-12-31"
   },
-  "count": 68,
+  "count": 69,
   "movies": [
     {
       "tmdb_id": 1122099,
@@ -179,7 +179,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/3BrcqOLQDp8WMCYb6kDdvqSTYnM.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 2967,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1061474,
@@ -321,7 +321,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 443733,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1161617,
@@ -1437,6 +1437,54 @@
       "rating_checked_at": "2026-12-20T12:18:40Z"
     },
     {
+      "tmdb_id": 1227739,
+      "imdb_id": "tt26733325",
+      "title_ru": "Мечтатели из трущоб",
+      "title_en": "Homebound",
+      "title_original": "Homebound",
+      "overview_ru": "Двое друзей детства из маленькой деревни на севере Индии, далит Чандан и мусульманин Мохаммед, пытаются вырваться из бедности и избежать частых проявлений дискриминации, поступив на службу в полицию. Они сдают вступительный экзамен в полицейскую академию, на одно место в которой претендуют сотни кандидатов. Ожидание результатов экзамена занимает почти год, и Мохаммед устраивается на работу продавцом. Тем временем Чандан влюбляется в девушку и пытается поступить вместе с ней в университет, но из-за нехватки денег в семье ему приходится устроиться на работу на текстильной фабрике в Гуджарате. Мохаммед также оказывается на фабрике, и кажется, что дела у друзей идут в гору. Однако вскоре начинается пандемия COVID-19, и работа на фабрике останавливается.",
+      "overview_en": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
+      "year": 2025,
+      "genre_ids": [
+        18
+      ],
+      "genres_ru": [
+        "драма"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "digital_release_date": "2025-11-20",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2025-11-20",
+          "country": "US"
+        },
+        {
+          "date": "2025-11-21",
+          "country": "IN"
+        },
+        {
+          "date": "2026-10-14",
+          "country": "RO"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "RU"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2025-11-20",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
+      "imdb_rating": 7.9,
+      "imdb_votes": 15230,
+      "rating_checked_at": "2026-12-25T13:49:18Z"
+    },
+    {
       "tmdb_id": 639988,
       "imdb_id": "tt1527793",
       "title_ru": "Метод исключения",
@@ -1889,7 +1937,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
       "imdb_rating": 7.7,
       "imdb_votes": 91204,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1220564,
@@ -2140,6 +2188,61 @@
       "imdb_rating": 8.3,
       "imdb_votes": 68158,
       "rating_checked_at": "2026-12-19T12:08:29Z"
+    },
+    {
+      "tmdb_id": 1405769,
+      "imdb_id": "tt34888646",
+      "title_ru": "Можно только представить 2",
+      "title_en": "I Can Only Imagine 2",
+      "title_original": "I Can Only Imagine 2",
+      "overview_ru": "2012 год. Барт Миллард, вокалист христианской рок-группы MercyMe, находится на пике карьеры после выхода самой популярной песни коллектива, однако в семейной жизни он сталкивается с проблемами. Домашняя жизнь Барта и его жены Шеннон теперь постоянно связана с заботой об их юном сыне Сэме, который страдает сахарным диабетом 1-го типа и нуждается в частых инъекциях инсулина.  Когда группе выпадает шанс возглавить новое турне, вокалист прежде всего волнуется за сына, который недостаточно серьёзно относится к своему здоровью и обижается на родителей из-за их постоянного внимания. Барт предлагает взять с собой Сэма в гастроли, и, неожиданно для него, Шеннон и менеджер группы соглашаются с идеей. Тем временем к турне также присоединяется сольный певец Тим Тиммонс, которому предстоит выступать на разогреве.",
+      "overview_en": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
+      "year": 2026,
+      "genre_ids": [
+        10402,
+        18
+      ],
+      "genres_ru": [
+        "музыка",
+        "драма"
+      ],
+      "genres_en": [
+        "Music",
+        "Drama"
+      ],
+      "digital_release_date": "2026-03-24",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-03-24",
+          "country": "US"
+        },
+        {
+          "date": "2026-05-11",
+          "country": "BR"
+        },
+        {
+          "date": "2026-05-11",
+          "country": "GB"
+        },
+        {
+          "date": "2026-05-14",
+          "country": "IL"
+        },
+        {
+          "date": "2026-12-21",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-03-24",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
+      "imdb_rating": 7.1,
+      "imdb_votes": 1966,
+      "rating_checked_at": "2026-12-21T15:21:58Z"
     },
     {
       "tmdb_id": 1307373,
@@ -3166,7 +3269,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 25237,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1325734,
@@ -3240,7 +3343,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 134533,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1330021,
@@ -4203,7 +4306,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
       "imdb_rating": 7.6,
       "imdb_votes": 53595,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 936075,
@@ -5322,7 +5425,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 56194,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1515899,
@@ -5628,7 +5731,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 28424,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1311031,
@@ -5875,7 +5978,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 81658,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1560520,
@@ -6090,7 +6193,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 540,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1432474,
@@ -6465,7 +6568,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 10079,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1760576,
@@ -6513,7 +6616,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/layTkFN24JouxXQpYyMIn8WxBrB.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 530,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1204680,
@@ -6572,6 +6675,10 @@
         {
           "date": "2026-12-18",
           "country": "US"
+        },
+        {
+          "date": "2026-12-24",
+          "country": "RO"
         }
       ],
       "primary_digital_release": {
@@ -6743,7 +6850,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
       "imdb_rating": 8.6,
       "imdb_votes": 801,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1465063,
@@ -7586,7 +7693,7 @@
       "title_ru": "Ведьмин лес",
       "title_en": "Wildwood",
       "title_original": "Wildwood",
-      "overview_ru": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с невиданными созданиями, но и сразиться с могучими силами зла. Вскоре Прю поймёт, что от её решений и поступков зависит не только счастье её семьи, но и судьба всего света.",
+      "overview_ru": "12-летняя Прю МакКил живёт в Портленде вместе с родителями и младшим братом Маком. Однажды во время прогулки стая ворон похищает мальчика и уносит его в загадочный лес за пределами города, куда люди издавна боятся заходить. Вместе со своим одноклассником Кёртисом, Прю отправляется на поиски брата и обнаруживает скрытый от человеческих глаз мир, населённый говорящими животными, разбойниками и волшебными существами. Путешествуя по незнакомым землям, ребята встречают неожиданных союзников и оказываются втянуты в противостояние местных обитателей. Чтобы найти Мака и вернуться домой, Прю предстоит раскрыть тайны леса, преодолеть собственные страхи и столкнуться с древними могущественными силами.",
       "overview_en": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "year": 2026,
       "genre_ids": [
@@ -7990,57 +8097,6 @@
       "rating_checked_at": "2026-12-20T12:18:40Z"
     },
     {
-      "tmdb_id": 1405769,
-      "imdb_id": "tt34888646",
-      "title_ru": "Можно только представить 2",
-      "title_en": "I Can Only Imagine 2",
-      "title_original": "I Can Only Imagine 2",
-      "overview_ru": "2012 год. Барт Миллард, вокалист христианской рок-группы MercyMe, находится на пике карьеры после выхода самой популярной песни коллектива, однако в семейной жизни он сталкивается с проблемами. Домашняя жизнь Барта и его жены Шеннон теперь постоянно связана с заботой об их юном сыне Сэме, который страдает сахарным диабетом 1-го типа и нуждается в частых инъекциях инсулина.  Когда группе выпадает шанс возглавить новое турне, вокалист прежде всего волнуется за сына, который недостаточно серьёзно относится к своему здоровью и обижается на родителей из-за их постоянного внимания. Барт предлагает взять с собой Сэма в гастроли, и, неожиданно для него, Шеннон и менеджер группы соглашаются с идеей. Тем временем к турне также присоединяется сольный певец Тим Тиммонс, которому предстоит выступать на разогреве.",
-      "overview_en": "Following the breakout success of the song 'I Can Only Imagine', MercyMe's Bart Millard is living the dream—sold-out arenas, a devoted fanbase, and a thriving career. But behind the spotlight, Bart's past threatens the family he's built, especially the fragile bond with his son Sam. When hopeful newcomer Tim Timmons joins the band for their biggest tour yet, he unknowingly brings a renewed gratitude to Bart's life through their unlikely friendship. Bart soon discovers that Tim carries hardships—and secrets—of his own, forcing him to face his past and repair his relationships with Sam and his wife Shannon before fame costs him what matters most.",
-      "year": 2026,
-      "genre_ids": [
-        10402,
-        18
-      ],
-      "genres_ru": [
-        "музыка",
-        "драма"
-      ],
-      "genres_en": [
-        "Music",
-        "Drama"
-      ],
-      "digital_release_date": "2026-12-21",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2026-05-11",
-          "country": "BR"
-        },
-        {
-          "date": "2026-05-11",
-          "country": "GB"
-        },
-        {
-          "date": "2026-05-14",
-          "country": "IL"
-        },
-        {
-          "date": "2026-12-21",
-          "country": "US"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2026-12-21",
-        "country": "US"
-      },
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
-      "imdb_rating": 7.1,
-      "imdb_votes": 1966,
-      "rating_checked_at": "2026-12-21T15:21:58Z"
-    },
-    {
       "tmdb_id": 1397364,
       "imdb_id": "tt34886821",
       "title_ru": "Грация",
@@ -8094,19 +8150,19 @@
       "overview_en": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "year": 2026,
       "genre_ids": [
-        53,
         35,
-        18
+        18,
+        80
       ],
       "genres_ru": [
-        "триллер",
         "комедия",
-        "драма"
+        "драма",
+        "криминал"
       ],
       "genres_en": [
-        "Thriller",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
       "digital_release_date": "2026-12-23",
       "digital_release_country": "US",
@@ -8126,6 +8182,10 @@
         {
           "date": "2026-12-23",
           "country": "CA"
+        },
+        {
+          "date": "2026-12-23",
+          "country": "CH"
         },
         {
           "date": "2026-12-23",
@@ -8189,6 +8249,10 @@
         },
         {
           "date": "2026-12-23",
+          "country": "NG"
+        },
+        {
+          "date": "2026-12-23",
           "country": "NL"
         },
         {
@@ -8244,7 +8308,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "imdb_rating": 7.7,
       "imdb_votes": 8527,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1061798,
@@ -8346,7 +8410,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 1773,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1300968,
@@ -8439,7 +8503,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 24178,
-      "rating_checked_at": "2026-12-18T12:47:10Z"
+      "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
       "tmdb_id": 1422041,
