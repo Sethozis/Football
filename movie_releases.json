@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:49:18Z",
+  "generated_at": "2026-12-26T13:04:49Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1365,7 +1365,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 341004,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1419406,
@@ -1785,7 +1785,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/mWlvHFxTDhq9O5WSOHywa32QIez.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 9462,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1443576,
@@ -1829,7 +1829,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/3682SbY3rsNKsQzFpPUKrWdGmmx.jpg",
       "imdb_rating": 7.3,
       "imdb_votes": 5338,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1124566,
@@ -2019,7 +2019,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 63958,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1119449,
@@ -2187,7 +2187,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
       "imdb_rating": 8.3,
       "imdb_votes": 68158,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1405769,
@@ -5562,7 +5562,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 33733,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1339713,
@@ -5665,7 +5665,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
       "imdb_rating": 7.8,
       "imdb_votes": 392842,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1280738,
@@ -6248,16 +6248,19 @@
       "overview_en": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built.",
       "year": 2026,
       "genre_ids": [
-        18,
-        80
+        53,
+        80,
+        18
       ],
       "genres_ru": [
-        "драма",
-        "криминал"
+        "триллер",
+        "криминал",
+        "драма"
       ],
       "genres_en": [
-        "Drama",
-        "Crime"
+        "Thriller",
+        "Crime",
+        "Drama"
       ],
       "digital_release_date": "2026-09-15",
       "digital_release_country": "US",
@@ -6795,7 +6798,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "imdb_rating": 8.0,
       "imdb_votes": 327986,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1447853,
@@ -7007,7 +7010,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 31970,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1503762,
@@ -7255,7 +7258,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 44562,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1464883,
@@ -7448,7 +7451,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 4315,
       "rating_checked_at": "2026-12-20T12:18:40Z"
@@ -7490,7 +7493,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/uS5RSCYHw9DJFZ0mMLJaPnuKNjA.jpg",
       "imdb_rating": 8.3,
       "imdb_votes": 1083,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1811599,
@@ -7635,7 +7638,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
       "imdb_rating": 7.9,
       "imdb_votes": 3173,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 1400940,
@@ -7685,7 +7688,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 62473,
-      "rating_checked_at": "2026-12-19T12:08:29Z"
+      "rating_checked_at": "2026-12-26T13:04:49Z"
     },
     {
       "tmdb_id": 791523,
