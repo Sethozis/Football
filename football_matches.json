@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:25:49.127637Z",
+  "generated_at": "2026-12-27T21:44:19.258108Z",
   "timezone": "UTC",
   "source": "ESPN + FotMob",
   "upcoming_days": 365,
@@ -61145,6 +61145,22 @@
       "away_team_code": "MIL"
     },
     {
+      "fixture_id": "401882282",
+      "kickoff_utc": "2027-01-08T19:30:00Z",
+      "tournament": "LaLiga 2",
+      "country": "Spain",
+      "stage": "2026-27 Spanish LALIGA 2, Regular Season",
+      "season": 2026,
+      "league_id": "3921",
+      "league_slug": "esp.2",
+      "home_team_id": "11487",
+      "home_team": "CD Sabadell",
+      "home_team_code": "CDS",
+      "away_team_id": "95",
+      "away_team": "Real Valladolid",
+      "away_team_code": "VLL"
+    },
+    {
       "fixture_id": "401947475",
       "kickoff_utc": "2027-01-08T19:45:00Z",
       "tournament": "Coupe de France",
@@ -61767,6 +61783,22 @@
       "away_team_id": "101",
       "away_team": "Rayo Vallecano",
       "away_team_code": "RAY"
+    },
+    {
+      "fixture_id": "401883070",
+      "kickoff_utc": "2027-01-09T15:15:00Z",
+      "tournament": "LaLiga 2",
+      "country": "Spain",
+      "stage": "2026-27 Spanish LALIGA 2, Regular Season",
+      "season": 2026,
+      "league_id": "3921",
+      "league_slug": "esp.2",
+      "home_team_id": "2737",
+      "home_team": "Albacete",
+      "home_team_code": "ALB",
+      "away_team_id": "20179",
+      "away_team": "FC Andorra",
+      "away_team_code": "AND"
     },
     {
       "fixture_id": "401899462",
@@ -62553,22 +62585,6 @@
       "away_team_code": "COR"
     },
     {
-      "fixture_id": "401882282",
-      "kickoff_utc": "2027-01-10T20:00:00Z",
-      "tournament": "LaLiga 2",
-      "country": "Spain",
-      "stage": "2026-27 Spanish LALIGA 2, Regular Season",
-      "season": 2026,
-      "league_id": "3921",
-      "league_slug": "esp.2",
-      "home_team_id": "11487",
-      "home_team": "CD Sabadell",
-      "home_team_code": "CDS",
-      "away_team_id": "95",
-      "away_team": "Real Valladolid",
-      "away_team_code": "VLL"
-    },
-    {
       "fixture_id": "401882283",
       "kickoff_utc": "2027-01-10T20:00:00Z",
       "tournament": "LaLiga 2",
@@ -62663,22 +62679,6 @@
       "away_team_id": "98",
       "away_team": "Las Palmas",
       "away_team_code": "LPA"
-    },
-    {
-      "fixture_id": "401883070",
-      "kickoff_utc": "2027-01-10T20:00:00Z",
-      "tournament": "LaLiga 2",
-      "country": "Spain",
-      "stage": "2026-27 Spanish LALIGA 2, Regular Season",
-      "season": 2026,
-      "league_id": "3921",
-      "league_slug": "esp.2",
-      "home_team_id": "2737",
-      "home_team": "Albacete",
-      "home_team_code": "ALB",
-      "away_team_id": "20179",
-      "away_team": "FC Andorra",
-      "away_team_code": "AND"
     },
     {
       "fixture_id": "401883298",
