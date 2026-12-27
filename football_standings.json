@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:16:24.618302Z",
+  "generated_at": "2026-12-27T03:41:42.310267Z",
   "tables": [
     {
       "league_id": "eng.1",
@@ -27,6 +27,22 @@
         },
         {
           "rank": 2,
+          "team_id": "382",
+          "team_name": "Manchester City",
+          "team_code": "MNC",
+          "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+          "played": 17,
+          "wins": 10,
+          "draws": 4,
+          "losses": 3,
+          "goals_for": 34,
+          "goals_against": 22,
+          "goal_difference": 12,
+          "points": 34,
+          "note": "Champions League"
+        },
+        {
+          "rank": 3,
           "team_id": "331",
           "team_name": "Brighton & Hove Albion",
           "team_code": "BHA",
@@ -39,22 +55,6 @@
           "goals_against": 11,
           "goal_difference": 25,
           "points": 33,
-          "note": "Champions League"
-        },
-        {
-          "rank": 3,
-          "team_id": "382",
-          "team_name": "Manchester City",
-          "team_code": "MNC",
-          "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "played": 16,
-          "wins": 9,
-          "draws": 4,
-          "losses": 3,
-          "goals_for": 32,
-          "goals_against": 21,
-          "goal_difference": 11,
-          "points": 31,
           "note": "Champions League"
         },
         {
@@ -143,13 +143,13 @@
           "team_name": "Newcastle United",
           "team_code": "NEW",
           "team_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "played": 16,
+          "played": 17,
           "wins": 7,
           "draws": 4,
-          "losses": 5,
-          "goals_for": 25,
-          "goals_against": 21,
-          "goal_difference": 4,
+          "losses": 6,
+          "goals_for": 26,
+          "goals_against": 23,
+          "goal_difference": 3,
           "points": 25,
           "note": null
         },
