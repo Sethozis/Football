@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:17:32Z",
+  "generated_at": "2026-12-28T16:41:47Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1584,7 +1584,50 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 76791,
-      "rating_checked_at": "2026-12-21T15:21:58Z"
+      "rating_checked_at": "2026-12-28T16:41:47Z"
+    },
+    {
+      "tmdb_id": 1432474,
+      "imdb_id": "tt34895535",
+      "title_ru": "Нимроды",
+      "title_en": "Nimrods",
+      "title_original": "Nimrods",
+      "overview_ru": "Мечтая об аншлагах и мировой славе, трое амбициозных подростков-музыкантов получают «приглашение» сыграть на разогреве у легендарных Green Day. На крыльях вдохновения ребята бросают всё и отправляются через всю страну прямо в Калифорнию. Они ещё не знают, что долгожданный прорыв — лишь жестокий розыгрыш старшего брата, а главная проверка их дружбы и таланта ждёт их в конце пути.",
+      "overview_en": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
+      "year": 2025,
+      "genre_ids": [
+        35,
+        10402
+      ],
+      "genres_ru": [
+        "комедия",
+        "музыка"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Music"
+      ],
+      "digital_release_date": "2025-12-18",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2025-12-18",
+          "country": "US"
+        },
+        {
+          "date": "2026-09-15",
+          "country": "US"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2025-12-18",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
+      "imdb_rating": 7.0,
+      "imdb_votes": 1188,
+      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 1235304,
@@ -2082,6 +2125,10 @@
         {
           "date": "2026-12-11",
           "country": "RO"
+        },
+        {
+          "date": "2026-12-27",
+          "country": "HU"
         }
       ],
       "primary_digital_release": {
@@ -2304,7 +2351,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/qYBCs9nBmdNCLduw5BTlendq89z.jpg",
       "imdb_rating": 7.1,
       "imdb_votes": 1966,
-      "rating_checked_at": "2026-12-21T15:21:58Z"
+      "rating_checked_at": "2026-12-28T16:41:47Z"
     },
     {
       "tmdb_id": 1307373,
@@ -5558,7 +5605,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/zfFvltKHntGBupFuubx3r61v48e.jpg",
       "imdb_rating": 7.5,
       "imdb_votes": 3823,
-      "rating_checked_at": "2026-12-21T15:21:58Z"
+      "rating_checked_at": "2026-12-28T16:41:47Z"
     },
     {
       "tmdb_id": 1340206,
@@ -6258,49 +6305,6 @@
       "rating_checked_at": "2026-12-25T13:49:18Z"
     },
     {
-      "tmdb_id": 1432474,
-      "imdb_id": "tt34895535",
-      "title_ru": "Нимроды",
-      "title_en": "Nimrods",
-      "title_original": "Nimrods",
-      "overview_ru": "Мечтая об аншлагах и мировой славе, трое амбициозных подростков-музыкантов получают «приглашение» сыграть на разогреве у легендарных Green Day. На крыльях вдохновения ребята бросают всё и отправляются через всю страну прямо в Калифорнию. Они ещё не знают, что долгожданный прорыв — лишь жестокий розыгрыш старшего брата, а главная проверка их дружбы и таланта ждёт их в конце пути.",
-      "overview_en": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
-      "year": 2026,
-      "genre_ids": [
-        35,
-        10402
-      ],
-      "genres_ru": [
-        "комедия",
-        "музыка"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Music"
-      ],
-      "digital_release_date": "2026-09-15",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2026-09-15",
-          "country": "US"
-        },
-        {
-          "date": "2026-12-18",
-          "country": "US"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2026-09-15",
-        "country": "US"
-      },
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
-      "imdb_rating": 7.0,
-      "imdb_votes": 1188,
-      "rating_checked_at": "2026-12-24T13:55:01Z"
-    },
-    {
       "tmdb_id": 1124142,
       "imdb_id": "tt27706593",
       "title_ru": "Гнев улья",
@@ -6826,6 +6830,10 @@
         {
           "date": "2026-11-26",
           "country": "IL"
+        },
+        {
+          "date": "2026-11-26",
+          "country": "IN"
         },
         {
           "date": "2026-11-26",
@@ -8506,10 +8514,14 @@
       "digital_releases": [
         {
           "date": "2026-12-28",
-          "country": "US"
+          "country": "GB"
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-28",
+          "country": "IE"
+        },
+        {
+          "date": "2026-12-28",
           "country": "US"
         }
       ],
@@ -8526,10 +8538,10 @@
     {
       "tmdb_id": 1567605,
       "imdb_id": "tt38773219",
-      "title_ru": "Скрудж",
+      "title_ru": "Эбенезер",
       "title_en": "Ebenezer",
       "title_original": "Ebenezer",
-      "overview_ru": "Эбенезер Скрудж сталкивается с видениями своего прошлого, настоящего и будущего, стремясь обрести шанс на искупление.",
+      "overview_ru": "Лондон конца XIX века. Черствый и одинокий мизантроп Эбенезер Скрудж живет так, будто мир существует лишь для подсчета убытков и выгод. Он экономит на всем - на еде, угле и зарплате своего клерка. Скрудж презирает бедных, не терпит чужого счастья и не считает Рождество каким-то особенным днем. Но однажды в Рождественскую ночь к нему приходит призрак покойного партнера, возвещающий о том, что Эбенезера посетят духи прошлого, настоящего и будущего. Они проводят Скруджа по эпизодам жизни, которые он предпочел забыть, и показывают, к чему ведет его путь. Черная фэнтези-комедия по повести Чарльза Диккенса «Рождественская песнь в прозе»",
       "overview_en": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "year": 2026,
       "genre_ids": [
