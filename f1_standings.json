@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:18:31.294302Z",
+  "generated_at": "2026-12-29T10:52:03.972937Z",
   "season": 2026,
   "source": "ESPN",
   "drivers": [
@@ -319,8 +319,8 @@
       "country": "Japan",
       "country_ru": "Япония",
       "country_code": "JPN",
-      "team_name": "Brawn GP",
-      "team_code": "",
+      "team_name": "McLaren",
+      "team_code": "MCL",
       "points": 1.0
     },
     {
