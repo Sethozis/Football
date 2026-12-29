@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:41:47Z",
+  "generated_at": "2026-12-29T15:02:08Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1446,7 +1446,7 @@
       "title_ru": "Мечтатели из трущоб",
       "title_en": "Homebound",
       "title_original": "Homebound",
-      "overview_ru": "Двое друзей детства из маленькой деревни на севере Индии, далит Чандан и мусульманин Мохаммед, пытаются вырваться из бедности и избежать частых проявлений дискриминации, поступив на службу в полицию. Они сдают вступительный экзамен в полицейскую академию, на одно место в которой претендуют сотни кандидатов. Ожидание результатов экзамена занимает почти год, и Мохаммед устраивается на работу продавцом. Тем временем Чандан влюбляется в девушку и пытается поступить вместе с ней в университет, но из-за нехватки денег в семье ему приходится устроиться на работу на текстильной фабрике в Гуджарате. Мохаммед также оказывается на фабрике, и кажется, что дела у друзей идут в гору. Однако вскоре начинается пандемия COVID-19, и работа на фабрике останавливается.",
+      "overview_ru": "Двое друзей из северной индийской деревни мечтают стать полицейскими, чтобы вырваться из нищеты. Друзья сдают экзамен в полицейскую академию, надеясь, что форма обеспечит им статус. Год вынужденного ожидания результатов разводит их по разным дорогам: любовь, университет, работа. Однако локдаун во время пандемии заставляет их вернуться домой, преодолев тысячи километров пешком. Дорога становится испытанием, где на каждом шагу их подстерегают голод, полицейские кордоны и равнодушие людей. Но друзья не сдаются.",
       "overview_en": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
       "year": 2025,
       "genre_ids": [
@@ -1585,49 +1585,6 @@
       "imdb_rating": 7.5,
       "imdb_votes": 76791,
       "rating_checked_at": "2026-12-28T16:41:47Z"
-    },
-    {
-      "tmdb_id": 1432474,
-      "imdb_id": "tt34895535",
-      "title_ru": "Нимроды",
-      "title_en": "Nimrods",
-      "title_original": "Nimrods",
-      "overview_ru": "Мечтая об аншлагах и мировой славе, трое амбициозных подростков-музыкантов получают «приглашение» сыграть на разогреве у легендарных Green Day. На крыльях вдохновения ребята бросают всё и отправляются через всю страну прямо в Калифорнию. Они ещё не знают, что долгожданный прорыв — лишь жестокий розыгрыш старшего брата, а главная проверка их дружбы и таланта ждёт их в конце пути.",
-      "overview_en": "Three friends journey from Kansas City to Los Angeles, mistakenly believing that their band is opening for Green Day on New Year’s Eve.",
-      "year": 2025,
-      "genre_ids": [
-        35,
-        10402
-      ],
-      "genres_ru": [
-        "комедия",
-        "музыка"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Music"
-      ],
-      "digital_release_date": "2025-12-18",
-      "digital_release_country": "US",
-      "digital_releases": [
-        {
-          "date": "2025-12-18",
-          "country": "US"
-        },
-        {
-          "date": "2026-09-15",
-          "country": "US"
-        }
-      ],
-      "primary_digital_release": {
-        "date": "2025-12-18",
-        "country": "US"
-      },
-      "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4h2WtFCLZPXbydbpi248uqOT9yz.jpg",
-      "imdb_rating": 7.0,
-      "imdb_votes": 1188,
-      "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
       "tmdb_id": 1235304,
@@ -7068,6 +7025,10 @@
           "country": "DE"
         },
         {
+          "date": "2026-12-29",
+          "country": "ES"
+        },
+        {
           "date": "2027-01-29",
           "country": "US"
         }
@@ -7077,7 +7038,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 31970,
       "rating_checked_at": "2026-12-26T13:04:49Z"
@@ -7428,6 +7389,10 @@
         {
           "date": "2026-11-18",
           "country": "RO"
+        },
+        {
+          "date": "2026-12-30",
+          "country": "CN"
         }
       ],
       "primary_digital_release": {
@@ -7447,7 +7412,7 @@
       "title_en": "Fjord",
       "title_original": "Fjord",
       "overview_ru": "В глухую норвежскую деревню на берегу фьорда переезжает семья из Румынии. Они быстро находят общий язык с соседями, а дети обеих семей становятся лучшими друзьями. Но идиллия рушится, когда румынская девочка приходит в школу с синяками и по деревне начинают ползти тревожные слухи.",
-      "overview_en": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+      "overview_en": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
       "year": 2026,
       "genre_ids": [
         18
@@ -8447,6 +8412,10 @@
       "digital_release_country": "US",
       "digital_releases": [
         {
+          "date": "2026-12-24",
+          "country": "BR"
+        },
+        {
           "date": "2026-12-25",
           "country": "CA"
         },
@@ -8492,7 +8461,7 @@
       "title_en": "The Hunger Games: Sunrise on the Reaping",
       "title_original": "The Hunger Games: Sunrise on the Reaping",
       "overview_ru": "Молодой Хеймитч Эбернети из 12-го дистрикта участвует в легендарных 50-х Голодных играх. Но шансов уцелеть у него немного — в последний раз трибут из его района побеждал на играх сорок лет назад.",
-      "overview_en": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "overview_en": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
       "year": 2026,
       "genre_ids": [
         878,
@@ -8536,6 +8505,57 @@
       "rating_checked_at": "2026-12-24T13:55:01Z"
     },
     {
+      "tmdb_id": 1248832,
+      "imdb_id": "tt31450459",
+      "title_ru": "Диггер",
+      "title_en": "Digger",
+      "title_original": "Digger",
+      "overview_ru": "Самый могущественный человек в мире отправляется на миссию, чтобы спасти человечество от катастрофы, которую он сам и устроил.",
+      "overview_en": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "year": 2026,
+      "genre_ids": [
+        35,
+        18
+      ],
+      "genres_ru": [
+        "комедия",
+        "драма"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
+      "digital_release_date": "2026-12-29",
+      "digital_release_country": "US",
+      "digital_releases": [
+        {
+          "date": "2026-12-28",
+          "country": "DE"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "GB"
+        },
+        {
+          "date": "2026-12-29",
+          "country": "US"
+        },
+        {
+          "date": "2027-01-05",
+          "country": "BR"
+        }
+      ],
+      "primary_digital_release": {
+        "date": "2026-12-29",
+        "country": "US"
+      },
+      "production_country_code": "US",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "imdb_rating": 7.4,
+      "imdb_votes": 55789,
+      "rating_checked_at": "2026-12-29T15:02:08Z"
+    },
+    {
       "tmdb_id": 1567605,
       "imdb_id": "tt38773219",
       "title_ru": "Эбенезер",
@@ -8574,6 +8594,10 @@
         {
           "date": "2026-12-29",
           "country": "US"
+        },
+        {
+          "date": "2026-12-30",
+          "country": "BR"
         }
       ],
       "primary_digital_release": {
