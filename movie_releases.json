@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:02:08Z",
+  "generated_at": "2026-12-30T14:21:45Z",
   "minimum_imdb_rating": 7.0,
   "minimum_imdb_votes": 500,
   "minimum_year": 2025,
@@ -1938,7 +1938,7 @@
         "country": "FR"
       },
       "production_country_code": "FR",
-      "poster_url": "https://image.tmdb.org/t/p/w500/AcbS8VMysrTpG9r4dgK1oyLsKYn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/pz9NCWxxOk3o0W3v1Zkhawrwb4i.jpg",
       "imdb_rating": 7.7,
       "imdb_votes": 91204,
       "rating_checked_at": "2026-12-25T13:49:18Z"
@@ -2366,7 +2366,7 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/lKK9ImwpoTCwDZKgYpjIIJCnlf0.jpg",
       "imdb_rating": 7.2,
       "imdb_votes": 9967,
-      "rating_checked_at": "2026-12-23T13:50:13Z"
+      "rating_checked_at": "2026-12-30T14:21:45Z"
     },
     {
       "tmdb_id": 1007757,
@@ -5812,22 +5812,19 @@
         16,
         28,
         14,
-        18,
-        27
+        18
       ],
       "genres_ru": [
         "мультфильм",
         "боевик",
         "фэнтези",
-        "драма",
-        "ужасы"
+        "драма"
       ],
       "genres_en": [
         "Animation",
         "Action",
         "Fantasy",
-        "Drama",
-        "Horror"
+        "Drama"
       ],
       "digital_release_date": "2026-07-28",
       "digital_release_country": "US",
@@ -7038,7 +7035,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "imdb_rating": 7.0,
       "imdb_votes": 31970,
       "rating_checked_at": "2026-12-26T13:04:49Z"
@@ -7486,7 +7483,7 @@
         "country": "US"
       },
       "production_country_code": "US",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "imdb_rating": 7.4,
       "imdb_votes": 4315,
       "rating_checked_at": "2026-12-27T13:17:32Z"
