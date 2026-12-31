@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:43:13.872433Z",
+  "generated_at": "2026-12-31T22:59:11.789000Z",
   "timezone": "UTC",
   "source": "ESPN + FotMob",
   "upcoming_days": 365,
@@ -70097,24 +70097,8 @@
       "away_team_code": "DSC"
     },
     {
-      "fixture_id": "401876314",
-      "kickoff_utc": "2027-02-13T20:00:00Z",
-      "tournament": "Ligue 1",
-      "country": "France",
-      "stage": "2026-27 Ligue 1",
-      "season": 2026,
-      "league_id": "710",
-      "league_slug": "fra.1",
-      "home_team_id": "179",
-      "home_team": "Toulouse",
-      "home_team_code": "TOU",
-      "away_team_id": "174",
-      "away_team": "AS Monaco",
-      "away_team_code": "MON"
-    },
-    {
       "fixture_id": "401876315",
-      "kickoff_utc": "2027-02-13T20:00:00Z",
+      "kickoff_utc": "2027-02-13T19:45:00Z",
       "tournament": "Ligue 1",
       "country": "France",
       "stage": "2026-27 Ligue 1",
@@ -70127,6 +70111,38 @@
       "away_team_id": "170",
       "away_team": "Troyes",
       "away_team_code": "TRY"
+    },
+    {
+      "fixture_id": "401876318",
+      "kickoff_utc": "2027-02-13T19:45:00Z",
+      "tournament": "Ligue 1",
+      "country": "France",
+      "stage": "2026-27 Ligue 1",
+      "season": 2026,
+      "league_id": "710",
+      "league_slug": "fra.1",
+      "home_team_id": "273",
+      "home_team": "Lorient",
+      "home_team_code": "LOR",
+      "away_team_id": "3236",
+      "away_team": "Le Havre AC",
+      "away_team_code": "HAC"
+    },
+    {
+      "fixture_id": "401876322",
+      "kickoff_utc": "2027-02-13T19:45:00Z",
+      "tournament": "Ligue 1",
+      "country": "France",
+      "stage": "2026-27 Ligue 1",
+      "season": 2026,
+      "league_id": "710",
+      "league_slug": "fra.1",
+      "home_team_id": "172",
+      "home_team": "AJ Auxerre",
+      "home_team_code": "AUX",
+      "away_team_id": "180",
+      "away_team": "Strasbourg",
+      "away_team_code": "STR"
     },
     {
       "fixture_id": "401876316",
@@ -70159,22 +70175,6 @@
       "away_team_id": "175",
       "away_team": "Lens",
       "away_team_code": "RCL"
-    },
-    {
-      "fixture_id": "401876318",
-      "kickoff_utc": "2027-02-13T20:00:00Z",
-      "tournament": "Ligue 1",
-      "country": "France",
-      "stage": "2026-27 Ligue 1",
-      "season": 2026,
-      "league_id": "710",
-      "league_slug": "fra.1",
-      "home_team_id": "273",
-      "home_team": "Lorient",
-      "home_team_code": "LOR",
-      "away_team_id": "3236",
-      "away_team": "Le Havre AC",
-      "away_team_code": "HAC"
     },
     {
       "fixture_id": "401876319",
@@ -70223,22 +70223,6 @@
       "away_team_id": "169",
       "away_team": "Stade Rennais",
       "away_team_code": "REN"
-    },
-    {
-      "fixture_id": "401876322",
-      "kickoff_utc": "2027-02-13T20:00:00Z",
-      "tournament": "Ligue 1",
-      "country": "France",
-      "stage": "2026-27 Ligue 1",
-      "season": 2026,
-      "league_id": "710",
-      "league_slug": "fra.1",
-      "home_team_id": "172",
-      "home_team": "AJ Auxerre",
-      "home_team_code": "AUX",
-      "away_team_id": "180",
-      "away_team": "Strasbourg",
-      "away_team_code": "STR"
     },
     {
       "fixture_id": "401880529",
@@ -70303,6 +70287,22 @@
       "away_team_id": "130",
       "away_team": "Kaiserslautern",
       "away_team_code": "FCK"
+    },
+    {
+      "fixture_id": "401876314",
+      "kickoff_utc": "2027-02-14T14:00:00Z",
+      "tournament": "Ligue 1",
+      "country": "France",
+      "stage": "2026-27 Ligue 1",
+      "season": 2026,
+      "league_id": "710",
+      "league_slug": "fra.1",
+      "home_team_id": "179",
+      "home_team": "Toulouse",
+      "home_team_code": "TOU",
+      "away_team_id": "174",
+      "away_team": "AS Monaco",
+      "away_team_code": "MON"
     },
     {
       "fixture_id": "401899418",
