@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:47:26.679876Z",
+  "generated_at": "2027-01-01T14:15:27.899659Z",
   "timezone": "UTC",
   "source": "ESPN + FotMob",
   "upcoming_days": 365,
@@ -5842,7 +5842,7 @@
       "id": "5807",
       "name": "Union St.-Gilloise",
       "code": "USG",
-      "country": "Germany",
+      "country": "Belgium",
       "region": "",
       "is_national": false
     },
